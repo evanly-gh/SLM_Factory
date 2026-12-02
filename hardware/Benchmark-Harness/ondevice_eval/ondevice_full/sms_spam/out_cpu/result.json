@@ -1,0 +1,30 @@
+{
+ "f1": 0.9448818897637795,
+ "metric": "minority_f1",
+ "per_class": {
+  "ham": 0.9919816723940436,
+  "spam": 0.9448818897637795,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "11:31:41",
+ "finished": "11:47:51",
+ "run_seconds": 963,
+ "prompt_tokens_max": 356,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": null
+ },
+ "task": "sms_spam",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-sms-spam-model-q4_k_m.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}

@@ -1,0 +1,29 @@
+{
+ "f1": 0.875,
+ "metric": "ast_arg_match",
+ "per_class": {
+  "ast_arg_match": 0.875,
+  "format_valid": 0.997
+ },
+ "format_valid": 0.997,
+ "ngl": 0,
+ "started": "00:21:42",
+ "finished": "03:57:35",
+ "run_seconds": 12951,
+ "prompt_tokens_max": 2805,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 4096",
+  "opencl_device": null
+ },
+ "task": "xlam_bfcl",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-xlam-bfcl-model-q8_0.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}

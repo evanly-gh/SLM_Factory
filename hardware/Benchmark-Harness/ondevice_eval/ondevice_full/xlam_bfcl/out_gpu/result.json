@@ -1,0 +1,29 @@
+{
+ "f1": 0.875,
+ "metric": "ast_arg_match",
+ "per_class": {
+  "ast_arg_match": 0.875,
+  "format_valid": 0.997
+ },
+ "format_valid": 0.997,
+ "ngl": 99,
+ "started": "05:03:26",
+ "finished": "09:41:25",
+ "run_seconds": 16663,
+ "prompt_tokens_max": 2805,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 4096",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "xlam_bfcl",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-xlam-bfcl-model-q8_0.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}

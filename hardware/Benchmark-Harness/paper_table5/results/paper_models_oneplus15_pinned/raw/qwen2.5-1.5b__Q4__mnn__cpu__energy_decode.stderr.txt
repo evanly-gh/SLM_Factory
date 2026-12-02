@@ -1,0 +1,3 @@
+PB_MARK mnn mode=kv rep=0 begin=1328847893426 end=1336443497902 prefill_us=1355297 decode_us=6173589 prompt=256 gen=256
+PB_MARK mnn mode=kv rep=1 begin=1336443526964 end=1344932746180 prefill_us=2287219 decode_us=6135444 prompt=256 gen=256
+PB_MARK mnn mode=kv rep=2 begin=1344932763784 end=1352489225031 prefill_us=1353150 decode_us=6136501 prompt=256 gen=256

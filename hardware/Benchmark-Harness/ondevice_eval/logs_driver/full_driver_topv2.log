@@ -1,0 +1,1035 @@
+
+===== topv2 FULL  model=ft-topv2-model-q8_0.gguf  llama.cpp=pinned  cpu  start 09:28:05 =====
+topv2: 1000 prompts from a pool of 1000 (seed 20261029) -> <home>/slm_ondevice_eval/ondevice_full/topv2/prompts_full.jsonl
+n_predict=512 n_ctx=2048 base=instruct scorer=semantic_parse.score
+--- topv2 cpu attempt 1 start 09:28:05
+pushing model (4280403232 bytes)...
+server up after 6 s
+special-token check ok; prompt tokens min/max 881/922; over budget 0
+[ 1/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.0s
+[ 2/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER what is the weather like [SL:DATE_TIME for t'  14.3s
+[ 3/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER will we get [SL:WEATHER_ATTRIBUTE rain ] [SL'  15.4s
+[ 4/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Send [SL:PERSON_REMINDED me ] an alert t'  17.6s
+[ 5/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for tomor'  14.8s
+[ 6/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER how much [SL:WEATHER_ATTRIBUTE rain ] is for'  15.7s
+[ 7/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:DATE_TIME ten day ] forecast'  15.1s
+[ 8/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER set up a reminder to [SL:TODO pay my bil'  18.9s
+[ 9/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER set up a reminder for [SL:TODO my hair a'  15.5s
+[10/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Whats the weather like in [SL:LOCATION Jamai'  15.8s
+[11/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER Please remind [SL:TODO the Bible Study t'  15.7s
+[12/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER Tell me what the weather will be [SL:DATE_TI'  14.7s
+[13/1000] running n/a  gen=36tok  out='[IN:CREATE_REMINDER remind [SL:AMOUNT all ] [SL:PERSON_REMIN'  17.0s
+[14/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER How does it [SL:WEATHER_ATTRIBUTE snow ] ]'  13.6s
+[15/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.4s
+[16/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE precipitat'  15.4s
+[17/1000] running n/a  gen=31tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED i ] h'  15.2s
+[18/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER should I wear a [SL:WEATHER_ATTRIBUTE jacket'  15.9s
+[19/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.2s
+[20/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.6s
+[21/1000] running n/a  gen=77tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  23.2s
+[22/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED carson ] to ['  16.7s
+[23/1000] running n/a  gen=32tok  out='[IN:CREATE_REMINDER set up reminder [SL:DATE_TIME for Wednes'  16.4s
+[24/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Nash'  14.6s
+[25/1000] running n/a  gen=23tok  out="[IN:CREATE_REMINDER Create a reminder for [SL:TODO Jenna 's "  14.4s
+[26/1000] running n/a  gen=71tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED my Grandson ]'  21.6s
+[27/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.5s
+[28/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER I need to [SL:TODO pay my invoice ] [SL:'  18.5s
+[29/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE warm ] will it be '  16.3s
+[30/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Need to [SL:TODO pick up flowers before '  18.8s
+[31/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  18.3s
+[32/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER Can you set an alert [SL:RECURRING_DATE_'  20.4s
+[33/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  14.2s
+[34/1000] running n/a  gen=24tok  out='[IN:DELETE_REMINDER Delete the reminder about [SL:TODO the v'  14.4s
+[35/1000] running n/a  gen=30tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  14.8s
+[36/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Is [SL:WEATHER_ATTRIBUTE hail ] predicted [S'  14.9s
+[37/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.4s
+[38/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.8s
+[39/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER What is the temperature at [SL:LOCATION the '  13.6s
+[40/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER I have to [SL:TODO take my medication af'  19.3s
+[41/1000] running n/a  gen=32tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  16.5s
+[42/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.2s
+[43/1000] running n/a  gen=65tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.9s
+[44/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE too hot ] to [SL'  15.6s
+[45/1000] running n/a  gen=40tok  out="[IN:DELETE_REMINDER Cancel [SL:PERSON_REMINDED mom ] 's remi"  16.8s
+[46/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the temperature [SL:DATE_TIME for Su'  14.8s
+[47/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO get my hair t'  17.4s
+[48/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[49/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for the m'  14.8s
+[50/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Do I need an [SL:WEATHER_ATTRIBUTE umbrella '  14.6s
+[51/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  19.6s
+[52/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What will the weather be like [SL:DATE_TIME '  14.9s
+[53/1000] running n/a  gen=59tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  19.6s
+[54/1000] running n/a  gen=18tok  out='[IN:UNSUPPORTED_WEATHER do i need to wear a long sleeve shir'  14.3s
+[55/1000] running n/a  gen=47tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  18.1s
+[56/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER how much [SL:WEATHER_ATTRIBUTE rain ] will w'  14.9s
+[57/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER I need to [SL:TODO meet Dee for dinner ]'  19.0s
+[58/1000] running n/a  gen=17tok  out='[IN:GET_TODO Should I [SL:TODO grab a jacket ] ]'  14.3s
+[59/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Do I need an [SL:WEATHER_ATTRIBUTE umbrella '  15.6s
+[60/1000] running n/a  gen=58tok  out='[IN:CREATE_REMINDER set up a [SL:RECURRING_DATE_TIME [IN:GET'  19.6s
+[61/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE high ] tem'  16.6s
+[62/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER What is the current temperature at [SL:LOCAT'  15.1s
+[63/1000] running n/a  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  21.6s
+[64/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER remind me to [SL:TODO do my squats ] [SL'  18.7s
+[65/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Send reminder to [SL:PERSON_REMINDED Joe'  18.5s
+[66/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER what is the chance of [SL:WEATHER_ATTRIBUTE '  14.6s
+[67/1000] running n/a  gen=71tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.3s
+[68/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.8s
+[69/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.4s
+[70/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  15.2s
+[71/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.5s
+[72/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.4s
+[73/1000] running n/a  gen=13tok  out='[IN:GET_WEATHER Update of the weather . ]'  13.7s
+[74/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE humidity ]'  14.7s
+[75/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Would you remind [SL:PERSON_REMINDED me '  17.5s
+[76/1000] running n/a  gen=75tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.8s
+[77/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE sunny ] in '  16.5s
+[78/1000] running n/a  gen=39tok  out='[IN:GET_WEATHER How many [SL:MEASUREMENT_UNIT inches ] of [S'  17.1s
+[79/1000] running n/a  gen=38tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  17.2s
+[80/1000] running n/a  gen=38tok  out='[IN:GET_WEATHER How many [SL:MEASUREMENT_UNIT inches ] of [S'  16.8s
+[81/1000] running n/a  gen=79tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:TODO a meeting'  22.2s
+[82/1000] running n/a  gen=29tok  out='[IN:UPDATE_REMINDER_TODO i no longer want to be reminded abo'  16.1s
+[83/1000] running n/a  gen=23tok  out="[IN:GET_WEATHER what 's it going to be like [SL:DATE_TIME to"  15.1s
+[84/1000] running n/a  gen=65tok  out='[IN:CREATE_REMINDER REMIND [SL:PERSON_REMINDED ME ] TO [SL:T'  20.7s
+[85/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  18.5s
+[86/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What time will it [SL:WEATHER_ATTRIBUTE rain'  14.6s
+[87/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER [SL:WEATHER_ATTRIBUTE High ] temperature [SL'  15.3s
+[88/1000] running n/a  gen=10tok  out='[IN:GET_WEATHER weather now ]'  13.2s
+[89/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Make a reminder to [SL:TODO go to the gy'  16.9s
+[90/1000] running n/a  gen=22tok  out='[IN:DELETE_REMINDER Delete reminder to [SL:TODO mail payment'  14.7s
+[91/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER Water needs to be paid , so set a remind'  16.5s
+[92/1000] running n/a  gen=20tok  out='[IN:CREATE_REMINDER need reminder for [SL:TODO buying father'  14.6s
+[93/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.1s
+[94/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Create a reminder for [SL:PERSON_REMINDE'  19.5s
+[95/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[96/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER Can you set a reminder to [SL:TODO make '  16.1s
+[97/1000] running n/a  gen=40tok  out='[IN:DELETE_REMINDER Delete the reminder [SL:PERSON_REMINDED '  17.2s
+[98/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Should I wear a [SL:WEATHER_ATTRIBUTE dress '  14.7s
+[99/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  17.3s
+[100/1000] running 0.624  gen=36tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO buy a new '  16.9s
+[101/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] of [SL:T'  18.2s
+[102/1000] running n/a  gen=33tok  out='[IN:GET_REMINDER Bring to the screen [SL:AMOUNT all ] the re'  16.4s
+[103/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] will it be ['  16.1s
+[104/1000] running n/a  gen=44tok  out="[IN:CREATE_REMINDER I have to [SL:TODO respond to Elon 's po"  18.0s
+[105/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER delete [SL:AMOUNT all ] [SL:DATE_TIME fu'  16.2s
+[106/1000] running n/a  gen=23tok  out="[IN:GET_WEATHER What is [SL:DATE_TIME this week ] 's weather"  15.0s
+[107/1000] running n/a  gen=34tok  out='[IN:DELETE_REMINDER Remove the reminder to [SL:TODO get my h'  16.7s
+[108/1000] running n/a  gen=32tok  out='[IN:GET_WEATHER how many [SL:MEASUREMENT_UNIT inches ] of [S'  16.2s
+[109/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE low ] will the tem'  15.8s
+[110/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Is it gonna [SL:WEATHER_ATTRIBUTE snow ] ? ]'  14.5s
+[111/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE hot '  16.0s
+[112/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Should I wear [SL:WEATHER_ATTRIBUTE shorts ]'  15.6s
+[113/1000] running n/a  gen=80tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  22.5s
+[114/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER Will you remind [SL:PERSON_REMINDED me ]'  18.8s
+[115/1000] running n/a  gen=77tok  out='[IN:CREATE_REMINDER Set a [SL:RECURRING_DATE_TIME [IN:GET_RE'  21.7s
+[116/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION June'  14.8s
+[117/1000] running n/a  gen=44tok  out='[IN:DELETE_REMINDER Delete [SL:AMOUNT all ] reminders about '  17.9s
+[118/1000] running n/a  gen=69tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.1s
+[119/1000] running n/a  gen=41tok  out='[IN:GET_INFO_ROAD_CONDITION Will I need [SL:ROAD_CONDITION s'  17.4s
+[120/1000] running n/a  gen=39tok  out='[IN:GET_WEATHER what is the weather at [SL:LOCATION [IN:GET_'  17.1s
+[121/1000] running n/a  gen=47tok  out='[IN:CREATE_REMINDER remember [SL:TODO take papers ] [SL:RECU'  18.1s
+[122/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE raining ] ]'  14.3s
+[123/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER Please remind [SL:PERSON_REMINDED me ] t'  19.0s
+[124/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.2s
+[125/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE sunny ] ]'  14.5s
+[126/1000] running n/a  gen=48tok  out='[IN:GET_WEATHER Is there [SL:WEATHER_ATTRIBUTE severe ] weat'  18.2s
+[127/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER do I need an [SL:WEATHER_ATTRIBUTE umbrella '  15.9s
+[128/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.3s
+[129/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Should I wear [SL:WEATHER_ATTRIBUTE shorts ]'  15.4s
+[130/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER what is the [SL:WEATHER_ATTRIBUTE highs ] [S'  15.5s
+[131/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.0s
+[132/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  19.1s
+[133/1000] running n/a  gen=29tok  out="[IN:GET_WEATHER What 's the [SL:WEATHER_ATTRIBUTE lowest ] t"  15.8s
+[134/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE cold ] [SL:'  15.8s
+[135/1000] running n/a  gen=62tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.4s
+[136/1000] running n/a  gen=62tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED [IN:GET_CONTA'  20.3s
+[137/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.4s
+[138/1000] running n/a  gen=59tok  out='[IN:DELETE_REMINDER Cancel [SL:PERSON_REMINDED my ] [SL:RECU'  19.5s
+[139/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Should I wear a [SL:WEATHER_ATTRIBUTE sweats'  15.8s
+[140/1000] running n/a  gen=24tok  out="[IN:GET_WEATHER What 's the weather going to be [SL:DATE_TIM"  15.2s
+[141/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.2s
+[142/1000] running n/a  gen=88tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED [IN:GET_CONTA'  23.6s
+[143/1000] running n/a  gen=76tok  out='[IN:UPDATE_REMINDER_DATE_TIME change [SL:PERSON_REMINDED my '  21.9s
+[144/1000] running n/a  gen=44tok  out="[IN:CREATE_REMINDER I have to [SL:TODO respond to Elon 's po"  18.1s
+[145/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  14.8s
+[146/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.5s
+[147/1000] running n/a  gen=27tok  out='[IN:GET_INFO_ROAD_CONDITION are the roads [SL:ROAD_CONDITION'  15.5s
+[148/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the temperature [SL:DATE_TIME tonigh'  14.4s
+[149/1000] running n/a  gen=14tok  out='[IN:GET_WEATHER Please show me a weather report ]'  13.9s
+[150/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Please remind [SL:PERSON_REMINDED me ] t'  17.3s
+[151/1000] running n/a  gen=32tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  16.2s
+[152/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER When is it going to [SL:WEATHER_ATTRIBUTE ra'  15.8s
+[153/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER ARE THERE ANY [SL:WEATHER_ATTRIBUTE STORMS ]'  15.2s
+[154/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER Alexa , please remind [SL:PERSON_REMINDE'  18.6s
+[155/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  15.4s
+[156/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER please set reminder to [SL:TODO send hap'  16.4s
+[157/1000] running n/a  gen=28tok  out="[IN:GET_WEATHER What is [SL:DATE_TIME today ] 's [SL:WEATHER"  15.6s
+[158/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  19.2s
+[159/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER Am I going to need a [SL:WEATHER_ATTRIBUTE j'  16.2s
+[160/1000] running n/a  gen=37tok  out='[IN:GET_REMINDER_AMOUNT Can you tell me how many reminders ['  17.0s
+[161/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE cold ] will it get'  15.6s
+[162/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[163/1000] running n/a  gen=35tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO pick up Aadam'  17.0s
+[164/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER I want to delete [SL:DATE_TIME tomorrow '  16.3s
+[165/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER Will I need a [SL:WEATHER_ATTRIBUTE jacket ]'  16.7s
+[166/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.0s
+[167/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER how much [SL:WEATHER_ATTRIBUTE rain ] is exp'  15.4s
+[168/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER set up a reminder for [SL:TODO mentorshi'  19.1s
+[169/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE hail ] '  15.7s
+[170/1000] running n/a  gen=71tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.4s
+[171/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is [SL:DATE_TIME today ] a record low [SL:WE'  15.7s
+[172/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[173/1000] running n/a  gen=29tok  out="[IN:GET_WEATHER What 's the [SL:WEATHER_ATTRIBUTE high ] [SL"  15.8s
+[174/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER are we supposed to get a [SL:WEATHER_ATTRIBU'  15.0s
+[175/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Should I take an [SL:WEATHER_ATTRIBUTE umbre'  15.6s
+[176/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER What is the weather [SL:DATE_TIME today ] in'  15.5s
+[177/1000] running n/a  gen=81tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  22.8s
+[178/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER do i need a [SL:WEATHER_ATTRIBUTE coat ] [SL'  15.6s
+[179/1000] running n/a  gen=31tok  out="[IN:GET_WEATHER What 's the weather [SL:DATE_TIME today ] in"  16.3s
+[180/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Are there [SL:WEATHER_ATTRIBUTE tornadoes ] '  16.7s
+[181/1000] running n/a  gen=47tok  out='[IN:CREATE_REMINDER remember [SL:TODO take papers ] [SL:RECU'  17.9s
+[182/1000] running n/a  gen=42tok  out='[IN:DELETE_REMINDER Delete reminder about [SL:TODO [IN:GET_T'  17.6s
+[183/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  19.0s
+[184/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:PERSON_REMINDE'  20.3s
+[185/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] In [SL:'  16.3s
+[186/1000] running n/a  gen=20tok  out='[IN:UNSUPPORTED_WEATHER has the temperature been warm enough'  14.7s
+[187/1000] running n/a  gen=41tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE flood ] war'  17.0s
+[188/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO pay water bil'  20.4s
+[189/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Make a reminder to [SL:TODO file my pape'  18.4s
+[190/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER What is the weather in [SL:LOCATION Chicago '  16.0s
+[191/1000] running n/a  gen=77tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.9s
+[192/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.9s
+[193/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Do I need to [SL:WEATHER_ATTRIBUTE pack ] an'  15.8s
+[194/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER Is is [SL:WEATHER_ATTRIBUTE hot ] in [SL:LOC'  16.1s
+[195/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER reminder to [SL:TODO set DVR to record t'  16.4s
+[196/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER will it [SL:WEATHER_ATTRIBUTE hail ] [SL:DAT'  15.4s
+[197/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.5s
+[198/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  17.9s
+[199/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER When can I expect [SL:WEATHER_ATTRIBUTE snow'  15.7s
+[200/1000] running 0.597  gen=12tok  out='[IN:GET_WEATHER Tomorrows forecast ]'  13.5s
+[201/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  15.8s
+[202/1000] running n/a  gen=30tok  out="[IN:GET_WEATHER what is the [SL:DATE_TIME following week ] '"  15.8s
+[203/1000] running n/a  gen=43tok  out='[IN:GET_WEATHER Are we expecting [SL:WEATHER_ATTRIBUTE alot '  17.6s
+[204/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE this hot ] '  15.8s
+[205/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.7s
+[206/1000] running n/a  gen=29tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Megan ] about'  15.9s
+[207/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER when will the [SL:WEATHER_ATTRIBUTE clouds ]'  14.6s
+[208/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER What is the weather in [SL:LOCATION Mission '  15.6s
+[209/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER What is the temperature in [SL:WEATHER_TEMPE'  15.1s
+[210/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER send [SL:PERSON_REMINDED me ] a reminder'  17.7s
+[211/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER Let me know when it will [SL:WEATHER_ATTRIBU'  15.0s
+[212/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER whats the [SL:WEATHER_ATTRIBUTE low ] [SL:DA'  15.1s
+[213/1000] running n/a  gen=58tok  out="[IN:CREATE_REMINDER I don't want to miss my show [SL:DATE_TI"  19.9s
+[214/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER will there be [SL:WEATHER_ATTRIBUTE flooding'  15.3s
+[215/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Lond'  14.6s
+[216/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] of [SL:T'  20.2s
+[217/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] will it get '  15.8s
+[218/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Afgh'  14.6s
+[219/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  18.9s
+[220/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  19.4s
+[221/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  16.9s
+[222/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER whats the forecast [SL:DATE_TIME for next we'  14.6s
+[223/1000] running n/a  gen=36tok  out="[IN:CREATE_REMINDER Don't let [SL:PERSON_REMINDED me ] forge"  16.9s
+[224/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER when will it start [SL:WEATHER_ATTRIBUTE hai'  14.8s
+[225/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER i need to [SL:TODO run the dishwasher ] '  17.7s
+[226/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Are there any [SL:WEATHER_ATTRIBUTE tropical'  15.8s
+[227/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Any chance of [SL:WEATHER_ATTRIBUTE rain ] ['  15.5s
+[228/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER Should [SL:PERSON_REMINDED I ] pack a po'  16.1s
+[229/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will there be [SL:WEATHER_ATTRIBUTE snow ] ['  15.5s
+[230/1000] running n/a  gen=62tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Abby ] and [S'  20.0s
+[231/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE lightning ]'  14.7s
+[232/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO watch the '  19.4s
+[233/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER will there be a [SL:WEATHER_ATTRIBUTE storm '  15.6s
+[234/1000] running n/a  gen=28tok  out="[IN:GET_WEATHER what 's the [SL:WEATHER_ATTRIBUTE humidity ]"  15.6s
+[235/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER Is there going to be a lot of [SL:WEATHER_AT'  16.8s
+[236/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE storm ] war'  14.5s
+[237/1000] running n/a  gen=38tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  16.9s
+[238/1000] running n/a  gen=30tok  out='[IN:DELETE_REMINDER Delete the reminder about [SL:TODO a lun'  15.9s
+[239/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[240/1000] running n/a  gen=15tok  out='[IN:GET_WEATHER What does the weather look like ? ]'  14.0s
+[241/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  17.4s
+[242/1000] running n/a  gen=21tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO review resume'  14.7s
+[243/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.4s
+[244/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER is it going to be [SL:WEATHER_ATTRIBUTE rain'  16.1s
+[245/1000] running n/a  gen=26tok  out="[IN:DELETE_REMINDER I don't need any more reminders about [S"  15.5s
+[246/1000] running n/a  gen=14tok  out='[IN:GET_WEATHER What is the current temperature ? ]'  13.9s
+[247/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER can you remind [SL:PERSON_REMINDED cade '  19.9s
+[248/1000] running n/a  gen=32tok  out='[IN:GET_WEATHER Will I need to put on the [SL:WEATHER_ATTRIB'  16.3s
+[249/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER Delete the reminder about [SL:TODO the f'  16.3s
+[250/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Should I bring my [SL:WEATHER_ATTRIBUTE umbr'  14.9s
+[251/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:TODO Madison H'  18.1s
+[252/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER What day will be the [SL:WEATHER_ATTRIBUTE w'  16.1s
+[253/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Miam'  14.5s
+[254/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER what kind of weather will i see [SL:DATE_TIM'  14.9s
+[255/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  20.7s
+[256/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Saphiya ] and'  18.9s
+[257/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  18.8s
+[258/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Whats the [SL:WEATHER_ATTRIBUTE high ] [SL:D'  15.5s
+[259/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] of [SL:T'  17.5s
+[260/1000] running n/a  gen=67tok  out='[IN:CREATE_REMINDER Set up [SL:RECURRING_DATE_TIME [IN:GET_R'  20.8s
+[261/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE cold ] [SL:'  15.3s
+[262/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE cold ] out [SL:D'  15.4s
+[263/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED mom ] [SL:DAT'  17.9s
+[264/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  16.0s
+[265/1000] running n/a  gen=39tok  out='[IN:UPDATE_REMINDER_DATE_TIME Change the time of [SL:TODO th'  17.3s
+[266/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.7s
+[267/1000] running n/a  gen=32tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  16.1s
+[268/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Are we due for [SL:WEATHER_ATTRIBUTE rain ] '  14.6s
+[269/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Is there any [SL:WEATHER_ATTRIBUTE severe ] '  15.8s
+[270/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER I need to [SL:TODO book the hotel ] [SL:'  17.9s
+[271/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.4s
+[272/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER how [SL:WEATHER_ATTRIBUTE hot ] is it ]'  14.4s
+[273/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER DID THE NEWS SAY IT WAS GOING TO BE [SL:WEAT'  17.0s
+[274/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE humi'  15.6s
+[275/1000] running n/a  gen=32tok  out='[IN:GET_WEATHER What will the weather be like for [SL:WEATHE'  16.3s
+[276/1000] running n/a  gen=45tok  out='[IN:DELETE_REMINDER Can you get rid of the reminder for [SL:'  18.1s
+[277/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO tell Ryan tha'  16.4s
+[278/1000] running n/a  gen=78tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  22.7s
+[279/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.5s
+[280/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER Any [SL:WEATHER_ATTRIBUTE tropical depressio'  17.0s
+[281/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.4s
+[282/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER should i wear [SL:WEATHER_ATTRIBUTE pants ] '  15.1s
+[283/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.5s
+[284/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER Create a reminder to [SL:TODO fertilize '  19.1s
+[285/1000] running n/a  gen=13tok  out='[IN:UNSUPPORTED_WEATHER do we need coats ]'  13.8s
+[286/1000] running n/a  gen=32tok  out='[IN:GET_REMINDER what reminders do [SL:PERSON_REMINDED I ] h'  16.1s
+[287/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Will I need a [SL:WEATHER_ATTRIBUTE coat ] ?'  14.7s
+[288/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Engl'  15.7s
+[289/1000] running n/a  gen=22tok  out="[IN:GET_WEATHER What 's [SL:DATE_TIME next week ] 's forecas"  14.9s
+[290/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER how long is it going to [SL:WEATHER_ATTRIBUT'  14.8s
+[291/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER What is the temperature going to be [SL:DATE'  15.0s
+[292/1000] running n/a  gen=23tok  out='[IN:DELETE_REMINDER Delete the reminder to [SL:TODO make a h'  15.0s
+[293/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Do I need [SL:WEATHER_ATTRIBUTE rain ] boots'  14.8s
+[294/1000] running n/a  gen=27tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] [SL:TODO'  15.5s
+[295/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.7s
+[296/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER How much [SL:WEATHER_ATTRIBUTE snow ] does ['  15.6s
+[297/1000] running n/a  gen=32tok  out='[IN:SEND_MESSAGE I need to contact [SL:RECIPIENT Kim ] [SL:D'  16.2s
+[298/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER What is [SL:LOCATION my travel forecast ] fo'  16.5s
+[299/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE cloudy ] [S'  15.5s
+[300/1000] running 0.603  gen=35tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.4s
+[301/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.6s
+[302/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE humidity ]'  15.5s
+[303/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Make a reminder about [SL:TODO [IN:GET_E'  19.2s
+[304/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER what is the chance of [SL:WEATHER_ATTRIBUTE '  15.8s
+[305/1000] running n/a  gen=20tok  out='[IN:DELETE_REMINDER Remove the remind about [SL:TODO gym nig'  14.6s
+[306/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER should i [SL:WEATHER_ATTRIBUTE wear ] [SL:WE'  16.2s
+[307/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.8s
+[308/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER remind me [SL:RECURRING_DATE_TIME [IN:GE'  17.9s
+[309/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER delete the reminder for [SL:TODO mentors'  16.3s
+[310/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Set a [SL:RECURRING_DATE_TIME [IN:GET_RE'  18.5s
+[311/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Will I need an [SL:WEATHER_ATTRIBUTE umbrell'  15.4s
+[312/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER What is the weather in [SL:LOCATION New York'  14.8s
+[313/1000] running n/a  gen=65tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  20.5s
+[314/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.5s
+[315/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What will the weather be like [SL:DATE_TIME '  15.0s
+[316/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER What is going to be the [SL:WEATHER_ATTRIBUT'  17.1s
+[317/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.7s
+[318/1000] running n/a  gen=135tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  29.4s
+[319/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE flood ] war'  16.2s
+[320/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER should I bring an [SL:WEATHER_ATTRIBUTE umbr'  14.5s
+[321/1000] running n/a  gen=34tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.6s
+[322/1000] running n/a  gen=26tok  out='[IN:DELETE_REMINDER Remove the reminder to [SL:TODO take my '  15.5s
+[323/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER weather [SL:DATE_TIME for the week ] ]'  14.3s
+[324/1000] running n/a  gen=70tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.5s
+[325/1000] running n/a  gen=32tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.3s
+[326/1000] running n/a  gen=72tok  out='[IN:CREATE_REMINDER Please remind [SL:PERSON_REMINDED me ] ['  21.6s
+[327/1000] running n/a  gen=35tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  16.5s
+[328/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE cold ] is it suppo'  15.7s
+[329/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER What are the chances of [SL:WEATHER_ATTRIBUT'  16.0s
+[330/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER I want to delete [SL:DATE_TIME tomorrow '  16.4s
+[331/1000] running n/a  gen=55tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  19.2s
+[332/1000] running n/a  gen=36tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Ruby ] about '  16.6s
+[333/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the weather in [SL:LOCATION Quebec ]'  14.6s
+[334/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER [SL:LOCATION London ] weather [SL:DATE_TIME '  15.0s
+[335/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER what days will it be [SL:WEATHER_ATTRIBUTE w'  15.8s
+[336/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER what the [SL:WEATHER_ATTRIBUTE humidity ] li'  16.4s
+[337/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE cold'  16.1s
+[338/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER is there a [SL:WEATHER_ATTRIBUTE thunderstor'  15.6s
+[339/1000] running n/a  gen=33tok  out="[IN:CREATE_REMINDER Don't forget to remind [SL:PERSON_REMIND"  16.2s
+[340/1000] running n/a  gen=29tok  out="[IN:GET_WEATHER What 's the weather forecast [SL:DATE_TIME f"  15.9s
+[341/1000] running n/a  gen=41tok  out='[IN:GET_WEATHER Is there [SL:WEATHER_ATTRIBUTE rain ] in the'  17.4s
+[342/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.3s
+[343/1000] running n/a  gen=37tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  16.9s
+[344/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  17.1s
+[345/1000] running n/a  gen=25tok  out='[IN:GET_REMINDER_AMOUNT Are there any more reminders set [SL'  15.3s
+[346/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE storm ] ? ]'  14.6s
+[347/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER forecast [SL:DATE_TIME for next week ] pleas'  14.4s
+[348/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Julie ] of [S'  20.5s
+[349/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER Can you alert [SL:PERSON_REMINDED me ] ['  19.2s
+[350/1000] running n/a  gen=39tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] does it get '  17.3s
+[351/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER Chance of [SL:WEATHER_ATTRIBUTE rain ] ]'  14.2s
+[352/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER should I wear a [SL:WEATHER_ATTRIBUTE sweate'  14.6s
+[353/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER How long will it be [SL:WEATHER_ATTRIBUTE ra'  15.8s
+[354/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER what is the weather [SL:DATE_TIME at 1 pm to'  15.0s
+[355/1000] running n/a  gen=21tok  out="[IN:GET_WEATHER How 's the temperature in [SL:LOCATION Honol"  14.7s
+[356/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.0s
+[357/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER Find out what the temperature is going to be'  15.5s
+[358/1000] running n/a  gen=29tok  out='[IN:CREATE_REMINDER Set a reminder [SL:DATE_TIME for Friday '  16.1s
+[359/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER Cancel my reminder for [SL:TODO court ] '  16.4s
+[360/1000] running n/a  gen=14tok  out="[IN:GET_WEATHER what 's the temperature now ]"  13.8s
+[361/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER tell me the [SL:WEATHER_ATTRIBUTE temperatur'  14.4s
+[362/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO grab paper to'  17.3s
+[363/1000] running n/a  gen=72tok  out='[IN:CREATE_REMINDER [SL:PERSON_REMINDED My ] company has rel'  21.9s
+[364/1000] running n/a  gen=20tok  out='[IN:DELETE_REMINDER Delete [SL:TODO buy dog food ] reminder '  14.5s
+[365/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER should I bring an [SL:WEATHER_ATTRIBUTE umbr'  16.7s
+[366/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER Set up a reminder that [SL:TODO [IN:GET_'  19.3s
+[367/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  20.2s
+[368/1000] running n/a  gen=36tok  out='[IN:CREATE_REMINDER Please remind [SL:PERSON_REMINDED me ] t'  16.7s
+[369/1000] running n/a  gen=28tok  out="[IN:GET_WEATHER What 's the [SL:WEATHER_ATTRIBUTE high ] [SL"  15.7s
+[370/1000] running n/a  gen=20tok  out="[IN:GET_WEATHER What 's it like [SL:LOCATION outside ] ? ]"  14.7s
+[371/1000] running n/a  gen=55tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the team ] ab'  19.2s
+[372/1000] running n/a  gen=36tok  out='[IN:DELETE_REMINDER Remove an alert to [SL:TODO walk the dog'  16.9s
+[373/1000] running n/a  gen=52tok  out='[IN:UPDATE_REMINDER_TODO Modify the [SL:TODO bus reminder ] '  18.8s
+[374/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER Remove the alert on [SL:PERSON_REMINDED '  16.4s
+[375/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE sunny ] enough t'  16.8s
+[376/1000] running n/a  gen=29tok  out='[IN:CREATE_REMINDER set up a reminder for [SL:TODO yoga clas'  15.9s
+[377/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  16.1s
+[378/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  16.0s
+[379/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE hot ] [SL:LOCATI'  15.2s
+[380/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE warm ] will it be '  16.1s
+[381/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  18.2s
+[382/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What time will it [SL:WEATHER_ATTRIBUTE rain'  15.7s
+[383/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[384/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  15.5s
+[385/1000] running n/a  gen=84tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  23.1s
+[386/1000] running n/a  gen=27tok  out='[IN:DELETE_REMINDER Delete [SL:AMOUNT all ] reminders [SL:DA'  15.5s
+[387/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] of [SL:T'  18.6s
+[388/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.7s
+[389/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER How many days of [SL:WEATHER_ATTRIBUTE sunsh'  15.7s
+[390/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER what is the [SL:DATE_TIME three day ] foreca'  15.8s
+[391/1000] running n/a  gen=65tok  out='[IN:CREATE_REMINDER I need to [SL:TODO [IN:SEND_MESSAGE emai'  20.8s
+[392/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.6s
+[393/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[394/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER will i need a [SL:WEATHER_ATTRIBUTE coat ] ['  15.5s
+[395/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER when is is going to get [SL:WEATHER_ATTRIBUT'  14.7s
+[396/1000] running n/a  gen=34tok  out='[IN:DELETE_REMINDER Delete the reminder for [SL:TODO the bro'  16.6s
+[397/1000] running n/a  gen=52tok  out='[IN:UPDATE_REMINDER_DATE_TIME change [SL:PERSON_REMINDED my '  18.9s
+[398/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Reminds [SL:PERSON_REMINDED me ] about ['  17.3s
+[399/1000] running n/a  gen=56tok  out='[IN:GET_REMINDER [SL:METHOD_RETRIEVAL_REMINDER WHAT ] [SL:PE'  19.4s
+[400/1000] running 0.614  gen=63tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.3s
+[401/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE temp ] [SL'  15.4s
+[402/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE raining ] i'  16.4s
+[403/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER should i wear a [SL:WEATHER_ATTRIBUTE jacket'  15.5s
+[404/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Ashley ] to ['  17.1s
+[405/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Should I wear a [SL:WEATHER_ATTRIBUTE jacket'  15.6s
+[406/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  18.4s
+[407/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE flood ] war'  15.4s
+[408/1000] running n/a  gen=18tok  out='[IN:DELETE_REMINDER delete the [SL:TODO cheese ] reminder ]'  14.3s
+[409/1000] running n/a  gen=37tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] [SL:TODO'  16.8s
+[410/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.6s
+[411/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER what is the current temperature in [SL:LOCAT'  14.7s
+[412/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Should I [SL:WEATHER_ATTRIBUTE carry ] an [S'  16.6s
+[413/1000] running n/a  gen=55tok  out='[IN:CREATE_REMINDER Make a reminder [SL:RECURRING_DATE_TIME '  19.2s
+[414/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.6s
+[415/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO turn oven off'  18.7s
+[416/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.5s
+[417/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Will we get any [SL:WEATHER_ATTRIBUTE snow ]'  15.9s
+[418/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER remind me to [SL:TODO take my meds ] [SL'  18.7s
+[419/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER How long is it going to [SL:WEATHER_ATTRIBUT'  15.1s
+[420/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.8s
+[421/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER will the weather be [SL:WEATHER_ATTRIBUTE go'  15.8s
+[422/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER Show me the [SL:DATE_TIME 10 day ] forecast '  15.3s
+[423/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER What will the weather be like [SL:DATE_TIME '  15.5s
+[424/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[425/1000] running n/a  gen=34tok  out='[IN:DELETE_REMINDER Cancel the [SL:TODO homeschool co - op ]'  16.5s
+[426/1000] running n/a  gen=24tok  out='[IN:CREATE_REMINDER Set up and reminder for [SL:TODO the fir'  15.2s
+[427/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER Humidity [SL:DATE_TIME for this week ] ]'  14.5s
+[428/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Will I need a [SL:WEATHER_ATTRIBUTE jacket ]'  15.6s
+[429/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER will I need a [SL:WEATHER_ATTRIBUTE jacket ]'  14.7s
+[430/1000] running n/a  gen=39tok  out='[IN:UPDATE_REMINDER_DATE_TIME change [SL:PERSON_REMINDED my '  17.1s
+[431/1000] running n/a  gen=32tok  out='[IN:DELETE_REMINDER Cancel [SL:AMOUNT all ] [SL:TODO weather'  16.1s
+[432/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER remind me [SL:RECURRING_DATE_TIME [IN:GE'  18.4s
+[433/1000] running n/a  gen=19tok  out='[IN:DELETE_REMINDER Delete the [SL:TODO homework ] reminder '  14.5s
+[434/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE wind ] spe'  15.6s
+[435/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for next '  14.8s
+[436/1000] running n/a  gen=11tok  out='[IN:GET_WEATHER las vegas weather ]'  13.4s
+[437/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE sleet ]'  15.9s
+[438/1000] running n/a  gen=27tok  out="[IN:GET_WEATHER what 's the [SL:WEATHER_ATTRIBUTE temp ] in "  15.5s
+[439/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER Please set a reminder to [SL:TODO leave '  19.9s
+[440/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER What is the forecast [SL:WEATHER_ATTRIBUTE h'  16.3s
+[441/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.6s
+[442/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER hi bot , tell me the temperature [SL:DATE_TI'  14.9s
+[443/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Will there be any [SL:WEATHER_ATTRIBUTE rain'  15.9s
+[444/1000] running n/a  gen=71tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.5s
+[445/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER what is the temperature [SL:DATE_TIME right '  14.6s
+[446/1000] running n/a  gen=28tok  out='[IN:CREATE_REMINDER Reminder of [SL:TODO prayer time ] [SL:D'  15.7s
+[447/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER will it [SL:WEATHER_ATTRIBUTE rain ] in [SL:'  16.4s
+[448/1000] running n/a  gen=57tok  out='[IN:UPDATE_REMINDER_DATE_TIME Modify the reminder for [SL:TO'  19.6s
+[449/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED john ] to [SL'  17.2s
+[450/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER Show me the [SL:PERIOD hourly ] weather ]'  14.4s
+[451/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE humidity ]'  15.4s
+[452/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Should I [SL:WEATHER_ATTRIBUTE carry ] an [S'  16.6s
+[453/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Do I need [SL:WEATHER_ATTRIBUTE rain ] boots'  15.6s
+[454/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Mom ] and [SL'  18.5s
+[455/1000] running n/a  gen=38tok  out='[IN:GET_REMINDER What reminders , if any , do [SL:PERSON_REM'  17.2s
+[456/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER will there be a lot of [SL:WEATHER_ATTRIBUTE'  15.9s
+[457/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Set up reminder for [SL:TODO live video '  16.9s
+[458/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  16.5s
+[459/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.8s
+[460/1000] running n/a  gen=22tok  out="[IN:GET_WEATHER what 's the weather like in [SL:LOCATION Bra"  14.8s
+[461/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Do I need a [SL:WEATHER_ATTRIBUTE coat ] in '  16.6s
+[462/1000] running n/a  gen=31tok  out='[IN:CREATE_ALARM Can you set another [SL:PERIOD daily ] alar'  16.1s
+[463/1000] running n/a  gen=29tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  15.7s
+[464/1000] running n/a  gen=41tok  out='[IN:GET_WEATHER How long will it [SL:WEATHER_ATTRIBUTE rain '  17.0s
+[465/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER When will it be [SL:WEATHER_ATTRIBUTE sunny '  16.8s
+[466/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER Create a reminder about [SL:TODO [IN:GET'  17.8s
+[467/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE clear ] enough f'  16.5s
+[468/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What is in the weather forecast [SL:DATE_TIM'  14.8s
+[469/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER When is the [SL:WEATHER_ATTRIBUTE rain ] sup'  15.0s
+[470/1000] running n/a  gen=24tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO schedule a'  15.2s
+[471/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE humid ] is it in ['  16.4s
+[472/1000] running n/a  gen=45tok  out='[IN:DELETE_REMINDER Delete the reminder for [SL:PERSON_REMIN'  18.0s
+[473/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Set a [SL:RECURRING_DATE_TIME [IN:GET_RE'  18.7s
+[474/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER should I wear [SL:WEATHER_ATTRIBUTE jeans ] '  15.4s
+[475/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER I need to [SL:TODO get my taxes in the m'  16.8s
+[476/1000] running n/a  gen=36tok  out="[IN:CREATE_REMINDER Remind about [SL:TODO the school 's fiel"  16.7s
+[477/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE hail ] '  15.7s
+[478/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.3s
+[479/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER Can you set up a [SL:RECURRING_DATE_TIME'  20.8s
+[480/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  19.9s
+[481/1000] running n/a  gen=39tok  out='[IN:GET_WEATHER Will the [SL:WEATHER_ATTRIBUTE hurricane ] a'  17.1s
+[482/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER what is the temperature going to be [SL:DATE'  15.0s
+[483/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER where is [SL:WEATHER_ATTRIBUTE thunderstorm '  14.2s
+[484/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER what is the [SL:WEATHER_ATTRIBUTE wind ] lik'  15.5s
+[485/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER How much [SL:WEATHER_ATTRIBUTE rain ] is exp'  16.8s
+[486/1000] running n/a  gen=47tok  out='[IN:CREATE_REMINDER Alert [SL:PERSON_REMINDED me ] when [SL:'  18.2s
+[487/1000] running n/a  gen=34tok  out='[IN:CREATE_REMINDER Set a reminder [SL:DATE_TIME an hour bef'  16.6s
+[488/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER Set a reminder [SL:DATE_TIME for 6 PM Tu'  16.1s
+[489/1000] running n/a  gen=69tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:RECU'  21.2s
+[490/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER [SL:WEATHER_ATTRIBUTE low ] temperature [SL:'  15.1s
+[491/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for the n'  16.2s
+[492/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the trumpet s'  18.1s
+[493/1000] running n/a  gen=41tok  out='[IN:DELETE_REMINDER delete [SL:PERSON_REMINDED my ] reminder'  17.4s
+[494/1000] running n/a  gen=49tok  out='[IN:UPDATE_REMINDER_DATE_TIME Change the time on the reminde'  18.6s
+[495/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE cold'  15.7s
+[496/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.9s
+[497/1000] running n/a  gen=42tok  out='[IN:GET_REMINDER Should [SL:PERSON_REMINDED I ] bring [SL:TO'  17.3s
+[498/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE hot ] ? ]'  14.4s
+[499/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  15.2s
+[500/1000] running 0.608  gen=44tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.7s
+[501/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE high ] [SL'  15.7s
+[502/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Will the [SL:WEATHER_ATTRIBUTE high temps ] '  16.4s
+[503/1000] running n/a  gen=36tok  out='[IN:CREATE_REMINDER Set up an alert [SL:DATE_TIME 10 minutes'  16.7s
+[504/1000] running n/a  gen=38tok  out='[IN:GET_REMINDER What reminders for [SL:TODO work ] do [SL:P'  17.0s
+[505/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER whats the forecast [SL:DATE_TIME for tomorro'  14.5s
+[506/1000] running n/a  gen=27tok  out='[IN:DELETE_REMINDER Delete [SL:AMOUNT all ] of [SL:DATE_TIME'  15.6s
+[507/1000] running n/a  gen=87tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] [SL:RECU'  23.3s
+[508/1000] running n/a  gen=25tok  out='[IN:DELETE_REMINDER Cancel the reminder [SL:DATE_TIME on Oct'  15.3s
+[509/1000] running n/a  gen=23tok  out='[IN:DELETE_REMINDER Delete the reminder to [SL:TODO make a h'  14.9s
+[510/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER how [SL:WEATHER_ATTRIBUTE hot ] will it be ['  15.4s
+[511/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER What will the weather be like [SL:DATE_TIME '  15.5s
+[512/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER I need to [SL:TODO stop at the store on '  18.6s
+[513/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER set reminder to [SL:TODO check account ]'  18.1s
+[514/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE heat index'  15.0s
+[515/1000] running n/a  gen=68tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Joseph ] of ['  20.7s
+[516/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER whats the weather [SL:DATE_TIME tomorrow mor'  14.6s
+[517/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER how much [SL:WEATHER_ATTRIBUTE snow ] is pre'  14.7s
+[518/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER what does the weather forecast [SL:DATE_TIME'  14.9s
+[519/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER When is it going to [SL:WEATHER_ATTRIBUTE ra'  14.8s
+[520/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.2s
+[521/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Set a [SL:RECURRING_DATE_TIME [IN:GET_RE'  19.9s
+[522/1000] running n/a  gen=69tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  21.0s
+[523/1000] running n/a  gen=69tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.2s
+[524/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER [SL:LOCATION Oklahoma City ] weather [SL:DAT'  15.1s
+[525/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  19.4s
+[526/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE windy ] [SL'  15.3s
+[527/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER Forecast for [SL:LOCATION akron Ohio ] ]'  15.0s
+[528/1000] running n/a  gen=35tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  16.4s
+[529/1000] running n/a  gen=15tok  out='[IN:UNSUPPORTED_WEATHER do i need a sweatshirt ]'  14.0s
+[530/1000] running n/a  gen=35tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO start a 3 hou'  16.9s
+[531/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Will there be [SL:WEATHER_ATTRIBUTE snow ] i'  16.6s
+[532/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE thunderstorming '  15.4s
+[533/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER What will the temperature be [SL:DATE_TIME t'  14.7s
+[534/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.2s
+[535/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE hot ] [SL:D'  15.5s
+[536/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER is [SL:WEATHER_ATTRIBUTE rain ] [SL:DATE_TIM'  15.5s
+[537/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE sunn'  15.6s
+[538/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER delete reminder to [SL:TODO pick up jeff'  16.4s
+[539/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER is there [SL:WEATHER_ATTRIBUTE hail ] in the'  14.7s
+[540/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER how about the [SL:WEATHER_ATTRIBUTE minimum '  14.5s
+[541/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Will the weather be [SL:WEATHER_ATTRIBUTE ni'  16.4s
+[542/1000] running n/a  gen=54tok  out='[IN:DELETE_REMINDER Remove the reminder to [SL:TODO buy a bi'  19.2s
+[543/1000] running n/a  gen=23tok  out='[IN:DELETE_REMINDER Remove the alert about the reminder abou'  15.1s
+[544/1000] running n/a  gen=67tok  out='[IN:UPDATE_REMINDER_DATE_TIME Change [SL:RECURRING_DATE_TIME'  20.4s
+[545/1000] running n/a  gen=16tok  out='[IN:GET_WEATHER weather [SL:DATE_TIME today ] ]'  14.1s
+[546/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER set reminder to [SL:TODO feed jonathan ]'  19.7s
+[547/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  18.8s
+[548/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  17.5s
+[549/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  15.9s
+[550/1000] running n/a  gen=35tok  out='[IN:DELETE_REMINDER Delete the reminder to [SL:TODO [IN:SEND'  16.4s
+[551/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER what is the [SL:WEATHER_ATTRIBUTE air qualit'  15.7s
+[552/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER When will it stop [SL:WEATHER_ATTRIBUTE rain'  14.6s
+[553/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED [IN:GET_CONTA'  19.7s
+[554/1000] running n/a  gen=38tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  17.0s
+[555/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.6s
+[556/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER do i need to wear my coat [SL:DATE_TIME toda'  15.0s
+[557/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Icel'  14.9s
+[558/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER how is the weather in [SL:LOCATION jacksonvi'  15.0s
+[559/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Any days above [SL:WEATHER_ATTRIBUTE ninety '  16.1s
+[560/1000] running n/a  gen=37tok  out='[IN:UNSUPPORTED_WEATHER Should I wear [SL:WEATHER_ATTRIBUTE '  16.8s
+[561/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.0s
+[562/1000] running n/a  gen=24tok  out='[IN:DELETE_REMINDER Remove the reminder about [SL:TODO Phill'  15.1s
+[563/1000] running n/a  gen=28tok  out='[IN:CREATE_REMINDER Set reminder to [SL:TODO get haircut ] ['  15.5s
+[564/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE sunny ] [SL'  15.4s
+[565/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER When will the [SL:WEATHER_ATTRIBUTE storm ] '  15.6s
+[566/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Will I need to wear a [SL:WEATHER_ATTRIBUTE '  15.9s
+[567/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] in [SL:'  16.5s
+[568/1000] running n/a  gen=88tok  out='[IN:CREATE_REMINDER REMIND [SL:PERSON_REMINDED ME ] TO [SL:T'  23.9s
+[569/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER will it [SL:WEATHER_ATTRIBUTE rain ] in [SL:'  16.2s
+[570/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] will it be ['  15.8s
+[571/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.4s
+[572/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  15.9s
+[573/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  16.1s
+[574/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.9s
+[575/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE storm ]'  15.6s
+[576/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Sofa is being delivered [SL:DATE_TIME ne'  17.1s
+[577/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER when will it [SL:WEATHER_ATTRIBUTE rain ] [S'  15.5s
+[578/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Are there any current [SL:WEATHER_ATTRIBUTE '  15.7s
+[579/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER reminder for [SL:TODO doctor apointment '  16.0s
+[580/1000] running n/a  gen=30tok  out='[IN:CREATE_REMINDER Make [SL:PERSON_REMINDED me ] a reminder'  15.9s
+[581/1000] running n/a  gen=32tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  16.3s
+[582/1000] running n/a  gen=25tok  out="[IN:DELETE_REMINDER Delete the reminder for [SL:TODO Lily 's"  15.4s
+[583/1000] running n/a  gen=34tok  out='[IN:CREATE_REMINDER Create a reminder [SL:DATE_TIME for 20 m'  16.7s
+[584/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER is there going to be chances of [SL:WEATHER_'  16.0s
+[585/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  17.3s
+[586/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE windy ] [SL'  15.3s
+[587/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Set up a reminder , to remind [SL:PERSON'  18.1s
+[588/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE raining ] in [SL'  16.5s
+[589/1000] running n/a  gen=29tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  15.8s
+[590/1000] running n/a  gen=17tok  out='[IN:GET_WEATHER Weather [SL:DATE_TIME for today ] ]'  14.1s
+[591/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER How is the weather [SL:DATE_TIME today ] ]'  14.4s
+[592/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE cloudy ] [S'  15.5s
+[593/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER set a reminder / alarm to [SL:TODO take '  16.3s
+[594/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER what are [SL:PERSON_REMINDED my ] reminders'  15.9s
+[595/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Set a reminder for [SL:TODO my daily vit'  18.4s
+[596/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.0s
+[597/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER Could you please remind [SL:PERSON_REMIN'  19.0s
+[598/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE sunny ] [SL'  15.4s
+[599/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER set up [SL:RECURRING_DATE_TIME [IN:GET_R'  19.9s
+[600/1000] running 0.620  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.7s
+[601/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  15.6s
+[602/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Show me the [SL:ORDINAL latest ] weather new'  15.6s
+[603/1000] running n/a  gen=31tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  16.1s
+[604/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[605/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER can you remind [SL:PERSON_REMINDED me ] '  17.6s
+[606/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What will be the [SL:WEATHER_ATTRIBUTE low ]'  15.6s
+[607/1000] running n/a  gen=28tok  out='[IN:GET_REMINDER Are there any reminders for [SL:TODO meetin'  15.7s
+[608/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Is this [SL:WEATHER_ATTRIBUTE umbrella ] wea'  14.6s
+[609/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Create reminder to [SL:TODO pick up CSA '  19.5s
+[610/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER I need to be reminded about [SL:TODO my '  16.4s
+[611/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Should I wear [SL:WEATHER_ATTRIBUTE shorts ]'  14.6s
+[612/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the weather in [SL:LOCATION Spain ] '  14.5s
+[613/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER what is it like [SL:LOCATION outside ] ]'  14.3s
+[614/1000] running n/a  gen=36tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  16.8s
+[615/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER how is the weather [SL:LOCATION outside ] ]'  14.3s
+[616/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  19.9s
+[617/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] is it in [SL'  16.8s
+[618/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.7s
+[619/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE cold ] in [SL:LO'  16.3s
+[620/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  18.2s
+[621/1000] running n/a  gen=18tok  out='[IN:DELETE_REMINDER Delete [SL:TODO laundry ] reminder . ]'  14.3s
+[622/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Set up a reminder [SL:DATE_TIME an hour '  17.4s
+[623/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Will the sun come out [SL:DATE_TIME today ] '  14.8s
+[624/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to get [SL:WEATHER_ATTRIBUTE col'  15.8s
+[625/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER The [SL:TODO kids need a wellness visit '  19.8s
+[626/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER What is going on with the wind [SL:DATE_TIME'  15.2s
+[627/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.6s
+[628/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Tell me the weather [SL:DATE_TIME for tomorr'  14.6s
+[629/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER Give me the forecast [SL:DATE_TIME for this '  14.9s
+[630/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.9s
+[631/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.6s
+[632/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Can you alert [SL:PERSON_REMINDED me ] w'  18.3s
+[633/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] do [SL:T'  16.5s
+[634/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.2s
+[635/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  16.4s
+[636/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE humid ] is it [SL:'  15.4s
+[637/1000] running n/a  gen=34tok  out='[IN:GET_REMINDER What do [SL:PERSON_REMINDED I ] need to be '  16.4s
+[638/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Setup [SL:RECURRING_DATE_TIME [IN:GET_RE'  19.4s
+[639/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER What is the temperature suppose to be [SL:DA'  15.2s
+[640/1000] running n/a  gen=41tok  out='[IN:GET_REMINDER What is on [SL:PERSON_REMINDED my ] reminde'  17.3s
+[641/1000] running n/a  gen=78tok  out='[IN:CREATE_REMINDER Starting [SL:DATE_TIME this week ] , rem'  22.2s
+[642/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE average ] '  15.7s
+[643/1000] running n/a  gen=38tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE good ] weather f'  17.0s
+[644/1000] running n/a  gen=12tok  out='[IN:GET_WEATHER What is the weather ]'  13.5s
+[645/1000] running n/a  gen=23tok  out='[IN:UNSUPPORTED_WEATHER Can I wear shorts to Georgia [SL:DAT'  14.9s
+[646/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE storm ]'  16.8s
+[647/1000] running n/a  gen=21tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  14.7s
+[648/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER When will it [SL:WEATHER_ATTRIBUTE rain ] [S'  15.6s
+[649/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.4s
+[650/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER create a reminder to [SL:TODO send insur'  20.0s
+[651/1000] running n/a  gen=45tok  out='[IN:UPDATE_REMINDER_DATE_TIME move the [SL:TODO party ] remi'  17.9s
+[652/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER is it going to be [SL:WEATHER_ATTRIBUTE fogg'  14.9s
+[653/1000] running n/a  gen=38tok  out='[IN:GET_REMINDER do [SL:PERSON_REMINDED i ] need to [SL:TODO'  17.1s
+[654/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO do 60 squa'  18.9s
+[655/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER when is the [SL:WEATHER_ATTRIBUTE blizzard ]'  15.3s
+[656/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER I am expecting a [SL:TODO Skype call ] b'  20.3s
+[657/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Should I wear [SL:WEATHER_ATTRIBUTE shorts ]'  15.6s
+[658/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER Create a reminder to [SL:TODO buy cheese'  16.1s
+[659/1000] running n/a  gen=38tok  out='[IN:DELETE_REMINDER delete [SL:PERSON_REMINDED my ] reminder'  17.0s
+[660/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Create a reminder to [SL:TODO apply flea'  17.9s
+[661/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER should i [SL:WEATHER_ATTRIBUTE bring ] my [S'  16.4s
+[662/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] would it be '  15.8s
+[663/1000] running n/a  gen=31tok  out='[IN:DELETE_REMINDER Remove the alert on [SL:PERSON_REMINDED '  16.0s
+[664/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:TODO Madison H'  18.2s
+[665/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE low ] [SL:'  15.7s
+[666/1000] running n/a  gen=32tok  out="[IN:GET_WEATHER What 's the current [SL:WEATHER_ATTRIBUTE tr"  16.2s
+[667/1000] running n/a  gen=31tok  out='[IN:GET_REMINDER what are [SL:PERSON_REMINDED my ] reminders'  16.0s
+[668/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  17.3s
+[669/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER Create a reminder to [SL:TODO exercise ]'  19.9s
+[670/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER Weather [SL:DATE_TIME for the weekend ] ]'  14.3s
+[671/1000] running n/a  gen=48tok  out='[IN:GET_WEATHER show me the [SL:ORDINAL next ] [SL:AMOUNT 5 '  18.4s
+[672/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.8s
+[673/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE snowing ] in [SL'  15.6s
+[674/1000] running n/a  gen=21tok  out='[IN:UNSUPPORTED_WEATHER are there [SL:WEATHER_ATTRIBUTE torn'  14.5s
+[675/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER What will the weather be for [SL:LOCATION Fl'  17.0s
+[676/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER is it going to be [SL:WEATHER_ATTRIBUTE sunn'  15.7s
+[677/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER how [SL:WEATHER_ATTRIBUTE cold ] will it be '  15.5s
+[678/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER Weather for [SL:LOCATION London ] [SL:DATE_T'  15.1s
+[679/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER I need to be reminded to [SL:TODO watch '  18.1s
+[680/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER What is the temperature [SL:DATE_TIME tomorr'  14.3s
+[681/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.7s
+[682/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Will there be [SL:WEATHER_ATTRIBUTE rain ] i'  15.6s
+[683/1000] running n/a  gen=29tok  out='[IN:GET_REMINDER should [SL:PERSON_REMINDED i ] take a jacke'  15.9s
+[684/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  20.7s
+[685/1000] running n/a  gen=47tok  out='[IN:CREATE_REMINDER I have a [SL:TODO webinar ] [SL:DATE_TIM'  18.1s
+[686/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER Any [SL:WEATHER_ATTRIBUTE frost ] alerts ? ]'  14.3s
+[687/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE humid ] is it ? ]'  14.6s
+[688/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] of [SL:T'  20.2s
+[689/1000] running n/a  gen=24tok  out="[IN:GET_WEATHER What 's the forecast like [SL:DATE_TIME for "  15.0s
+[690/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE hot ] [SL:DATE_T'  16.3s
+[691/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  19.2s
+[692/1000] running n/a  gen=91tok  out='[IN:CREATE_REMINDER Create [SL:RECURRING_DATE_TIME [IN:GET_R'  23.6s
+[693/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Sarah ] that '  19.8s
+[694/1000] running n/a  gen=34tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE cold ] in [SL:LO'  16.4s
+[695/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER Do I need a [SL:WEATHER_ATTRIBUTE parka ] in'  16.9s
+[696/1000] running n/a  gen=22tok  out='[IN:UNSUPPORTED_WEATHER Is there going to be a change in the'  15.1s
+[697/1000] running n/a  gen=32tok  out='[IN:GET_WEATHER What time is the [SL:WEATHER_ATTRIBUTE storm'  16.1s
+[698/1000] running n/a  gen=48tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.3s
+[699/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  16.2s
+[700/1000] running 0.605  gen=36tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] will it get '  16.7s
+[701/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.5s
+[702/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER WILL IT BE [SL:WEATHER_ATTRIBUTE COLD ] [SL:'  15.7s
+[703/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Create a reminder to [SL:TODO get the ca'  17.2s
+[704/1000] running n/a  gen=26tok  out='[IN:DELETE_REMINDER Remove [SL:AMOUNT all ] reminders [SL:DA'  15.3s
+[705/1000] running n/a  gen=76tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED kris ] to [SL'  21.8s
+[706/1000] running n/a  gen=31tok  out='[IN:DELETE_REMINDER Remove the alert to [SL:TODO make shakes'  15.8s
+[707/1000] running n/a  gen=56tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  19.2s
+[708/1000] running n/a  gen=39tok  out='[IN:GET_WEATHER WHAT WILL THE [SL:WEATHER_ATTRIBUTE LOW ] [S'  17.1s
+[709/1000] running n/a  gen=62tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Abby ] and [S'  20.0s
+[710/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.6s
+[711/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.5s
+[712/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  19.9s
+[713/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.8s
+[714/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the temperature in [SL:LOCATION Miam'  14.8s
+[715/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it supposed to [SL:WEATHER_ATTRIBUTE snow'  15.9s
+[716/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER How much [SL:WEATHER_ATTRIBUTE snow ] will w'  15.8s
+[717/1000] running n/a  gen=16tok  out='[IN:GET_WEATHER weather at [SL:LOCATION work ] ]'  14.1s
+[718/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for tomor'  15.6s
+[719/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER am I going to need an [SL:WEATHER_ATTRIBUTE '  15.8s
+[720/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  17.1s
+[721/1000] running n/a  gen=24tok  out='[IN:CREATE_REMINDER set a reminder for [SL:TODO school orien'  15.3s
+[722/1000] running n/a  gen=35tok  out='[IN:CREATE_REMINDER Set [SL:TODO Birthday dinner ] reminder '  16.6s
+[723/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.9s
+[724/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Will I need a [SL:WEATHER_ATTRIBUTE jacket ]'  15.8s
+[725/1000] running n/a  gen=55tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO check in on A'  19.3s
+[726/1000] running n/a  gen=48tok  out='[IN:GET_REMINDER [SL:METHOD_RETRIEVAL_REMINDER Show ] [SL:PE'  18.2s
+[727/1000] running n/a  gen=24tok  out='[IN:DELETE_REMINDER Remove the reminder about [SL:TODO bakin'  15.1s
+[728/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.2s
+[729/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER Can you set a reminder to [SL:TODO make '  16.4s
+[730/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Do I need [SL:WEATHER_ATTRIBUTE rain ] gear '  14.7s
+[731/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER what is the [SL:WEATHER_ATTRIBUTE temp ] in '  15.8s
+[732/1000] running n/a  gen=20tok  out='[IN:DELETE_REMINDER DELETE REMINDER TO [SL:TODO PROCESS APPL'  14.6s
+[733/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER are we under a [SL:WEATHER_ATTRIBUTE weather'  14.8s
+[734/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE low ] [SL:'  15.5s
+[735/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.6s
+[736/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER When is it going to [SL:WEATHER_ATTRIBUTE ra'  15.8s
+[737/1000] running n/a  gen=64tok  out='[IN:UPDATE_REMINDER_DATE_TIME Change [SL:PERSON_REMINDED my '  20.4s
+[738/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.7s
+[739/1000] running n/a  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  21.7s
+[740/1000] running n/a  gen=28tok  out="[IN:GET_WEATHER What is [SL:DATE_TIME today ] 's [SL:WEATHER"  15.7s
+[741/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER Will [SL:PERSON_REMINDED i ] need a [SL:WEAT'  16.7s
+[742/1000] running n/a  gen=18tok  out='[IN:DELETE_REMINDER Remove the [SL:TODO cooking ] reminder ]'  14.5s
+[743/1000] running n/a  gen=33tok  out='[IN:GET_REMINDER Will [SL:PERSON_REMINDED I ] need [SL:TODO '  16.3s
+[744/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] of [SL:T'  18.1s
+[745/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] is it in [SL'  15.3s
+[746/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER what will the weather be like [SL:DATE_TIME '  15.8s
+[747/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Show me a [SL:DATE_TIME 3 day ] forecast for'  16.0s
+[748/1000] running n/a  gen=34tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO watch the bas'  16.6s
+[749/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER How high are the wind gusts during this stor'  14.6s
+[750/1000] running n/a  gen=35tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  16.5s
+[751/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE sunny ] [SL'  15.5s
+[752/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.2s
+[753/1000] running n/a  gen=55tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  19.4s
+[754/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Event committ'  17.7s
+[755/1000] running n/a  gen=54tok  out='[IN:CREATE_REMINDER Create a reminder for [SL:PERSON_REMINDE'  19.0s
+[756/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Do I need to take my [SL:WEATHER_ATTRIBUTE u'  15.8s
+[757/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER How soon can we expect [SL:WEATHER_ATTRIBUTE'  14.9s
+[758/1000] running n/a  gen=101tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  25.2s
+[759/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Will it be [SL:WEATHER_ATTRIBUTE sunny or st'  15.8s
+[760/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER How much [SL:WEATHER_ATTRIBUTE snow ] are th'  15.0s
+[761/1000] running n/a  gen=27tok  out='[IN:DELETE_REMINDER Delete [SL:AMOUNT all ] reminders [SL:DA'  15.6s
+[762/1000] running n/a  gen=52tok  out="[IN:CREATE_REMINDER I can't miss [SL:TODO dress rehearsal ] "  19.0s
+[763/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER What is the [SL:DATE_TIME five day ] forecas'  15.6s
+[764/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE sunny ] [SL'  15.6s
+[765/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO take the r'  20.4s
+[766/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER What is the weather in [SL:LOCATION Chapel H'  15.9s
+[767/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER [SL:PERSON_REMINDED Tristan ] cannot mis'  18.0s
+[768/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.7s
+[769/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] will it be ['  16.0s
+[770/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Will there be a chance of [SL:WEATHER_ATTRIB'  15.9s
+[771/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Do I need an [SL:WEATHER_ATTRIBUTE umbrella '  14.7s
+[772/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Should I wear a [SL:WEATHER_ATTRIBUTE coat ]'  15.6s
+[773/1000] running n/a  gen=38tok  out='[IN:UPDATE_REMINDER_DATE_TIME Change the time for [SL:DATE_T'  16.9s
+[774/1000] running n/a  gen=22tok  out="[IN:GET_WEATHER What 's the weather in [SL:LOCATION New York"  14.9s
+[775/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER What will the weather be like in [SL:LOCATIO'  16.6s
+[776/1000] running n/a  gen=49tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.4s
+[777/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Should I take my [SL:WEATHER_ATTRIBUTE umbre'  14.5s
+[778/1000] running n/a  gen=40tok  out='[IN:GET_REMINDER_AMOUNT How many [SL:TODO doctor appointment'  17.2s
+[779/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Do I need an [SL:WEATHER_ATTRIBUTE umbrella '  14.6s
+[780/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER set a reminder to [SL:TODO take the tras'  19.1s
+[781/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER when will it [SL:WEATHER_ATTRIBUTE snow ] [S'  15.2s
+[782/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE windy ] [SL:LOCA'  15.3s
+[783/1000] running n/a  gen=38tok  out='[IN:DELETE_REMINDER Delete reminders [SL:PERSON_REMINDED I ]'  17.0s
+[784/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER Do I need to wear a [SL:WEATHER_ATTRIBUTE ja'  16.7s
+[785/1000] running n/a  gen=52tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  19.2s
+[786/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.8s
+[787/1000] running n/a  gen=35tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] [SL:TODO'  16.6s
+[788/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:TODO an oil ch'  18.6s
+[789/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Create a reminder to [SL:TODO check my i'  17.8s
+[790/1000] running n/a  gen=29tok  out="[IN:GET_WEATHER What 's the forecast [SL:DATE_TIME next week"  15.8s
+[791/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER set a reminder that [SL:TODO [IN:GET_EVE'  19.4s
+[792/1000] running n/a  gen=20tok  out='[IN:DELETE_REMINDER delete the reminder about [SL:TODO buyin'  14.6s
+[793/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is there a [SL:WEATHER_ATTRIBUTE thunderstor'  15.7s
+[794/1000] running n/a  gen=29tok  out="[IN:GET_WEATHER what 's the [SL:WEATHER_ATTRIBUTE hottest ] "  15.8s
+[795/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the hiking gr'  17.6s
+[796/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] [SL:TODO'  18.2s
+[797/1000] running n/a  gen=13tok  out='[IN:GET_WEATHER what is the temperature ? ]'  13.7s
+[798/1000] running n/a  gen=70tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.1s
+[799/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  16.9s
+[800/1000] running 0.602  gen=42tok  out='[IN:CREATE_REMINDER SET UP REMINDERS TO [SL:TODO PAY CREDIT '  17.9s
+[801/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.0s
+[802/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED Justin ] to ['  19.0s
+[803/1000] running n/a  gen=33tok  out="[IN:GET_WEATHER What 's the weather at [SL:LOCATION San Fran"  16.4s
+[804/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER Tell me the [SL:LOCATION [IN:GET_LOCATION [S'  16.0s
+[805/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.4s
+[806/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is there [SL:WEATHER_ATTRIBUTE hail ] projec'  15.7s
+[807/1000] running n/a  gen=15tok  out='[IN:GET_WEATHER [SL:LOCATION Chicago ] weather ]'  13.9s
+[808/1000] running n/a  gen=12tok  out='[IN:GET_WEATHER Show me the temperature ]'  13.5s
+[809/1000] running n/a  gen=36tok  out='[IN:CREATE_REMINDER Can you set a reminder to [SL:TODO turn '  16.8s
+[810/1000] running n/a  gen=38tok  out='[IN:GET_WEATHER What is the chance of [SL:WEATHER_ATTRIBUTE '  17.1s
+[811/1000] running n/a  gen=28tok  out='[IN:DELETE_REMINDER cancel the reminder for [SL:TODO biology'  15.6s
+[812/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE snowing ] [SL:LO'  15.2s
+[813/1000] running n/a  gen=9tok  out='[IN:GET_WEATHER temperature ]'  13.0s
+[814/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER [SL:PERSON_REMINDED me ] [SL:TODO before'  16.5s
+[815/1000] running n/a  gen=44tok  out='[IN:DELETE_REMINDER Delete the reminder to [SL:TODO tell [SL'  17.8s
+[816/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.1s
+[817/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE pollen ] c'  15.9s
+[818/1000] running n/a  gen=59tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.9s
+[819/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  19.8s
+[820/1000] running n/a  gen=35tok  out='[IN:CREATE_REMINDER Should [SL:PERSON_REMINDED I ] bring [SL'  16.6s
+[821/1000] running n/a  gen=43tok  out='[IN:GET_REMINDER [SL:METHOD_RETRIEVAL_REMINDER Read ] [SL:AM'  17.7s
+[822/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER What will be the temperature [SL:DATE_TIME t'  14.7s
+[823/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.6s
+[824/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER what is the weather in [SL:LOCATION Seattle '  14.7s
+[825/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Do I need [SL:WEATHER_ATTRIBUTE scarf ] ? ]'  14.6s
+[826/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.2s
+[827/1000] running n/a  gen=58tok  out='[IN:CREATE_REMINDER SET REMINDER TO [SL:TODO LOG HOURS ] [SL'  19.5s
+[828/1000] running n/a  gen=24tok  out="[IN:GET_WEATHER What 's the weather going to be [SL:DATE_TIM"  15.2s
+[829/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Please schedule a reminder [SL:DATE_TIME'  17.0s
+[830/1000] running n/a  gen=39tok  out="[IN:CREATE_REMINDER I need a reminder so I don't forget abou"  17.3s
+[831/1000] running n/a  gen=37tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  16.7s
+[832/1000] running n/a  gen=29tok  out="[IN:GET_WEATHER What 's the [SL:DATE_TIME weekend ] weather "  15.8s
+[833/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.5s
+[834/1000] running n/a  gen=22tok  out='[IN:GET_REMINDER What are the reminders [SL:DATE_TIME this S'  14.9s
+[835/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[836/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.3s
+[837/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.7s
+[838/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.4s
+[839/1000] running n/a  gen=24tok  out='[IN:CREATE_REMINDER will need [SL:TODO shovel ] [SL:DATE_TIM'  15.1s
+[840/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER Is [SL:WEATHER_ATTRIBUTE snow ] predicted ? '  14.4s
+[841/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER Whats the weather [SL:DATE_TIME for today ] '  14.6s
+[842/1000] running n/a  gen=21tok  out="[IN:GET_WEATHER What 's the weather [SL:DATE_TIME tomorrow ]"  14.5s
+[843/1000] running n/a  gen=32tok  out='[IN:GET_WEATHER Does it [SL:WEATHER_ATTRIBUTE rain ] in [SL:'  16.2s
+[844/1000] running n/a  gen=43tok  out='[IN:GET_WEATHER I need to know if it will be [SL:WEATHER_ATT'  17.7s
+[845/1000] running n/a  gen=29tok  out='[IN:DELETE_REMINDER Remove the alert for [SL:TODO dinner wit'  15.8s
+[846/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER is it good [SL:WEATHER_ATTRIBUTE swimming ] '  15.6s
+[847/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  16.0s
+[848/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.2s
+[849/1000] running n/a  gen=31tok  out='[IN:DELETE_REMINDER Cancel the reminder for [SL:TODO Volleyb'  16.4s
+[850/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE cold ] will it be '  15.8s
+[851/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER how [SL:WEATHER_ATTRIBUTE rainy ] is it in ['  16.4s
+[852/1000] running n/a  gen=75tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:RECU'  21.8s
+[853/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.5s
+[854/1000] running n/a  gen=48tok  out='[IN:DELETE_REMINDER Get rid of the reminder about [SL:TODO ['  18.4s
+[855/1000] running n/a  gen=28tok  out='[IN:CREATE_REMINDER Reminder about [SL:TODO the party ] [SL:'  15.7s
+[856/1000] running n/a  gen=32tok  out="[IN:GET_WEATHER What 's the [SL:WEATHER_ATTRIBUTE high ] tem"  16.1s
+[857/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] that [SL'  18.7s
+[858/1000] running n/a  gen=46tok  out='[IN:GET_WEATHER Is the [SL:WEATHER_ATTRIBUTE air pressure ] '  18.0s
+[859/1000] running n/a  gen=41tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the agoraphob'  17.4s
+[860/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER hows the [SL:WEATHER_ATTRIBUTE humidity ] in'  15.8s
+[861/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER What is the weather like in [SL:LOCATION Mer'  15.9s
+[862/1000] running n/a  gen=19tok  out='[IN:GET_SUNSET When is sunset [SL:DATE_TIME tonight ] ]'  14.2s
+[863/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE sunn'  15.7s
+[864/1000] running n/a  gen=28tok  out='[IN:DELETE_REMINDER Cancel [SL:TODO school meeting ] reminde'  15.6s
+[865/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER What will the weather in [SL:LOCATION Baltim'  16.0s
+[866/1000] running n/a  gen=34tok  out='[IN:GET_REMINDER_AMOUNT How many reminders do [SL:PERSON_REM'  16.5s
+[867/1000] running n/a  gen=75tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:RECU'  21.5s
+[868/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Do I need an [SL:WEATHER_ATTRIBUTE umbrella '  14.7s
+[869/1000] running n/a  gen=63tok  out='[IN:CREATE_REMINDER Please remind [SL:PERSON_REMINDED me ] ['  20.3s
+[870/1000] running n/a  gen=21tok  out='[IN:DELETE_REMINDER remove the reminder about [SL:TODO feedi'  14.7s
+[871/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER what is the weather in [SL:LOCATION philadel'  14.8s
+[872/1000] running n/a  gen=73tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.6s
+[873/1000] running n/a  gen=34tok  out='[IN:DELETE_REMINDER Delete the reminder to [SL:TODO pick up '  16.5s
+[874/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER Do [SL:PERSON_REMINDED I ] need to [SL:TODO'  15.8s
+[875/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  19.6s
+[876/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE windy ] will it be'  16.7s
+[877/1000] running n/a  gen=26tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED todd ] to [SL'  15.3s
+[878/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER Delete [SL:AMOUNT all ] reminders about '  16.4s
+[879/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER Does [SL:LOCATION Washington state ] have a '  16.9s
+[880/1000] running n/a  gen=56tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] of [SL:T'  19.3s
+[881/1000] running n/a  gen=31tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE hot ] does it get '  16.1s
+[882/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.1s
+[883/1000] running n/a  gen=59tok  out='[IN:DELETE_REMINDER Remove the alert on [SL:PERSON_REMINDED '  19.6s
+[884/1000] running n/a  gen=58tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED [IN:GET_CONTA'  19.6s
+[885/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER do I need a [SL:WEATHER_ATTRIBUTE jacket ] ['  15.7s
+[886/1000] running n/a  gen=58tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] of [SL:T'  19.6s
+[887/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  20.6s
+[888/1000] running n/a  gen=34tok  out="[IN:GET_WEATHER What 's the weather forecast [SL:DATE_TIME f"  16.7s
+[889/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER is it supposed to [SL:WEATHER_ATTRIBUTE rain'  15.7s
+[890/1000] running n/a  gen=39tok  out='[IN:CREATE_REMINDER set up reminder to [SL:TODO set alarm on'  17.4s
+[891/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  16.8s
+[892/1000] running n/a  gen=31tok  out='[IN:GET_REMINDER Do [SL:PERSON_REMINDED I ] have any reminde'  16.1s
+[893/1000] running n/a  gen=20tok  out='[IN:GET_WEATHER What is the weather [SL:DATE_TIME today ] ? '  14.7s
+[894/1000] running n/a  gen=22tok  out="[IN:GET_WEATHER How 's the beach looking [SL:DATE_TIME today"  14.8s
+[895/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE hot '  16.7s
+[896/1000] running n/a  gen=37tok  out="[IN:GET_WEATHER What will be [SL:DATE_TIME today ] 's [SL:WE"  16.8s
+[897/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER When will it be [SL:WEATHER_ATTRIBUTE sunny '  14.8s
+[898/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER will there be any [SL:WEATHER_ATTRIBUTE stor'  15.5s
+[899/1000] running n/a  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.7s
+[900/1000] running 0.602  gen=21tok  out='[IN:GET_WEATHER How is the weather in [SL:LOCATION San Franc'  14.8s
+[901/1000] running n/a  gen=57tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  19.7s
+[902/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER Remove the alert on [SL:PERSON_REMINDED '  16.3s
+[903/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER will it [SL:WEATHER_ATTRIBUTE snow ] [SL:DAT'  15.2s
+[904/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER is there a [SL:WEATHER_ATTRIBUTE tornado ] w'  16.8s
+[905/1000] running n/a  gen=28tok  out='[IN:DELETE_REMINDER Please delete [SL:PERSON_REMINDED my ] ['  15.6s
+[906/1000] running n/a  gen=31tok  out='[IN:UNSUPPORTED_WEATHER Will it stop [SL:WEATHER_ATTRIBUTE s'  16.1s
+[907/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER set up a reminder for [SL:PERSON_REMINDE'  20.6s
+[908/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  20.3s
+[909/1000] running n/a  gen=21tok  out='[IN:DELETE_REMINDER Please delete the reminder about [SL:TOD'  14.8s
+[910/1000] running n/a  gen=60tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:PERSON_REMINDE'  19.5s
+[911/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER what is going to be the temperature [SL:DATE'  15.4s
+[912/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER display [SL:WEATHER_ATTRIBUTE breaking ] wea'  14.4s
+[913/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Can I wear a [SL:WEATHER_ATTRIBUTE jacket ] '  15.7s
+[914/1000] running n/a  gen=45tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO order movie t'  18.2s
+[915/1000] running n/a  gen=40tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE abov'  17.4s
+[916/1000] running n/a  gen=37tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  16.5s
+[917/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[918/1000] running n/a  gen=24tok  out="[IN:GET_WEATHER What 's the [SL:DATE_TIME 3 - day ] forecast"  15.1s
+[919/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER Will it get [SL:WEATHER_ATTRIBUTE below ] [S'  16.5s
+[920/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER what is the weather in [SL:LOCATION californ'  14.3s
+[921/1000] running n/a  gen=30tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] reminders'  16.0s
+[922/1000] running n/a  gen=26tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE rainy ] in [SL:L'  15.2s
+[923/1000] running n/a  gen=30tok  out='[IN:GET_WEATHER Is there [SL:WEATHER_ATTRIBUTE rain ] in the'  15.9s
+[924/1000] running n/a  gen=33tok  out='[IN:DELETE_REMINDER delete [SL:AMOUNT all ] my reminders [SL'  16.4s
+[925/1000] running n/a  gen=36tok  out='[IN:GET_WEATHER How much [SL:WEATHER_ATTRIBUTE snow ] fell o'  16.9s
+[926/1000] running n/a  gen=66tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] I need ['  20.5s
+[927/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[928/1000] running n/a  gen=43tok  out='[IN:UPDATE_REMINDER_DATE_TIME can you update the reminder fo'  17.8s
+[929/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.7s
+[930/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER Any [SL:WEATHER_ATTRIBUTE severe ] weather i'  14.9s
+[931/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER What is the chance of [SL:WEATHER_ATTRIBUTE '  16.2s
+[932/1000] running n/a  gen=27tok  out='[IN:DELETE_REMINDER delete [SL:PERSON_REMINDED my ] [SL:TODO'  15.5s
+[933/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER Should I bring my [SL:WEATHER_ATTRIBUTE umbr'  15.1s
+[934/1000] running n/a  gen=32tok  out='[IN:DELETE_REMINDER Cancel my reminder to [SL:TODO meet dad '  16.2s
+[935/1000] running n/a  gen=35tok  out='[IN:GET_WEATHER At this time of the year how is the [SL:WEAT'  16.7s
+[936/1000] running n/a  gen=23tok  out='[IN:GET_WEATHER what time is is suppose to [SL:WEATHER_ATTRI'  14.9s
+[937/1000] running n/a  gen=33tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE cold'  16.3s
+[938/1000] running n/a  gen=47tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.2s
+[939/1000] running n/a  gen=18tok  out='[IN:GET_WEATHER rain chances [SL:DATE_TIME tomorrow morning '  14.4s
+[940/1000] running n/a  gen=18tok  out='[IN:DELETE_REMINDER Delete [SL:TODO Doctor appointment ] rem'  14.3s
+[941/1000] running n/a  gen=64tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  20.3s
+[942/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.6s
+[943/1000] running n/a  gen=27tok  out='[IN:CREATE_REMINDER Set a reminder for [SL:TODO holidays com'  15.6s
+[944/1000] running n/a  gen=38tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  17.1s
+[945/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER what is the chance for [SL:WEATHER_ATTRIBUTE'  15.9s
+[946/1000] running n/a  gen=25tok  out='[IN:UNSUPPORTED_WEATHER Should I expect to rise early becaus'  15.2s
+[947/1000] running n/a  gen=39tok  out='[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE bad ] will the [SL'  17.3s
+[948/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER how [SL:WEATHER_ATTRIBUTE warm ] is it [SL:D'  15.4s
+[949/1000] running n/a  gen=61tok  out='[IN:CREATE_REMINDER I need to set a reminder for [SL:TODO lu'  20.0s
+[950/1000] running n/a  gen=28tok  out='[IN:DELETE_REMINDER Remove the reminder to [SL:TODO pick Bri'  15.6s
+[951/1000] running n/a  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  17.9s
+[952/1000] running n/a  gen=24tok  out='[IN:GET_WEATHER What is the temperature supposed to be [SL:D'  15.1s
+[953/1000] running n/a  gen=29tok  out='[IN:CREATE_REMINDER Create an alert [SL:DATE_TIME 45 minutes'  15.8s
+[954/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE hot '  15.6s
+[955/1000] running n/a  gen=38tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.1s
+[956/1000] running n/a  gen=62tok  out='[IN:CREATE_REMINDER Set a reminder to [SL:TODO go visit Dad '  20.1s
+[957/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER How much [SL:WEATHER_ATTRIBUTE snow ] is pre'  14.8s
+[958/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the group ] a'  17.7s
+[959/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER Are there any weather alerts for [SL:LOCATIO'  14.9s
+[960/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it good [SL:WEATHER_ATTRIBUTE beach ] wea'  15.4s
+[961/1000] running n/a  gen=27tok  out='[IN:GET_WEATHER Is it [SL:WEATHER_ATTRIBUTE raining ] in [SL'  15.6s
+[962/1000] running n/a  gen=33tok  out='[IN:CREATE_REMINDER Water needs to be paid , so set a remind'  17.2s
+[963/1000] running n/a  gen=53tok  out='[IN:CREATE_REMINDER will you set up a [SL:RECURRING_DATE_TIM'  19.2s
+[964/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.7s
+[965/1000] running n/a  gen=36tok  out='[IN:CREATE_REMINDER I need you to set a reminder to [SL:TODO'  16.8s
+[966/1000] running n/a  gen=41tok  out='[IN:GET_WEATHER How many [SL:MEASUREMENT_UNIT inches ] of [S'  17.4s
+[967/1000] running n/a  gen=17tok  out='[IN:GET_WEATHER Weather conditions [SL:DATE_TIME today ] ]'  14.1s
+[968/1000] running n/a  gen=22tok  out='[IN:GET_WEATHER When is it expected to [SL:WEATHER_ATTRIBUTE'  15.0s
+[969/1000] running n/a  gen=19tok  out='[IN:GET_WEATHER Chance of [SL:WEATHER_ATTRIBUTE rain ] ? ]'  14.4s
+[970/1000] running n/a  gen=44tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.8s
+[971/1000] running n/a  gen=41tok  out='[IN:GET_REMINDER [SL:METHOD_RETRIEVAL_REMINDER Read ] [SL:PE'  17.0s
+[972/1000] running n/a  gen=28tok  out="[IN:GET_WEATHER what is [SL:DATE_TIME today ] 's [SL:WEATHER"  15.8s
+[973/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Give me the [SL:DATE_TIME seven day ] foreca'  14.9s
+[974/1000] running n/a  gen=47tok  out='[IN:GET_WEATHER are there any [SL:WEATHER_ATTRIBUTE weather '  18.1s
+[975/1000] running n/a  gen=42tok  out='[IN:CREATE_REMINDER Can you remind [SL:PERSON_REMINDED me ] '  17.7s
+[976/1000] running n/a  gen=25tok  out='[IN:GET_WEATHER whats the [SL:WEATHER_ATTRIBUTE high ] [SL:D'  15.2s
+[977/1000] running n/a  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  18.6s
+[978/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER is it going to [SL:WEATHER_ATTRIBUTE rain ] '  15.6s
+[979/1000] running n/a  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the volunteer'  17.7s
+[980/1000] running n/a  gen=30tok  out="[IN:GET_WEATHER What is [SL:DATE_TIME next week ] 's forecas"  16.1s
+[981/1000] running n/a  gen=24tok  out="[IN:GET_WEATHER What 's the weather forecast [SL:DATE_TIME f"  15.1s
+[982/1000] running n/a  gen=34tok  out='[IN:GET_REMINDER_AMOUNT How many reminders do [SL:PERSON_REM'  16.5s
+[983/1000] running n/a  gen=26tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  15.5s
+[984/1000] running n/a  gen=75tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  22.0s
+[985/1000] running n/a  gen=49tok  out='[IN:UPDATE_REMINDER_DATE_TIME Change [SL:PERSON_REMINDED my '  18.1s
+[986/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER Will there be a [SL:WEATHER_ATTRIBUTE blizza'  15.8s
+[987/1000] running n/a  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.6s
+[988/1000] running n/a  gen=21tok  out='[IN:GET_WEATHER Should I wear a [SL:WEATHER_ATTRIBUTE hat ] '  14.7s
+[989/1000] running n/a  gen=24tok  out='[IN:DELETE_REMINDER Remive the alert on my reminder about [S'  15.1s
+[990/1000] running n/a  gen=31tok  out='[IN:DELETE_REMINDER Cancel [SL:AMOUNT all ] reminders about '  15.9s
+[991/1000] running n/a  gen=31tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED the soccer te'  16.1s
+[992/1000] running n/a  gen=21tok  out='[IN:DELETE_REMINDER delete reminder about [SL:TODO red sox g'  14.8s
+[993/1000] running n/a  gen=29tok  out='[IN:DELETE_REMINDER delete the reminder about [SL:TODO the d'  15.8s
+[994/1000] running n/a  gen=66tok  out="[IN:CREATE_REMINDER It 's supposed to [SL:WEATHER_ATTRIBUTE "  20.8s
+[995/1000] running n/a  gen=37tok  out='[IN:DELETE_REMINDER Cancel the [SL:TODO appointment ] remind'  16.8s
+[996/1000] running n/a  gen=29tok  out='[IN:GET_WEATHER what is the chance of [SL:WEATHER_ATTRIBUTE '  15.7s
+[997/1000] running n/a  gen=28tok  out='[IN:GET_WEATHER whats the forecast for [SL:LOCATION the jers'  15.6s
+[998/1000] running n/a  gen=41tok  out='[IN:GET_WEATHER How many [SL:MEASUREMENT_UNIT inches ] of [S'  17.3s
+[999/1000] running n/a  gen=40tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED play date gro'  17.2s
+[1000/1000] running 0.599  gen=32tok  out='[IN:GET_REMINDER What are [SL:PERSON_REMINDED my ] [SL:RECUR'  16.1s
+{
+ "f1": 0.599,
+ "metric": "exact_match",
+ "format_valid": 0.998,
+ "ngl": 0,
+ "started": "09:28:05",
+ "finished": "14:07:57",
+ "run_seconds": 16776,
+ "prompt_tokens_max": 922,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "topv2",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-topv2-model-q8_0.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}
+--- topv2 cpu attempt 1 finish 14:07:57 rc=0
+===== topv2 done 14:07:58 =====

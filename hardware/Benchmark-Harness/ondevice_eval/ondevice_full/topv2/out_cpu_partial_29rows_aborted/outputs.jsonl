@@ -1,0 +1,29 @@
+{"i": 0, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:TODO hook up the DVD player in the bedroom ] [SL:DATE_TIME next week ] . ]", "tokens_evaluated": 895, "tokens_predicted": 43}
+{"i": 1, "output": "[IN:GET_WEATHER what is the weather like [SL:DATE_TIME for tomorrow ] ]", "tokens_evaluated": 887, "tokens_predicted": 21}
+{"i": 2, "output": "[IN:GET_WEATHER will we get [SL:WEATHER_ATTRIBUTE rain ] [SL:DATE_TIME this week ] ]", "tokens_evaluated": 886, "tokens_predicted": 27}
+{"i": 3, "output": "[IN:CREATE_REMINDER Send [SL:PERSON_REMINDED me ] an alert to [SL:TODO cancel Tom 's game ] [SL:DATE_TIME on Saturday ] ]", "tokens_evaluated": 891, "tokens_predicted": 40}
+{"i": 4, "output": "[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for tomorrow morning ] ? ]", "tokens_evaluated": 888, "tokens_predicted": 22}
+{"i": 5, "output": "[IN:GET_WEATHER how much [SL:WEATHER_ATTRIBUTE rain ] is forecast [SL:DATE_TIME for today ] ]", "tokens_evaluated": 888, "tokens_predicted": 28}
+{"i": 6, "output": "[IN:GET_WEATHER What is the [SL:DATE_TIME ten day ] forecast for [SL:LOCATION Washington ] ? ]", "tokens_evaluated": 889, "tokens_predicted": 28}
+{"i": 7, "output": "[IN:CREATE_REMINDER set up a reminder to [SL:TODO pay my bills ] [SL:RECURRING_DATE_TIME [IN:GET_RECURRING_DATE_TIME [SL:DATE_TIME on thursday ] ] ] ]", "tokens_evaluated": 891, "tokens_predicted": 50}
+{"i": 8, "output": "[IN:CREATE_REMINDER set up a reminder for [SL:TODO my hair appointment ] [SL:DATE_TIME the night before ] ]", "tokens_evaluated": 891, "tokens_predicted": 31}
+{"i": 9, "output": "[IN:GET_WEATHER Whats the weather like in [SL:LOCATION Jamaica ] [SL:DATE_TIME next week ] ? ]", "tokens_evaluated": 889, "tokens_predicted": 28}
+{"i": 10, "output": "[IN:CREATE_REMINDER Please remind [SL:TODO the Bible Study to bring snacks ] [SL:DATE_TIME on Sunday ] . ]", "tokens_evaluated": 891, "tokens_predicted": 31}
+{"i": 11, "output": "[IN:GET_WEATHER Tell me what the weather will be [SL:DATE_TIME tomorrow ] . ]", "tokens_evaluated": 889, "tokens_predicted": 23}
+{"i": 12, "output": "[IN:CREATE_REMINDER remind [SL:AMOUNT all ] [SL:PERSON_REMINDED incoming freshman ] about [SL:TODO the incoming orientation ] ]", "tokens_evaluated": 888, "tokens_predicted": 36}
+{"i": 13, "output": "[IN:GET_WEATHER How does it [SL:WEATHER_ATTRIBUTE snow ] ]", "tokens_evaluated": 884, "tokens_predicted": 19}
+{"i": 14, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:TODO pick up the dry cleaning ] [SL:DATE_TIME for next week ] . ]", "tokens_evaluated": 893, "tokens_predicted": 41}
+{"i": 15, "output": "[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE precipitation ] chance [SL:DATE_TIME today ] ? ]", "tokens_evaluated": 887, "tokens_predicted": 28}
+{"i": 16, "output": "[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED i ] have [SL:DATE_TIME for sunday ] ? ]", "tokens_evaluated": 888, "tokens_predicted": 31}
+{"i": 17, "output": "[IN:GET_WEATHER should I wear a [SL:WEATHER_ATTRIBUTE jacket ] [SL:DATE_TIME today ] ]", "tokens_evaluated": 886, "tokens_predicted": 27}
+{"i": 18, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:TODO pay my bills ] [SL:RECURRING_DATE_TIME [IN:GET_RECURRING_DATE_TIME [SL:FREQUENCY every Monday ] ] ] . ]", "tokens_evaluated": 890, "tokens_predicted": 57}
+{"i": 19, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:TODO take my daughter to the dentist ] [SL:DATE_TIME next Monday ] . ]", "tokens_evaluated": 893, "tokens_predicted": 41}
+{"i": 20, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:TODO [IN:SEND_MESSAGE email [SL:RECIPIENT Jim ] [SL:DATE_TIME this afternoon at 2 ] about [SL:CONTENT_EXACT [IN:GET_EVENT [SL:NAME_EVENT my doctor appointment ] ] ] ] ] . ]", "tokens_evaluated": 896, "tokens_predicted": 77}
+{"i": 21, "output": "[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED carson ] to [SL:TODO check the mail for mom ] [SL:DATE_TIME this week ] ]", "tokens_evaluated": 891, "tokens_predicted": 39}
+{"i": 22, "output": "[IN:CREATE_REMINDER set up reminder [SL:DATE_TIME for Wednesday at 9 am ] , [SL:TODO school registration ] ]", "tokens_evaluated": 892, "tokens_predicted": 32}
+{"i": 23, "output": "[IN:GET_WEATHER What is the temperature in [SL:LOCATION Nashville , Tn ] ? ]", "tokens_evaluated": 890, "tokens_predicted": 23}
+{"i": 24, "output": "[IN:CREATE_REMINDER Create a reminder for [SL:TODO Jenna 's birthday party ] ]", "tokens_evaluated": 888, "tokens_predicted": 23}
+{"i": 25, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED my Grandson ] [SL:DATE_TIME on monday morning by 8 am ] of [SL:TODO [IN:GET_TODO [SL:TODO his job interview ] [SL:DATE_TIME at 10 am ] of the same day ] ] . ]", "tokens_evaluated": 906, "tokens_predicted": 71}
+{"i": 26, "output": "[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:TODO cancel my Stitch Fix membership ] [SL:DATE_TIME tonight ] so I don't get charged [SL:DATE_TIME this month ] . ]", "tokens_evaluated": 899, "tokens_predicted": 53}
+{"i": 27, "output": "[IN:CREATE_REMINDER I need to [SL:TODO pay my invoice ] [SL:DATE_TIME tonight ] , remind [SL:PERSON_REMINDED me ] [SL:DATE_TIME at 7 ] . ]", "tokens_evaluated": 894, "tokens_predicted": 48}
+{"i": 28, "output": "[IN:GET_WEATHER How [SL:WEATHER_ATTRIBUTE warm ] will it be [SL:DATE_TIME this afternoon at 3 : 00 pm ] ? ]", "tokens_evaluated": 895, "tokens_predicted": 37}

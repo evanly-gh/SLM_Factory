@@ -1,0 +1,63 @@
+{
+  "created": "2026-11-18T18:41:07",
+  "run": "slm-sms-spam-ablation-nostop-l40s-40105478",
+  "task": "sms_spam",
+  "winner": {
+    "selector": "Qwen/Qwen3-1.7B@Q4_K_M",
+    "model_id": "Qwen/Qwen3-1.7B",
+    "quant": "Q4_K_M",
+    "tier": 3,
+    "iteration": 4,
+    "weights_ref": "<hpc-scratch>/SLM_Factory/logs/runs/slm-sms-spam-ablation-nostop-l40s-40105478/artifacts/training/Qwen_Qwen3-1.7B__Q4_K_M/iter4-d8/final_checkpoint",
+    "gguf_score": 0.9609375,
+    "format_valid": 1.0,
+    "metric": "minority_f1",
+    "training_config_label": "r=16 a=32 wd=0.01 lr=2e-04 ep=3",
+    "training_config": {
+      "lora_rank": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.0,
+      "weight_decay": 0.01,
+      "learning_rate": 0.0002,
+      "nr_epochs": 3,
+      "micro_batch_size": 8,
+      "gradient_accumulation_steps": 1,
+      "effective_batch_size": 8,
+      "batch_size": 8
+    },
+    "last_tier_best_weights_ref": "<hpc-scratch>/SLM_Factory/logs/runs/slm-sms-spam-ablation-nostop-l40s-40105478/artifacts/training/Qwen_Qwen3-4B-Instruct-2507__Q8_0/iter1-d10/final_checkpoint",
+    "task": "sms_spam"
+  },
+  "mnn": {
+    "artifact_dir": "model-mnn-q4",
+    "quant_bit": 4,
+    "quant_block": 32,
+    "hqq": true,
+    "lm_quant_bit": 8,
+    "weight_size_mb": 1175.96,
+    "validated_backend": "cuda",
+    "validated_threads": 8,
+    "tool_versions": {
+      "mnn_commit": "47ccf6c6bb5b",
+      "mnn_version": "3.6.1",
+      "python": "3.11.15",
+      "pymnn": "3.6.1"
+    }
+  },
+  "runtime_config": {
+    "sampler_type": "greedy",
+    "use_template": false,
+    "max_all_tokens": 4096,
+    "max_new_tokens": 50,
+    "reuse_kv": false
+  },
+  "prompts": {
+    "file": "prompts.jsonl",
+    "rows": 1000
+  },
+  "timings_s": {
+    "merge": 1090.3,
+    "export": 525.7,
+    "validate": 138.8
+  }
+}

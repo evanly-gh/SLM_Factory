@@ -1,0 +1,5 @@
+# Regenerable from the eval sets by run_mnn_task.py; large
+results/**/prompts.jsonl
+!results/**/result.json
+!results/**/manifest.json
+results/*/*_smoke/*.json

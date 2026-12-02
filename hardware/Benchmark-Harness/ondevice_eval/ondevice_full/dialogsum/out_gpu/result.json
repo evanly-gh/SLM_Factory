@@ -1,0 +1,36 @@
+{
+ "f1": 0.4795411439926236,
+ "metric": "rouge_l",
+ "per_class": {
+  "rouge_1": 0.5602943718322689,
+  "rouge_2": 0.3081536904082746,
+  "rouge_l": 0.4795411439926236,
+  "human_ceiling_rouge_1": 0.5335,
+  "human_ceiling_rouge_2": 0.2672,
+  "human_ceiling_rouge_l": 0.5084000000000001,
+  "references_per_row": 3.0,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "01:20:09",
+ "finished": "02:27:12",
+ "run_seconds": 4007,
+ "prompt_tokens_max": 1268,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "rescored": "14:30:17",
+ "task": "dialogsum",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-dialogsum-model-q8_0.gguf",
+ "n": 500,
+ "sample": "full eval set",
+ "headline_metric": null
+}

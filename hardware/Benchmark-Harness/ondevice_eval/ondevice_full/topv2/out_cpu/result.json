@@ -1,0 +1,34 @@
+{
+ "f1": 0.599,
+ "metric": "exact_match",
+ "per_class": {
+  "exact_match": 0.599,
+  "em_reminder": 0.492,
+  "em_weather": 0.706,
+  "n_reminder": 500,
+  "n_weather": 500,
+  "em_pooled": 0.599,
+  "format_valid": 0.998
+ },
+ "format_valid": 0.998,
+ "ngl": 0,
+ "started": "09:28:05",
+ "finished": "14:07:57",
+ "run_seconds": 16776,
+ "prompt_tokens_max": 922,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "topv2",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-topv2-model-q8_0.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}

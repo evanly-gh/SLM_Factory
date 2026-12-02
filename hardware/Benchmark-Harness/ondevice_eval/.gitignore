@@ -1,0 +1,13 @@
+# the repo-wide *.json ignore would hide our eval sets and results
+!*.json
+# regenerable / too large
+.venv_*/
+/artifacts/
+__pycache__/
+*.pyc
+*.gguf
+!*.txt
+# dataset content stays local (the repo does not distribute datasets, see the README license note): the frozen
+# eval sets and the prompts rendered from them are rebuilt from the factory run directory
+/eval_sets/
+prompts*.jsonl

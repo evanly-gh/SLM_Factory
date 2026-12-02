@@ -1,0 +1,57 @@
+CPU Group: [ 0  1  2  3  4  5 ], 384000 - 3628800
+CPU Group: [ 6  7 ], 768000 - 4608000
+(last_midr & (CPUINFO_ARM_MIDR_IMPLEMENTER_MASK | CPUINFO_ARM_MIDR_PART_MASK))=0x 51000020 in _getInfoArm, 1250 
+The device supports: i8sdot:1, fp16:1, i8mm: 1, sve2: 1, sme2: 0, perfCores: 0
+CONFIG {"llm_model":"llm.mnn","llm_weight":"llm.mnn.weight","backend_type":"cpu","thread_num":4,"precision":"low","memory":"low","sampler_type":"greedy","temperature":0.8,"top_k":40,"top_p":0.9,"min_p":0.05,"tfs_z":1.0,"typical":0.95,"repetition_penalty":1.0,"presence_penalty":0.0,"frequency_penalty":0.0,"penalty_window":0,"n_gram":8,"ngram_factor":1.0,"tokenizer_file":"tokenizer.mtok","model_type":"qwen3","hidden_size":2560,"layer_nums":36,"attention_mask":"float","attention_type":"full","is_mrope":false,"max_position_embeddings":262144,"attn_scale":0.08838834764831845,"jinja":{"chat_template":"{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0].role == 'system' %}\n        {{- messages[0].content + '\\n\\n' }}\n    {%- endif %}\n    {{- \"# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0].role == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0].content + '<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if message.content is string %}\n        {%- set content = message.content %}\n    {%- else %}\n        {%- set content = '' %}\n    {%- endif %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) %}\n        {{- '<|im_start|>' + message.role + '\\n' + content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role + '\\n' + content }}\n        {%- if message.tool_calls %}\n            {%- for tool_call in message.tool_calls %}\n                {%- if (loop.first and content) or (not loop.first) %}\n                    {{- '\\n' }}\n                {%- endif %}\n                {%- if tool_call.function %}\n                    {%- set tool_call = tool_call.function %}\n                {%- endif %}\n                {{- '<tool_call>\\n{\"name\": \"' }}\n                {{- tool_call.name }}\n                {{- '\", \"arguments\": ' }}\n                {%- if tool_call.arguments is string %}\n                    {{- tool_call.arguments }}\n                {%- else %}\n                    {{- tool_call.arguments | tojson }}\n                {%- endif %}\n                {{- '}\\n</tool_call>' }}\n            {%- endfor %}\n        {%- endif %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if loop.first or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}","eos":"<|im_end|>"},"tie_embeddings":{"weight_offset":3861959410,"alpha_offset":4250915570,"alpha_size":24309760,"quant_bit":8,"quant_block":64,"alpha_dtype":"fp16"},"use_template":false,"reuse_kv":false,"max_new_tokens":256,"max_all_tokens":4096}
+LOAD_SECONDS 2.15554
+PROGRESS 20
+PROGRESS 40
+PROGRESS 60
+PROGRESS 80
+PROGRESS 100
+PROGRESS 120
+PROGRESS 140
+PROGRESS 160
+PROGRESS 180
+PROGRESS 200
+PROGRESS 220
+PROGRESS 240
+PROGRESS 260
+PROGRESS 280
+PROGRESS 300
+PROGRESS 320
+PROGRESS 340
+PROGRESS 360
+PROGRESS 380
+PROGRESS 400
+PROGRESS 420
+PROGRESS 440
+PROGRESS 460
+PROGRESS 480
+PROGRESS 500
+PROGRESS 520
+PROGRESS 540
+PROGRESS 560
+PROGRESS 580
+PROGRESS 600
+PROGRESS 620
+PROGRESS 640
+PROGRESS 660
+PROGRESS 680
+PROGRESS 700
+PROGRESS 720
+PROGRESS 740
+PROGRESS 760
+PROGRESS 780
+PROGRESS 800
+PROGRESS 820
+PROGRESS 840
+PROGRESS 860
+PROGRESS 880
+PROGRESS 900
+PROGRESS 920
+PROGRESS 940
+PROGRESS 960
+PROGRESS 980
+PROGRESS 1000
+DONE ran=1000 skipped=0

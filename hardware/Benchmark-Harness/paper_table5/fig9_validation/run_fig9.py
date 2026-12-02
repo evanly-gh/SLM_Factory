@@ -513,10 +513,10 @@ def summarize(out: Path) -> dict:
             if headline in funcs:  # indicative per-request split with the headline gauge
                 fn, series, _ = funcs[headline]
                 idle_mw = energy.get(headline, {}).get("pre_idle", {}).get("idle_power_mw")
-                load = fn(A, B)
-                if idle_mw is not None and load is not None:
+                load_mw = fn(A, B)
+                if idle_mw is not None and load_mw is not None:
                     raw_idle = energy_probe_idle(fn, b["idle_pre"])
-                    sign = -1.0 if (raw_idle is not None and load < raw_idle) else 1.0
+                    sign = -1.0 if (raw_idle is not None and load_mw < raw_idle) else 1.0
                     chip = is_chip_method(headline)
                     for r in meas:
                         ra, rm, rb = r["begin_boottime_s"], r["mid_boottime_s"], r["end_boottime_s"]

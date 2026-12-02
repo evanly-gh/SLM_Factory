@@ -1,0 +1,36 @@
+===== calendar_json pinned load test 22:01:51 =====
+[22:01:51] fetching calendar_json/model-mnn-q4 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: calendar_json: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+===== dialogsum pinned load test 22:02:24 =====
+[22:02:24] fetching dialogsum/model-mnn-q8 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: dialogsum: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+===== multiconer pinned load test 22:03:49 =====
+[22:03:50] fetching multiconer/model-mnn-q8 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: multiconer: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+===== gec_bea19 pinned load test 22:05:13 =====
+[22:05:13] fetching gec_bea19/model-mnn-q8 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: gec_bea19: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+===== xlam_bfcl pinned load test 22:06:38 =====
+[22:06:38] fetching xlam_bfcl/model-mnn-q4 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: xlam_bfcl: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+===== clinc150 pinned load test 22:07:47 =====
+[22:07:47] fetching clinc150/model-mnn-q8 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: clinc150: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+===== topv2 pinned load test 22:09:19 =====
+[22:09:19] fetching topv2/model-mnn-q8 from Hyak
+Traceback (most recent call last):
+    raise LoadFailed(f"{task}: MNN {ref} build failed to load the model: {log.strip().splitlines()[-3:]}")
+LoadFailed: topv2: MNN pinned build failed to load the model: ['Invalidate buffer to create MNN Module', '[Error]: Load module failed, please check model.', 'LOAD FAILED']
+ALLDONE

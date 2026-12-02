@@ -1,0 +1,30 @@
+{
+ "f1": 0.9490196078431371,
+ "metric": "minority_f1",
+ "per_class": {
+  "spam": 0.9490196078431371,
+  "ham": 0.9925501432664757,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "23:50:39",
+ "finished": "23:55:54",
+ "run_seconds": 308,
+ "prompt_tokens_max": 356,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "sms_spam",
+ "cell": "gpu",
+ "llama_cpp": "head",
+ "model": "ft-sms-spam-model-q4_k_m.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}

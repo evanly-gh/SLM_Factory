@@ -1,0 +1,861 @@
+{
+ "scenario": "h09",
+ "title": "Fig. 9b / H09: DialogSum on a Galaxy S23, 'Dialer call summary' (feature inside an app)",
+ "model": "Qwen3-0.6B, LoRA-merged, MNN 8-bit block 64 (ROUGE-L 0.469)",
+ "hf_repo": "evanlyhf/MobileAIFactory-DialogSum-Qwen3-0.6B-MNN-8bit-GalaxyS23",
+ "phone": {
+  "manufacturer": "samsung",
+  "model": "SM-S911U",
+  "soc": "SM8550",
+  "android": "16",
+  "build": "samsung/dm1qsqw/dm1q:16/BP4A.251205.006/S911USQS8FZI1:user/release-keys"
+ },
+ "runtime": {
+  "engine": "MNN",
+  "mnn_commit": "47ccf6c6bb5b6d357cd1f9b4370cbecb6188fd34",
+  "backend": "cpu",
+  "threads": 4,
+  "precision": "low",
+  "memory": "low",
+  "sampler": "greedy",
+  "use_template": false,
+  "reuse_kv": false,
+  "ignore_eos": true
+ },
+ "conditions": {
+  "screen": "auto",
+  "max_temp_c": 28.0,
+  "gate_plateau_s": 300,
+  "wireless_adb": true,
+  "state_at_start": {
+   "epoch_ms": 1795745722375,
+   "battery_temp_c": 22.0,
+   "battery_level": 100,
+   "battery_status": 3,
+   "externally_powered": false,
+   "power_sources": [],
+   "cpu_caps_khz": {
+    "policy0": 2016000,
+    "policy3": 2803200,
+    "policy7": 3360000
+   },
+   "cpu_hw_max_khz": {
+    "policy0": 2016000,
+    "policy3": 2803200,
+    "policy7": 3360000
+   },
+   "cpu_capped": false,
+   "screen": "Awake",
+   "thermal_status": 0
+  },
+  "radio_mode": "airplane mode already on (Wi-Fi kept on in it)",
+  "screen_on": false,
+  "panel_off": false,
+  "wake_lock": true
+ },
+ "answer_length": "reference",
+ "request_set": {
+  "measured": 900,
+  "batches": 3,
+  "prompt_tokens": {
+   "n": 900,
+   "min": 91,
+   "p05": 114.9,
+   "median": 219.0,
+   "mean": 239.09,
+   "p95": 413.15,
+   "max": 1272
+  },
+  "answer_tokens_reference": {
+   "n": 900,
+   "min": 9,
+   "p05": 14.0,
+   "median": 26.0,
+   "mean": 28.323,
+   "p95": 48.0,
+   "max": 102
+  },
+  "decode_forwards": {
+   "n": 900,
+   "min": 9,
+   "p05": 14.0,
+   "median": 26.0,
+   "mean": 28.323,
+   "p95": 48.0,
+   "max": 102
+  },
+  "stopped_at_eos": 0,
+  "requirement_request_shape": {
+   "prompt_tokens": 175,
+   "answer_tokens": 40,
+   "cached_prefix_tokens": 30
+  }
+ },
+ "results": {
+  "prefill_tps": {
+   "n": 900,
+   "min": 229.7,
+   "p05": 336.207,
+   "median": 370.35,
+   "mean": 370.432,
+   "p95": 408.382,
+   "max": 461.41
+  },
+  "decode_tps": {
+   "n": 900,
+   "min": 43.44,
+   "p05": 53.579,
+   "median": 56.79,
+   "mean": 57.027,
+   "p95": 60.731,
+   "max": 62.25
+  },
+  "ttft_s": {
+   "n": 900,
+   "min": 0.222,
+   "p05": 0.33,
+   "median": 0.596,
+   "mean": 0.647,
+   "p95": 1.141,
+   "max": 3.783
+  },
+  "e2e_s": {
+   "n": 900,
+   "min": 0.492,
+   "p05": 0.597,
+   "median": 1.048,
+   "mean": 1.148,
+   "p95": 1.945,
+   "max": 6.059
+  },
+  "prefill_tps_mnn_internal": {
+   "n": 900,
+   "min": 230.62,
+   "p05": 338.111,
+   "median": 372.0,
+   "mean": 372.107,
+   "p95": 410.762,
+   "max": 462.54
+  },
+  "decode_tps_mnn_internal": {
+   "n": 900,
+   "min": 43.5,
+   "p05": 53.64,
+   "median": 56.86,
+   "mean": 57.096,
+   "p95": 60.821,
+   "max": 62.32
+  },
+  "peak_memory_mb": {
+   "pss": 1241.3,
+   "vmhwm": 1423.2
+  },
+  "energy_j_per_request": {
+   "headline_method": "perfetto:current",
+   "net_pre_idle": 8.273,
+   "net_post_idle": 8.264,
+   "net_both_idle": 8.269,
+   "valid": true,
+   "per_request_indicative": {
+    "n": 900,
+    "min": 2.993,
+    "p05": 3.956,
+    "median": 7.422,
+    "mean": 8.116,
+    "p95": 13.664,
+    "max": 45.682
+   },
+   "phase_split_indicative": {
+    "prefill_mj_per_token": 16.845,
+    "decode_mj_per_token": 144.341
+   },
+   "gauge_updates_per_request": {
+    "n": 900,
+    "min": 2.0,
+    "p05": 3.0,
+    "median": 5.0,
+    "mean": 5.96,
+    "p95": 11.0,
+    "max": 34.0
+   }
+  }
+ },
+ "limits": {
+  "max_peak_memory_mb": 1024.0,
+  "min_prefill_tps": 350.0,
+  "min_decode_tps": 5.0,
+  "max_energy_j": 90.0
+ },
+ "latency_limits": {
+  "max_ttft_s": 0.5,
+  "max_e2e_s": null
+ },
+ "profile_values": {
+  "peak_memory_mb": 856,
+  "prefill_tps": 368,
+  "decode_tps": 49.8,
+  "energy_j": 10.4,
+  "source": "SCENARIOS.md H09 / galaxys23_h09.json, Qwen3-0.6B Q8 MNN CPU (MNN default 8-bit export, 256 + 256 tokens, energy for 175 + 40 tokens)"
+ },
+ "verdict": [
+  {
+   "metric": "peak memory (MB)",
+   "statistic": "max Pss over the run (dumpsys/smaps; PSS + GPU as in the profile)",
+   "measured": 1241.3,
+   "requirement": "<= 1024",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "metric": "peak memory (MB)",
+   "statistic": "max VmHWM (resident high-water mark; conservative)",
+   "measured": 1423.2,
+   "requirement": "<= 1024",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "metric": "prefill (tokens/s)",
+   "statistic": "median",
+   "measured": 370.35,
+   "requirement": ">= 350",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "prefill (tokens/s)",
+   "statistic": "p95 (slow tail: 95% of requests at least this fast = 5th percentile)",
+   "measured": 336.207,
+   "requirement": ">= 350",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "metric": "decode (tokens/s)",
+   "statistic": "median",
+   "measured": 56.79,
+   "requirement": ">= 5",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "decode (tokens/s)",
+   "statistic": "p95 (slow tail: 95% of requests at least this fast = 5th percentile)",
+   "measured": 53.579,
+   "requirement": ">= 5",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "energy (J per request)",
+   "statistic": "average over the batch, perfetto:current, net of pre-batch idle",
+   "measured": 8.273,
+   "requirement": "<= 90",
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "secondary_latency_checks": [
+  {
+   "metric": "time to first token (s)",
+   "statistic": "median",
+   "measured": 0.596,
+   "requirement": "<= 0.5",
+   "pass": false,
+   "note": ""
+  },
+  {
+   "metric": "time to first token (s)",
+   "statistic": "p95",
+   "measured": 1.141,
+   "requirement": "<= 0.5",
+   "pass": false,
+   "note": ""
+  }
+ ],
+ "all_pass": false,
+ "batches": [
+  {
+   "tag": "rep1",
+   "exit": 0,
+   "requests": 300,
+   "warmup": 3,
+   "load_s": 0.43,
+   "batch_s": 348.2,
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 0.4,
+    "issues": null,
+    "battery_temp_c": 21.9
+   },
+   "externally_powered": false,
+   "battery_temp_c": {
+    "start": 21.6,
+    "end": 36.6,
+    "max": 36.2
+   },
+   "battery_level": {
+    "start": 100,
+    "end": 95
+   },
+   "cpu_capped_samples": 4,
+   "timeline_samples": 11,
+   "max_thermal_status": 0,
+   "peak_dumpsys_total_pss_mb": 1149.5,
+   "hwm_at_end_mb": 1422.7,
+   "pss_after_load_mb": 400.1,
+   "energy": {
+    "bm:current_now": {
+     "pre_idle": {
+      "j_per_request": 8.458,
+      "gross_j_per_request": 8.733,
+      "avg_power_mw": 7523.7,
+      "idle_power_mw": 237.3,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.459,
+      "gross_j_per_request": 8.733,
+      "avg_power_mw": 7523.7,
+      "idle_power_mw": 236.5,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.458,
+      "gross_j_per_request": 8.733,
+      "avg_power_mw": 7523.7,
+      "idle_power_mw": 236.9,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:current_avg": {
+     "pre_idle": {
+      "j_per_request": 8.211,
+      "gross_j_per_request": 8.609,
+      "avg_power_mw": 7416.6,
+      "idle_power_mw": 342.6,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 7.631,
+      "gross_j_per_request": 8.609,
+      "avg_power_mw": 7416.6,
+      "idle_power_mw": 842.9,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 7.928,
+      "gross_j_per_request": 8.609,
+      "avg_power_mw": 7416.6,
+      "idle_power_mw": 586.3,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:charge_counter": {
+     "pre_idle": {
+      "j_per_request": 5.967,
+      "gross_j_per_request": 5.967,
+      "avg_power_mw": 5141.0,
+      "idle_power_mw": -0.0,
+      "batch_seconds": 348.23,
+      "valid": false,
+      "reason": "reading changed only 7 time(s) during the phase",
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 1.186,
+      "gross_j_per_request": -5.967,
+      "avg_power_mw": -5141.0,
+      "idle_power_mw": -6162.5,
+      "batch_seconds": 348.23,
+      "valid": false,
+      "reason": "reading changed only 7 time(s) during the phase",
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 2.483,
+      "gross_j_per_request": 5.967,
+      "avg_power_mw": 5141.0,
+      "idle_power_mw": 3001.9,
+      "batch_seconds": 348.23,
+      "valid": false,
+      "reason": "reading changed only 7 time(s) during the phase",
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "perfetto:current": {
+     "pre_idle": {
+      "j_per_request": 8.472,
+      "gross_j_per_request": 8.756,
+      "avg_power_mw": 7543.4,
+      "idle_power_mw": 244.8,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.478,
+      "gross_j_per_request": 8.756,
+      "avg_power_mw": 7543.4,
+      "idle_power_mw": 240.0,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.475,
+      "gross_j_per_request": 8.756,
+      "avg_power_mw": 7543.4,
+      "idle_power_mw": 242.4,
+      "batch_seconds": 348.23,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "perfetto:charge": {
+     "pre_idle": {
+      "j_per_request": 5.964,
+      "gross_j_per_request": 5.964,
+      "avg_power_mw": 5138.1,
+      "idle_power_mw": -0.0,
+      "batch_seconds": 348.23,
+      "valid": false,
+      "reason": "reading changed only 7 time(s) during the phase",
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 1.202,
+      "gross_j_per_request": -5.964,
+      "avg_power_mw": -5138.1,
+      "idle_power_mw": -6173.3,
+      "batch_seconds": 348.23,
+      "valid": false,
+      "reason": "reading changed only 7 time(s) during the phase",
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 2.474,
+      "gross_j_per_request": 5.964,
+      "avg_power_mw": 5138.1,
+      "idle_power_mw": 3007.1,
+      "batch_seconds": 348.23,
+      "valid": false,
+      "reason": "reading changed only 7 time(s) during the phase",
+      "kind": "whole device (net of idle)"
+     }
+    }
+   },
+   "suspended_requests": 0
+  },
+  {
+   "tag": "rep2",
+   "exit": 0,
+   "requests": 300,
+   "warmup": 3,
+   "load_s": 0.81,
+   "batch_s": 354.2,
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 108.6,
+    "issues": null,
+    "battery_temp_c": 27.2
+   },
+   "externally_powered": false,
+   "battery_temp_c": {
+    "start": 25.8,
+    "end": 37.1,
+    "max": 37.1
+   },
+   "battery_level": {
+    "start": 95,
+    "end": 88
+   },
+   "cpu_capped_samples": 6,
+   "timeline_samples": 12,
+   "max_thermal_status": 0,
+   "peak_dumpsys_total_pss_mb": 1151.9,
+   "hwm_at_end_mb": 1422.8,
+   "pss_after_load_mb": 398.4,
+   "energy": {
+    "bm:current_now": {
+     "pre_idle": {
+      "j_per_request": 8.268,
+      "gross_j_per_request": 8.528,
+      "avg_power_mw": 7223.1,
+      "idle_power_mw": 219.7,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.241,
+      "gross_j_per_request": 8.528,
+      "avg_power_mw": 7223.1,
+      "idle_power_mw": 242.5,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.255,
+      "gross_j_per_request": 8.528,
+      "avg_power_mw": 7223.1,
+      "idle_power_mw": 230.8,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:current_avg": {
+     "pre_idle": {
+      "j_per_request": 8.13,
+      "gross_j_per_request": 8.415,
+      "avg_power_mw": 7127.6,
+      "idle_power_mw": 241.7,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 7.837,
+      "gross_j_per_request": 8.415,
+      "avg_power_mw": 7127.6,
+      "idle_power_mw": 489.8,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 7.987,
+      "gross_j_per_request": 8.415,
+      "avg_power_mw": 7127.6,
+      "idle_power_mw": 362.5,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:charge_counter": {
+     "pre_idle": {
+      "j_per_request": 8.223,
+      "gross_j_per_request": 10.554,
+      "avg_power_mw": 8939.1,
+      "idle_power_mw": 1973.9,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.153,
+      "gross_j_per_request": 10.554,
+      "avg_power_mw": 8939.1,
+      "idle_power_mw": 2033.8,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.189,
+      "gross_j_per_request": 10.554,
+      "avg_power_mw": 8939.1,
+      "idle_power_mw": 2003.0,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "perfetto:current": {
+     "pre_idle": {
+      "j_per_request": 8.257,
+      "gross_j_per_request": 8.525,
+      "avg_power_mw": 7220.6,
+      "idle_power_mw": 226.9,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.232,
+      "gross_j_per_request": 8.525,
+      "avg_power_mw": 7220.6,
+      "idle_power_mw": 248.1,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.245,
+      "gross_j_per_request": 8.525,
+      "avg_power_mw": 7220.6,
+      "idle_power_mw": 237.2,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "perfetto:charge": {
+     "pre_idle": {
+      "j_per_request": 8.216,
+      "gross_j_per_request": 10.544,
+      "avg_power_mw": 8931.0,
+      "idle_power_mw": 1972.3,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.144,
+      "gross_j_per_request": 10.544,
+      "avg_power_mw": 8931.0,
+      "idle_power_mw": 2032.8,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.181,
+      "gross_j_per_request": 10.544,
+      "avg_power_mw": 8931.0,
+      "idle_power_mw": 2001.8,
+      "batch_seconds": 354.19,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    }
+   },
+   "suspended_requests": 0
+  },
+  {
+   "tag": "rep3",
+   "exit": 0,
+   "requests": 300,
+   "warmup": 3,
+   "load_s": 0.56,
+   "batch_s": 347.1,
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 124.1,
+    "issues": null,
+    "battery_temp_c": 27.3
+   },
+   "externally_powered": false,
+   "battery_temp_c": {
+    "start": 25.9,
+    "end": 36.9,
+    "max": 36.9
+   },
+   "battery_level": {
+    "start": 87,
+    "end": 81
+   },
+   "cpu_capped_samples": 6,
+   "timeline_samples": 11,
+   "max_thermal_status": 0,
+   "peak_dumpsys_total_pss_mb": 1159.7,
+   "hwm_at_end_mb": 1423.2,
+   "pss_after_load_mb": 398.5,
+   "energy": {
+    "bm:current_now": {
+     "pre_idle": {
+      "j_per_request": 8.072,
+      "gross_j_per_request": 8.331,
+      "avg_power_mw": 7201.4,
+      "idle_power_mw": 224.1,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.064,
+      "gross_j_per_request": 8.331,
+      "avg_power_mw": 7201.4,
+      "idle_power_mw": 230.8,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.068,
+      "gross_j_per_request": 8.331,
+      "avg_power_mw": 7201.4,
+      "idle_power_mw": 227.4,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:current_avg": {
+     "pre_idle": {
+      "j_per_request": 7.96,
+      "gross_j_per_request": 8.237,
+      "avg_power_mw": 7119.8,
+      "idle_power_mw": 239.1,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 7.419,
+      "gross_j_per_request": 8.237,
+      "avg_power_mw": 7119.8,
+      "idle_power_mw": 707.3,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 7.696,
+      "gross_j_per_request": 8.237,
+      "avg_power_mw": 7119.8,
+      "idle_power_mw": 467.0,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:charge_counter": {
+     "pre_idle": {
+      "j_per_request": 7.95,
+      "gross_j_per_request": 10.195,
+      "avg_power_mw": 8812.3,
+      "idle_power_mw": 1940.5,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 2.153,
+      "gross_j_per_request": 10.195,
+      "avg_power_mw": 8812.3,
+      "idle_power_mw": 6950.9,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 5.128,
+      "gross_j_per_request": 10.195,
+      "avg_power_mw": 8812.3,
+      "idle_power_mw": 4379.9,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "perfetto:current": {
+     "pre_idle": {
+      "j_per_request": 8.09,
+      "gross_j_per_request": 8.351,
+      "avg_power_mw": 7218.5,
+      "idle_power_mw": 225.6,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 8.081,
+      "gross_j_per_request": 8.351,
+      "avg_power_mw": 7218.5,
+      "idle_power_mw": 233.2,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 8.086,
+      "gross_j_per_request": 8.351,
+      "avg_power_mw": 7218.5,
+      "idle_power_mw": 229.3,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "perfetto:charge": {
+     "pre_idle": {
+      "j_per_request": 7.942,
+      "gross_j_per_request": 10.185,
+      "avg_power_mw": 8804.1,
+      "idle_power_mw": 1939.0,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 2.127,
+      "gross_j_per_request": 10.185,
+      "avg_power_mw": 8804.1,
+      "idle_power_mw": 6965.7,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 5.111,
+      "gross_j_per_request": 10.185,
+      "avg_power_mw": 8804.1,
+      "idle_power_mw": 4386.3,
+      "batch_seconds": 347.06,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    }
+   },
+   "suspended_requests": 0
+  }
+ ]
+}

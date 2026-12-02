@@ -1,0 +1,50 @@
+{"i": 0, "output": "[{\"text\": \"Metfromin\", \"type\": \"Chemical\"}, {\"text\": \"isoproterenol\", \"type\": \"Chemical\"}, {\"text\": \"tumor necrosis factor\", \"type\": \"Chemical\"}, {\"text\": \"TNF\", \"type\": \"Chemical\"}, {\"text\": \"interleukin 6\", \"type\": \"Chemical\"}, {\"text\": \"IL\", \"type\": \"Chemical\"}, {\"text\": \"IL\", \"type\": \"Chemical\"}]", "tokens_evaluated": 112, "tokens_predicted": 109}
+{"i": 1, "output": "[{\"text\": \"methamphetamine\", \"type\": \"Chemical\"}, {\"text\": \"psychosis\", \"type\": \"Disease\"}, {\"text\": \"psychiatric disorders\", \"type\": \"Disease\"}]", "tokens_evaluated": 64, "tokens_predicted": 46}
+{"i": 2, "output": "[{\"text\": \"dexamethasone\", \"type\": \"Chemical\"}, {\"text\": \"ocular hypertension\", \"type\": \"Disease\"}, {\"text\": \"dexamethasone\", \"type\": \"Chemical\"}, {\"text\": \"ER stress\", \"type\": \"Disease\"}, {\"text\": \"ER stress\", \"type\": \"Disease\"}, {\"text\": \"ER stress\", \"type\": \"Disease\"}]", "tokens_evaluated": 100, "tokens_predicted": 93}
+{"i": 3, "output": "[{\"text\": \"Suramin\", \"type\": \"Chemical\"}, {\"text\": \"GR 82334\", \"type\": \"Chemical\"}]", "tokens_evaluated": 82, "tokens_predicted": 36}
+{"i": 4, "output": "[{\"text\": \"OIH\", \"type\": \"Disease\"}, {\"text\": \"acetic acid\", \"type\": \"Chemical\"}]", "tokens_evaluated": 73, "tokens_predicted": 32}
+{"i": 5, "output": "[{\"text\": \"anemia\", \"type\": \"Disease\"}, {\"text\": \"menorrhagia\", \"type\": \"Disease\"}]", "tokens_evaluated": 68, "tokens_predicted": 32}
+{"i": 6, "output": "[{\"text\": \"cardiotoxicity\", \"type\": \"Disease\"}]", "tokens_evaluated": 81, "tokens_predicted": 19}
+{"i": 7, "output": "[{\"text\": \"CCK-8\", \"type\": \"Chemical\"}]", "tokens_evaluated": 62, "tokens_predicted": 19}
+{"i": 8, "output": "[{\"text\": \"vancomycin\", \"type\": \"Chemical\"}, {\"text\": \"gentamicin\", \"type\": \"Chemical\"}, {\"text\": \"tobramycin\", \"type\": \"Chemical\"}]", "tokens_evaluated": 101, "tokens_predicted": 49}
+{"i": 9, "output": "[{\"text\": \"sinus bradycardia\", \"type\": \"Disease\"}, {\"text\": \"metoprolol\", \"type\": \"Chemical\"}, {\"text\": \"terbinafine\", \"type\": \"Chemical\"}]", "tokens_evaluated": 91, "tokens_predicted": 53}
+{"i": 10, "output": "[]", "tokens_evaluated": 89, "tokens_predicted": 2}
+{"i": 11, "output": "[]", "tokens_evaluated": 71, "tokens_predicted": 2}
+{"i": 12, "output": "[]", "tokens_evaluated": 58, "tokens_predicted": 2}
+{"i": 13, "output": "[{\"text\": \"ecstasy\", \"type\": \"Chemical\"}, {\"text\": \"dysfunction in fronto - temporal circuitry\", \"type\": \"Disease\"}, {\"text\": \"memory impairments\", \"type\": \"Disease\"}, {\"text\": \"ecstasy\", \"type\": \"Chemical\"}]", "tokens_evaluated": 73, "tokens_predicted": 68}
+{"i": 14, "output": "[{\"text\": \"dyskinesia\", \"type\": \"Disease\"}]", "tokens_evaluated": 63, "tokens_predicted": 20}
+{"i": 15, "output": "[]", "tokens_evaluated": 58, "tokens_predicted": 2}
+{"i": 16, "output": "[{\"text\": \"cardiotoxicity\", \"type\": \"Disease\"}]", "tokens_evaluated": 67, "tokens_predicted": 19}
+{"i": 17, "output": "[{\"text\": \"acute renal failure\", \"type\": \"Disease\"}, {\"text\": \"ARF\", \"type\": \"Disease\"}]", "tokens_evaluated": 91, "tokens_predicted": 32}
+{"i": 18, "output": "[{\"text\": \"Cognitive impairment\", \"type\": \"Disease\"}, {\"text\": \"epilepsy\", \"type\": \"Disease\"}]", "tokens_evaluated": 70, "tokens_predicted": 33}
+{"i": 19, "output": "[{\"text\": \"DOX\", \"type\": \"Chemical\"}, {\"text\": \"DOX\", \"type\": \"Chemical\"}, {\"text\": \"DOX\", \"type\": \"Chemical\"}]", "tokens_evaluated": 150, "tokens_predicted": 45}
+{"i": 20, "output": "[]", "tokens_evaluated": 57, "tokens_predicted": 2}
+{"i": 21, "output": "[]", "tokens_evaluated": 59, "tokens_predicted": 2}
+{"i": 22, "output": "[]", "tokens_evaluated": 64, "tokens_predicted": 2}
+{"i": 23, "output": "[{\"text\": \"CIN\", \"type\": \"Disease\"}]", "tokens_evaluated": 58, "tokens_predicted": 17}
+{"i": 24, "output": "[{\"text\": \"DOX\", \"type\": \"Chemical\"}, {\"text\": \"DOX\", \"type\": \"Chemical\"}, {\"text\": \"DOX\", \"type\": \"Chemical\"}, {\"text\": \"DOX\", \"type\": \"Chemical\"}, {\"text\": \"DOX\", \"type\": \"Chemical\"}]", "tokens_evaluated": 202, "tokens_predicted": 73}
+{"i": 25, "output": "[]", "tokens_evaluated": 52, "tokens_predicted": 2}
+{"i": 26, "output": "[{\"text\": \"dyskinesia\", \"type\": \"Disease\"}]", "tokens_evaluated": 63, "tokens_predicted": 20}
+{"i": 27, "output": "[{\"text\": \"desvenlafaxine\", \"type\": \"Chemical\"}, {\"text\": \"nausea\", \"type\": \"Disease\"}, {\"text\": \"anxiety\", \"type\": \"Disease\"}, {\"text\": \"confusion\", \"type\": \"Disease\"}]", "tokens_evaluated": 66, "tokens_predicted": 63}
+{"i": 28, "output": "[]", "tokens_evaluated": 64, "tokens_predicted": 2}
+{"i": 29, "output": "[{\"text\": \"neuroleptic malignant syndrome\", \"type\": \"Disease\"}, {\"text\": \"tetrabenazine\", \"type\": \"Chemical\"}, {\"text\": \"tiapride\", \"type\": \"Chemical\"}]", "tokens_evaluated": 81, "tokens_predicted": 51}
+{"i": 30, "output": "[]", "tokens_evaluated": 61, "tokens_predicted": 2}
+{"i": 31, "output": "[{\"text\": \"bradycardia\", \"type\": \"Disease\"}]", "tokens_evaluated": 72, "tokens_predicted": 19}
+{"i": 32, "output": "[]", "tokens_evaluated": 57, "tokens_predicted": 2}
+{"i": 33, "output": "[{\"text\": \"Myoclonic movements\", \"type\": \"Disease\"}, {\"text\": \"etomidate\", \"type\": \"Chemical\"}]", "tokens_evaluated": 76, "tokens_predicted": 35}
+{"i": 34, "output": "[{\"text\": \"nitrite\", \"type\": \"Chemical\"}]", "tokens_evaluated": 72, "tokens_predicted": 17}
+{"i": 35, "output": "[{\"text\": \"bupivacaine\", \"type\": \"Chemical\"}, {\"text\": \"cardiovascular depression\", \"type\": \"Disease\"}, {\"text\": \"propofol\", \"type\": \"Chemical\"}]", "tokens_evaluated": 70, "tokens_predicted": 51}
+{"i": 36, "output": "[]", "tokens_evaluated": 56, "tokens_predicted": 2}
+{"i": 37, "output": "[{\"text\": \"epinephrine\", \"type\": \"Chemical\"}, {\"text\": \"local anaesthetic systemic toxicity\", \"type\": \"Disease\"}, {\"text\": \"levobupivacaine\", \"type\": \"Chemical\"}, {\"text\": \"cardiovascular collapse\", \"type\": \"Disease\"}]", "tokens_evaluated": 104, "tokens_predicted": 70}
+{"i": 38, "output": "[{\"text\": \"thrombectomy\", \"type\": \"Disease\"}, {\"text\": \"alteplase\", \"type\": \"Chemical\"}, {\"text\": \"epistaxis\", \"type\": \"Disease\"}]", "tokens_evaluated": 77, "tokens_predicted": 49}
+{"i": 39, "output": "[{\"text\": \"Optochiasmatic and peripheral neuropathy\", \"type\": \"Disease\"}, {\"text\": \"ethambutol\", \"type\": \"Chemical\"}]", "tokens_evaluated": 64, "tokens_predicted": 38}
+{"i": 40, "output": "[{\"text\": \"ecstasy\", \"type\": \"Chemical\"}]", "tokens_evaluated": 103, "tokens_predicted": 17}
+{"i": 41, "output": "[{\"text\": \"Acute kidney injury\", \"type\": \"Disease\"}, {\"text\": \"AKI\", \"type\": \"Disease\"}]", "tokens_evaluated": 81, "tokens_predicted": 33}
+{"i": 42, "output": "[]", "tokens_evaluated": 57, "tokens_predicted": 2}
+{"i": 43, "output": "[{\"text\": \"Capsaicin\", \"type\": \"Chemical\"}, {\"text\": \"hyperalgesia\", \"type\": \"Disease\"}]", "tokens_evaluated": 71, "tokens_predicted": 34}
+{"i": 44, "output": "[]", "tokens_evaluated": 81, "tokens_predicted": 2}
+{"i": 45, "output": "[]", "tokens_evaluated": 69, "tokens_predicted": 2}
+{"i": 46, "output": "[{\"text\": \"levodopa\", \"type\": \"Chemical\"}, {\"text\": \"Parkinson's disease\", \"type\": \"Disease\"}]", "tokens_evaluated": 70, "tokens_predicted": 34}
+{"i": 47, "output": "[{\"text\": \"Aconitine\", \"type\": \"Chemical\"}, {\"text\": \"aconitum\", \"type\": \"Chemical\"}]", "tokens_evaluated": 74, "tokens_predicted": 34}
+{"i": 48, "output": "[{\"text\": \"convulsive seizures\", \"type\": \"Disease\"}, {\"text\": \"seizures\", \"type\": \"Disease\"}]", "tokens_evaluated": 129, "tokens_predicted": 33}
+{"i": 49, "output": "[{\"text\": \"linezolid\", \"type\": \"Chemical\"}]", "tokens_evaluated": 67, "tokens_predicted": 18}

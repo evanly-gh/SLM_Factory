@@ -1,0 +1,500 @@
+{"i": 0, "output": "#Person1# buys a suit and pays with a credit card.", "tokens_evaluated": 130, "tokens_predicted": 15}
+{"i": 1, "output": "Sherry is going to visit Quebec next summer and she'll stay in Montreal for 5 days. Bob tells her Montreal is not the capital of the province but Quebec City is. Bob also tells her she should practice her French before she goes.", "tokens_evaluated": 385, "tokens_predicted": 50}
+{"i": 2, "output": "Mark Leach is an information officer in London. He tells #Person1# how he manages to meet the needs of so many people and what he does every day.", "tokens_evaluated": 364, "tokens_predicted": 35}
+{"i": 3, "output": "#Person2# tells #Person1# he met the girl living under him and he's interested in her. #Person2# is thinking of inviting her to dinner.", "tokens_evaluated": 299, "tokens_predicted": 36}
+{"i": 4, "output": "#Person1# tells #Person2# Lulu and Vic broke up and Lulu asked for a transfer.", "tokens_evaluated": 111, "tokens_predicted": 24}
+{"i": 5, "output": "#Person1# and #Person2# are going to the stationer to buy things for the posters. #Person2# helps #Person1# find the things on the shelves.", "tokens_evaluated": 333, "tokens_predicted": 39}
+{"i": 6, "output": "#Person1# asks #Person2# about #Person2#'s language skills. #Person2# can speak English and French but can only carry on a simple conversation in French. #Person2# thinks #Person2#'s English is good enough to do desk work.", "tokens_evaluated": 204, "tokens_predicted": 58}
+{"i": 7, "output": "#Person2# wants to change his room because of the smell of smoke. #Person1# will arrange a non-smoking room for him.", "tokens_evaluated": 162, "tokens_predicted": 31}
+{"i": 8, "output": "#Person2# is making a shopping budget and #Person1# thinks it's a good idea.", "tokens_evaluated": 184, "tokens_predicted": 22}
+{"i": 9, "output": "#Person1# is frustrated about not being able to access the library computers. #Person2# shares the same frustration.", "tokens_evaluated": 94, "tokens_predicted": 26}
+{"i": 10, "output": "#Person1# has been washing the dishes for over a week and #Person2# will do them now.", "tokens_evaluated": 117, "tokens_predicted": 24}
+{"i": 11, "output": "Karl and Chuck are neighbors. Karl tells Chuck he moved to Minnesota because he wanted to live in a peaceful community and afford a home.", "tokens_evaluated": 208, "tokens_predicted": 29}
+{"i": 12, "output": "#Person1# and #Person2# have different opinions about smiling.", "tokens_evaluated": 170, "tokens_predicted": 16}
+{"i": 13, "output": "#Person2# tells #Person1# the doctor advised #Person2# to cut red meat.", "tokens_evaluated": 103, "tokens_predicted": 22}
+{"i": 14, "output": "#Person1# and #Person2# are arguing about whether they are middle-aged or not.", "tokens_evaluated": 203, "tokens_predicted": 21}
+{"i": 15, "output": "#Person1# and #Person2# are at a party. #Person1# likes a girl and wants to talk to her. #Person2# is nervous and wants to have another cup of beer. #Person1# encourages #Person2# to talk to her.", "tokens_evaluated": 332, "tokens_predicted": 58}
+{"i": 16, "output": "#Person2# asks #Person1# about the buffet and the location of food. #Person1# tells #Person2# the price and the location of food.", "tokens_evaluated": 172, "tokens_predicted": 36}
+{"i": 17, "output": "#Person1# and #Person2# are planning an evening activity in New Orleans. #Person2# wants to go to the theater.", "tokens_evaluated": 210, "tokens_predicted": 30}
+{"i": 18, "output": "#Person1# tells Bill not to touch the wet paint. Bill says he wasn't as careless as John Sampson. #Person1# thinks the workmen should leave a notice.", "tokens_evaluated": 194, "tokens_predicted": 39}
+{"i": 19, "output": "#Person1# and #Person2# are having a potluck buffet. #Person2# tells #Person1# the kids are hiding.", "tokens_evaluated": 147, "tokens_predicted": 31}
+{"i": 20, "output": "Paul is going to have Thanksgiving dinner at #Person1#'s house on Thursday. #Person1# invites Paul and Paul will bring a bottle of wine.", "tokens_evaluated": 378, "tokens_predicted": 33}
+{"i": 21, "output": "#Person1# is thirsty and wants to get a soda. #Person2# tells #Person1# soda doesn't quench thirst and suggests drinking water.", "tokens_evaluated": 181, "tokens_predicted": 34}
+{"i": 22, "output": "#Person1# and #Person2# are going to the Olympic souvenir store after the volleyball match. They are interested in the Olympic Mascots and other souvenirs.", "tokens_evaluated": 327, "tokens_predicted": 36}
+{"i": 23, "output": "#Person2# wants to know something about the driving courses. #Person1# tells #Person2# the weekend courses start at 8:00 every Saturday and Sunday morning and the coaches are excellent.", "tokens_evaluated": 264, "tokens_predicted": 44}
+{"i": 24, "output": "#Person2# checks out and asks for the bill. #Person1# finds a mistake and corrects it.", "tokens_evaluated": 241, "tokens_predicted": 25}
+{"i": 25, "output": "#Person1# asks #Person2# to teach his friend how to read. #Person2# agrees and will have him come over for dinner.", "tokens_evaluated": 193, "tokens_predicted": 32}
+{"i": 26, "output": "#Person2# wants to buy some summer clothes. #Person1# helps #Person2# find a skirt and a T-shirt.", "tokens_evaluated": 226, "tokens_predicted": 29}
+{"i": 27, "output": "#Person2# wants to make a flight reservation for the 23rd of this month and return on the 29th. #Person1# helps #Person2# to make the reservation and provides the departure and arrival times for each of those flights.", "tokens_evaluated": 409, "tokens_predicted": 55}
+{"i": 28, "output": "Marquet suggests #Person1# take a science course because #Person1# wants to graduate this year.", "tokens_evaluated": 167, "tokens_predicted": 23}
+{"i": 29, "output": "Ben and Ella are having a good time together. Ben wants to leave early but Ella wants to stay longer. Ben gets Ella's phone number and they will meet again soon.", "tokens_evaluated": 235, "tokens_predicted": 36}
+{"i": 30, "output": "#Person2# wants a pair of sport shoes and asks for a discount.", "tokens_evaluated": 114, "tokens_predicted": 17}
+{"i": 31, "output": "Ernie and #Person1# are excited about starting a band together. They are going to play Vanilla Ice songs.", "tokens_evaluated": 169, "tokens_predicted": 25}
+{"i": 32, "output": "#Person1# calls the Japanese Restaurant and asks about the food and the opening time.", "tokens_evaluated": 165, "tokens_predicted": 19}
+{"i": 33, "output": "#Person1# and #Person2# are arguing about clothes and the game.", "tokens_evaluated": 320, "tokens_predicted": 18}
+{"i": 34, "output": "#Person1# is going to take a nap and #Person2# will start dinner at 6:00.", "tokens_evaluated": 198, "tokens_predicted": 26}
+{"i": 35, "output": "#Person2# tells #Person1# #Person2#'s skills and qualifications.", "tokens_evaluated": 246, "tokens_predicted": 19}
+{"i": 36, "output": "Andrew has put on a lot of weight since Christmas. His sister Andrew wants to lose weight and tells Andrew to eat smaller portions, eat a good breakfast, eat less at night, cut out the fast food, eat more fresh fruits and vegetables, and cut way back on sugar.", "tokens_evaluated": 1268, "tokens_predicted": 57}
+{"i": 37, "output": "#Person1# wants to lose weight but diets haven't worked. #Person2# suggests #Person1# exercise more.", "tokens_evaluated": 167, "tokens_predicted": 27}
+{"i": 38, "output": "#Person1# and #Person2# talk about the popular sports in their countries.", "tokens_evaluated": 267, "tokens_predicted": 19}
+{"i": 39, "output": "#Person2# thanks #Person1# for the invitation and hopes to come again.", "tokens_evaluated": 108, "tokens_predicted": 19}
+{"i": 40, "output": "#Person2# wants to know about personal loans for studying abroad. #Person1# tells #Person2# the loan is available for anyone studying abroad and the age limit is 18 to 55.", "tokens_evaluated": 262, "tokens_predicted": 45}
+{"i": 41, "output": "#Person1# asks #Person2# how to use the library. #Person2# tells #Person1# how to check out books and how long to keep them. #Person1# wants to check out two books on spoken English.", "tokens_evaluated": 225, "tokens_predicted": 51}
+{"i": 42, "output": "#Person1# is annoyed because #Person2# keeps calling #Person1#.", "tokens_evaluated": 112, "tokens_predicted": 18}
+{"i": 43, "output": "#Person1# wants to take a picture of #Person2# to show his children.", "tokens_evaluated": 109, "tokens_predicted": 20}
+{"i": 44, "output": "#Person2# tells #Person1# the children enjoyed the holiday camp and the activities they did.", "tokens_evaluated": 288, "tokens_predicted": 22}
+{"i": 45, "output": "#Person1# asks Jack to check the calendar for a weekend camping trip.", "tokens_evaluated": 111, "tokens_predicted": 17}
+{"i": 46, "output": "#Person2# is worried about #Person2#'s daughter's college choice. #Person1# tells #Person2# to encourage her daughter to make up her mind by herself.", "tokens_evaluated": 154, "tokens_predicted": 39}
+{"i": 47, "output": "#Person2# asks #Person1# about the house. #Person1# tells #Person2# the house has a nice living room, a large dining room, three comfortable bedrooms, a modern kitchen, and two washrooms.", "tokens_evaluated": 152, "tokens_predicted": 49}
+{"i": 48, "output": "#Person1# and #Person2# are having breakfast. #Person2# made some muffins and #Person1# made some coffee. #Person1# wants to make some eggs for #Person2# but #Person2# wants sunny side up eggs.", "tokens_evaluated": 256, "tokens_predicted": 56}
+{"i": 49, "output": "#Person1# is lost and asks #Person2# for directions to the central department stall and the national bank.", "tokens_evaluated": 198, "tokens_predicted": 25}
+{"i": 50, "output": "#Person1# and #Person2# talk about the differences between Canada and Russia. #Person2# says Russians are fast movers by nature but Canadians are more relaxed.", "tokens_evaluated": 330, "tokens_predicted": 36}
+{"i": 51, "output": "Bill tells #Person1# he made a move today.", "tokens_evaluated": 163, "tokens_predicted": 13}
+{"i": 52, "output": "#Person1# and #Person2# talk about winning the Pools and what they would do if they won. They then decide to have a drink.", "tokens_evaluated": 397, "tokens_predicted": 33}
+{"i": 53, "output": "#Person2# wants to buy some Chinese arts and crafts. #Person1# recommends paper-cuts, embroidery and batik.", "tokens_evaluated": 194, "tokens_predicted": 28}
+{"i": 54, "output": "#Person1# takes a taxi to Friendship Hotel and pays 15 yuan.", "tokens_evaluated": 159, "tokens_predicted": 18}
+{"i": 55, "output": "#Person1# wants to open a current account and asks #Person2# about interest and how to draw money.", "tokens_evaluated": 280, "tokens_predicted": 25}
+{"i": 56, "output": "#Person1# asks #Person2# about the experience and skills for the job. #Person2# says #Person2# hasn't done this kind of work before but #Person2# is sure #Person2'll be good at it.", "tokens_evaluated": 218, "tokens_predicted": 52}
+{"i": 57, "output": "Simon tells #Person1# he is retired but he still works on a scheme called phased retirement. Simon can decide more or less when to work and the company gets flexibility.", "tokens_evaluated": 379, "tokens_predicted": 36}
+{"i": 58, "output": "#Person1# asks #Person2# to give the puppies a bath and reminds #Person2# of their vet appointment.", "tokens_evaluated": 152, "tokens_predicted": 27}
+{"i": 59, "output": "Jill calls Mark to ask why he didn't come in today. Mark explains he had a birthday party last night and woke up with a hangover. Jill tells Mark Bill's wife had a baby girl and he passed out cigars to everyone. Mark agrees to celebrate tomorrow.", "tokens_evaluated": 288, "tokens_predicted": 56}
+{"i": 60, "output": "Anne and #Person2# had a great time last time but Anne is tired and wants to go to sleep early. #Person2# asks Anne to meet tomorrow night for drinks but Anne refuses.", "tokens_evaluated": 216, "tokens_predicted": 41}
+{"i": 61, "output": "#Person1# asks #Person2# for some English songs.", "tokens_evaluated": 113, "tokens_predicted": 15}
+{"i": 62, "output": "#Person1# blames #Person2# for letting in someone like that.", "tokens_evaluated": 105, "tokens_predicted": 17}
+{"i": 63, "output": "#Person1# and #Person2# talk about the importance of ships and boats in transportation.", "tokens_evaluated": 210, "tokens_predicted": 21}
+{"i": 64, "output": "#Person1# and #Person2# are in the Olympic stadium and talk about the stadium.", "tokens_evaluated": 196, "tokens_predicted": 21}
+{"i": 65, "output": "#Person1# and #Person2# are discussing the sales review and the company's performance. They are happy that the company has made money again and the new marketing strategy has worked.", "tokens_evaluated": 293, "tokens_predicted": 39}
+{"i": 66, "output": "#Person1# and #Person2# are talking about the Eiffel Tower.", "tokens_evaluated": 157, "tokens_predicted": 19}
+{"i": 67, "output": "#Person2# is having insomnia because of stress about grades. #Person1# suggests #Person2# take a yoga class or learn some relaxation techniques and listen to some music.", "tokens_evaluated": 397, "tokens_predicted": 38}
+{"i": 68, "output": "#Person1# is checking out of the hotel and asks #Person2# about storing her baggage.", "tokens_evaluated": 236, "tokens_predicted": 22}
+{"i": 69, "output": "#Person1# and #Person2# are going to work on a subject. #Person2# suggests a preparatory meeting at 2:00, but #Person1# is not available. #Person1# will come at 3:00.", "tokens_evaluated": 159, "tokens_predicted": 56}
+{"i": 70, "output": "#Person2# lost his backpack and wallet. #Person1# lends him 50 dollars and drives him home.", "tokens_evaluated": 330, "tokens_predicted": 26}
+{"i": 71, "output": "#Person1# asks Morgan about the leftover food in China. Morgan says it usually goes to the dump. #Person1# thinks it's a waste and wants to take the leftovers home. Morgan suggests #Person1# take the leftovers home. #Person1# refuses.", "tokens_evaluated": 352, "tokens_predicted": 57}
+{"i": 72, "output": "#Person1# and Mr. Becker talk about the office environment and the pay of the federal government.", "tokens_evaluated": 264, "tokens_predicted": 22}
+{"i": 73, "output": "#Person1# shows Jack a picture of #Person1#'s new puppy.", "tokens_evaluated": 131, "tokens_predicted": 18}
+{"i": 74, "output": "#Person1# and #Person2# are going to dance. #Person2# suggests going to a nightclub and #Person1# likes the music. #Person1# prefers disco dancing but #Person2# wants to try waltz.", "tokens_evaluated": 269, "tokens_predicted": 52}
+{"i": 75, "output": "#Person1# wants to have his own farm and #Person2# thinks it would be hard work. #Person1# loves being in the countryside and #Person2# would like to take a working holiday on a farm.", "tokens_evaluated": 240, "tokens_predicted": 48}
+{"i": 76, "output": "#Person1# wants to repay #Person2# for helping with the computer last week. #Person2# refuses and they decide to go Dutch.", "tokens_evaluated": 148, "tokens_predicted": 32}
+{"i": 77, "output": "#Person1# and #Person2# are talking about the weather and plan to have a picnic this weekend.", "tokens_evaluated": 216, "tokens_predicted": 24}
+{"i": 78, "output": "#Person1# complains about #Person2#'s overtime work and the lack of overtime pay. #Person2# says #Person2# has no choice because of the boss's control and the company doesn't give extra pay for overtime. #Person1# thinks the company should give overtime pay but #Person2# thinks the bonus at the end of the year is not much of an incentive. #Person2# would quit but #Person2# doesn't have many job marketable skills.", "tokens_evaluated": 349, "tokens_predicted": 102}
+{"i": 79, "output": "#Person1# asks Mr. Smith about his education, age, and job.", "tokens_evaluated": 174, "tokens_predicted": 18}
+{"i": 80, "output": "Francis invites #Person2# to his birthday party and #Person2# brings a remote car model as a gift.", "tokens_evaluated": 193, "tokens_predicted": 26}
+{"i": 81, "output": "#Person2# feels itchy and weak. #Person1# thinks #Person2# has chicken pox and is contagious. #Person2# thinks it might be a rash or an allergy.", "tokens_evaluated": 236, "tokens_predicted": 42}
+{"i": 82, "output": "Brian has made the reservations for the trip and will pick up #Person1# at 6:00. #Person1# will talk with the Managing Director on the way to the factory.", "tokens_evaluated": 253, "tokens_predicted": 41}
+{"i": 83, "output": "Tim tells #Person1# he chose the subject of leading a greener life because he wants to do something in his own life. He shares his experience of being green at school and the school cafeteria.", "tokens_evaluated": 338, "tokens_predicted": 42}
+{"i": 84, "output": "#Person1# asks #Person2# to wear a jacket and a tie in the restaurant. #Person2# has to return to the hotel and fetch his own. #Person1# will put off the time of the conference to 9:30 AM.", "tokens_evaluated": 269, "tokens_predicted": 56}
+{"i": 85, "output": "Steven calls Mr. Sellers to report a power failure. Mr. Sellers tells Steven to check the circuit box and replace the burnt fuses.", "tokens_evaluated": 209, "tokens_predicted": 29}
+{"i": 86, "output": "#Person1# pretends to be a 16-year-old girl to talk to people in chat rooms. #Person1# has a new online friend but #Person2# thinks he won't want to be just good friends. #Person1# asks #Person2#'s advice.", "tokens_evaluated": 275, "tokens_predicted": 61}
+{"i": 87, "output": "#Person1# and #Person2# are talking about the Caribbean Sea. #Person2# wants to go there but #Person1# warns #Person2# about the bad weather.", "tokens_evaluated": 195, "tokens_predicted": 40}
+{"i": 88, "output": "Paula tells #Person2# Ms. Connors is threatening to evict her and her roommate because the dishwasher broke down. #Person2# agrees to help Paula.", "tokens_evaluated": 264, "tokens_predicted": 36}
+{"i": 89, "output": "May helps #Person1# prepare for the picnic. #Person1# asks May to take all the things to the living room.", "tokens_evaluated": 223, "tokens_predicted": 28}
+{"i": 90, "output": "#Person1# wants to go to New York but doesn't have a tour guide. #Person2# recommends a personal tour guide service and tells #Person1# how to get the questionnaire.", "tokens_evaluated": 166, "tokens_predicted": 41}
+{"i": 91, "output": "#Person2# wants to rent some romance movies for #Person2#'s daughter. #Person1# helps #Person2# fill out the membership form and tells #Person2# the rental fee and the return time.", "tokens_evaluated": 412, "tokens_predicted": 47}
+{"i": 92, "output": "Sarah tells #Person1# she was upset because Bob interrupted everyone and didn't want to hear what others had to say. #Person1# suggests Sarah keep things short and sweet and speak to those who are directly involved after the meeting.", "tokens_evaluated": 384, "tokens_predicted": 49}
+{"i": 93, "output": "Mr. Jones asks Ann to make a cup of coffee and to tell him what meetings he has this week.", "tokens_evaluated": 205, "tokens_predicted": 23}
+{"i": 94, "output": "#Person1# asks #Person2# about American-styled accounting. #Person2# explains the five fundamental concepts.", "tokens_evaluated": 119, "tokens_predicted": 26}
+{"i": 95, "output": "Lin and Steven are talking about the tipping culture in China and America.", "tokens_evaluated": 278, "tokens_predicted": 15}
+{"i": 96, "output": "#Person1# and #Person2# are talking about Trump's re-election. #Person2# is proud of Trump and will vote for him. #Person1# thinks Trump is not the right person and will vote for Biden.", "tokens_evaluated": 235, "tokens_predicted": 49}
+{"i": 97, "output": "#Person2# wants to buy a gift for his girlfriend's fifth anniversary. #Person1# recommends some jewellery and #Person2# decides to propose to his girlfriend.", "tokens_evaluated": 494, "tokens_predicted": 36}
+{"i": 98, "output": "Bob visited a friend and went to a dance party last weekend. #Person1# watched TV and went shopping. #Person1# won a tennis game. Bob wants to play tennis with #Person1#.", "tokens_evaluated": 170, "tokens_predicted": 43}
+{"i": 99, "output": "#Person1# interviews #Person2# for a music teacher job. #Person2# has a degree in music and art and loves classical music. #Person1# suggests #Person2# listen to classical music to reduce stress.", "tokens_evaluated": 508, "tokens_predicted": 49}
+{"i": 100, "output": "#Person1# invites #Person2# to Australia to see the Great Barrier Reef.", "tokens_evaluated": 101, "tokens_predicted": 19}
+{"i": 101, "output": "#Person2# tells #Person1# about the natural resources #Person2#'s country exports and imports. #Person2# also tells #Person1# about the precious stone deposits and the government's plan to invest in infrastructure.", "tokens_evaluated": 236, "tokens_predicted": 49}
+{"i": 102, "output": "#Person1# wants to find information on World War Two. #Person2# helps #Person1# do an internet search.", "tokens_evaluated": 221, "tokens_predicted": 28}
+{"i": 103, "output": "#Person1# thinks computer games are violent and bad, but #Person2# thinks they are good.", "tokens_evaluated": 129, "tokens_predicted": 23}
+{"i": 104, "output": "#Person2# has a computer problem and asks #Person1# for help. #Person1# suggests calling the repairmen.", "tokens_evaluated": 187, "tokens_predicted": 28}
+{"i": 105, "output": "Benjamin doesn't know how to write a project report. #Person1# tells him the items and format of the report and helps him with Microsoft Words.", "tokens_evaluated": 384, "tokens_predicted": 33}
+{"i": 106, "output": "#Person1# and #Person2# are going to London. #Person1# prefers the train but #Person2# prefers the car. #Person2# suggests going by express bus.", "tokens_evaluated": 229, "tokens_predicted": 41}
+{"i": 107, "output": "David and Barbara are going to spend Christmas at a country hotel. David wants to stay in New York.", "tokens_evaluated": 219, "tokens_predicted": 22}
+{"i": 108, "output": "Marry tells Tom that they had decided to offer the sales position to someone else. Tom asks for a chance.", "tokens_evaluated": 163, "tokens_predicted": 24}
+{"i": 109, "output": "Tim and Karren are going to see each other again.", "tokens_evaluated": 111, "tokens_predicted": 13}
+{"i": 110, "output": "Mark wants to borrow Maggie's notes for history because he's tired and his notes aren't good. Maggie agrees to lend him the notes and they become study partners.", "tokens_evaluated": 327, "tokens_predicted": 34}
+{"i": 111, "output": "Stephanie has a bad headache and feels tired. George suggests she talk to Miss Jenkins and hand in the report on Friday.", "tokens_evaluated": 197, "tokens_predicted": 27}
+{"i": 112, "output": "James wants a table for eight but the rooms are not available. #Person1# suggests a table in the dinning hall.", "tokens_evaluated": 164, "tokens_predicted": 27}
+{"i": 113, "output": "#Person1# and #Person2# talk about the green party and the green party's influence on the political parties.", "tokens_evaluated": 237, "tokens_predicted": 26}
+{"i": 114, "output": "#Person1# is going to New York to sign a business contract. #Person2# suggests #Person1# see the UN building and the universities. #Person2# also gives #Person1# a map of the city.", "tokens_evaluated": 219, "tokens_predicted": 49}
+{"i": 115, "output": "Kathy and #Person2# are talking about the 17-year bird calls in the North Carolina Mountains.", "tokens_evaluated": 309, "tokens_predicted": 24}
+{"i": 116, "output": "#Person1# got laid off and #Person2# is also looking for work. They are considering the electrician apprentice program.", "tokens_evaluated": 192, "tokens_predicted": 28}
+{"i": 117, "output": "#Person2# is going to set up his own law office. #Person1# wishes him success.", "tokens_evaluated": 147, "tokens_predicted": 23}
+{"i": 118, "output": "Francis and Monica are discussing when to work on the financial report. They will meet on Friday afternoon.", "tokens_evaluated": 171, "tokens_predicted": 22}
+{"i": 119, "output": "#Person2# tells Bill the daily exercise schedule. Bill doesn't like it.", "tokens_evaluated": 226, "tokens_predicted": 18}
+{"i": 120, "output": "#Person1# tells Steven he has an affair with his secretary and his wife is going to divorce him. Steven will try his best to persuade her to reconsider the divorce.", "tokens_evaluated": 182, "tokens_predicted": 36}
+{"i": 121, "output": "Mr. Stuart won the city marathon. #Person1# congratulates him and shares the excitement of watching the race.", "tokens_evaluated": 133, "tokens_predicted": 25}
+{"i": 122, "output": "#Person1# and #Person2# talk about their busy days and then say goodbye.", "tokens_evaluated": 116, "tokens_predicted": 20}
+{"i": 123, "output": "#Person1# shows #Person2# a new suit. #Person2# thinks it's not a good bargain.", "tokens_evaluated": 118, "tokens_predicted": 26}
+{"i": 124, "output": "Tom and Joe talk about Tom's new assistant.", "tokens_evaluated": 150, "tokens_predicted": 11}
+{"i": 125, "output": "#Person2# comes to collect an Export L/C from Tokyo. #Person1# helps her sign the form.", "tokens_evaluated": 193, "tokens_predicted": 25}
+{"i": 126, "output": "#Person1# and #Person2# plan to meet at five to catch a ride.", "tokens_evaluated": 108, "tokens_predicted": 20}
+{"i": 127, "output": "#Person1# asks #Person2# about the changes in #Person2#'s job and life. #Person2# says #Person2# works longer hours now but #Person2# earns more. #Person2# has done some management training courses and is ready for promotion.", "tokens_evaluated": 262, "tokens_predicted": 60}
+{"i": 128, "output": "Rocky and #Person1# are talking about their ideal woman. Rocky prefers a woman who'll stay home, cook, clean, and watch the kids, while #Person1# likes a woman who's outgoing, caring, and non-judgmental about people's differences.", "tokens_evaluated": 451, "tokens_predicted": 58}
+{"i": 129, "output": "Marty takes #Person2#'s order and asks for the address.", "tokens_evaluated": 271, "tokens_predicted": 16}
+{"i": 130, "output": "#Person1# wants a pair of enameled leather shoes in size 30. #Person2# offers one but the heel is tight. #Person1# will take it anyway.", "tokens_evaluated": 105, "tokens_predicted": 41}
+{"i": 131, "output": "#Person1# tells Kate that Masha and Hero are getting divorced.", "tokens_evaluated": 229, "tokens_predicted": 16}
+{"i": 132, "output": "#Person1# has a headache and fever. #Person2# takes #Person1#'s temperature and tells #Person1# to call in sick.", "tokens_evaluated": 131, "tokens_predicted": 33}
+{"i": 133, "output": "Gian Luca Donatelli introduces Gina to Robert.", "tokens_evaluated": 183, "tokens_predicted": 12}
+{"i": 134, "output": "#Person2# tells #Person1# about the program about islam and the haj. #Person2# also tells #Person1# about the pilgrimages in many faiths.", "tokens_evaluated": 392, "tokens_predicted": 40}
+{"i": 135, "output": "#Person1# wants to talk to #Person2# about the sales projections for next year. #Person2# suggests Friday afternoon but #Person1# is tied up. They will meet next week on Tuesday at 2:30.", "tokens_evaluated": 245, "tokens_predicted": 51}
+{"i": 136, "output": "#Person1# tells #Person2# Julie and Alex are getting married and Alex's best man is organizing the bachelor party. #Person2# is worried about the party but #Person1# assures #Person2# it's just some innocent fun.", "tokens_evaluated": 273, "tokens_predicted": 53}
+{"i": 137, "output": "#Person2# tells #Person1# Michael bought a new motorcycle and #Person2# tried it. #Person2# prefers a bicycle because it is safer.", "tokens_evaluated": 165, "tokens_predicted": 35}
+{"i": 138, "output": "#Person1# asks #Person2# the way to Peking University. #Person2# can't help but suggests #Person1# to ask the policeman.", "tokens_evaluated": 128, "tokens_predicted": 35}
+{"i": 139, "output": "#Person2# wants to open a new account. #Person1# helps #Person2# to check the documents and explains the overdraft and the interest rate.", "tokens_evaluated": 391, "tokens_predicted": 35}
+{"i": 140, "output": "#Person2# tells #Person1# #Person2#'s friend from the UK will give a speech about multimodal text generation. #Person1# wants to go.", "tokens_evaluated": 237, "tokens_predicted": 37}
+{"i": 141, "output": "#Person2# tells #Person1# the fundraiser went really well and they raised a lot of money to contribute to cancer research.", "tokens_evaluated": 265, "tokens_predicted": 28}
+{"i": 142, "output": "#Person1# suggests #Person2# upgrade the software and hardware.", "tokens_evaluated": 218, "tokens_predicted": 16}
+{"i": 143, "output": "#Person2# tells #Person1# about the process of applying for a student visa to the United States. #Person2# had to show documents relating to financial status and education. #Person2# thinks many people have their applications rejected because they don't complete the forms correctly or they don't include all the required documents.", "tokens_evaluated": 278, "tokens_predicted": 68}
+{"i": 144, "output": "#Person1# and #Person2# talk about the storm last night and the weather in April.", "tokens_evaluated": 200, "tokens_predicted": 22}
+{"i": 145, "output": "#Person1# invites #Person2# to John's house but #Person2# feels sick and wants to stay home.", "tokens_evaluated": 152, "tokens_predicted": 27}
+{"i": 146, "output": "#Person1# wants to get a costume for a fancy dress party and asks #Person2# to come shopping with him. #Person2# agrees and they will go to the shopping center.", "tokens_evaluated": 255, "tokens_predicted": 41}
+{"i": 147, "output": "#Person1# and #Person2# are waiting in line for food. #Person1# wants cream cakes but #Person2# doesn't like them.", "tokens_evaluated": 174, "tokens_predicted": 34}
+{"i": 148, "output": "#Person1# needs to call the UK but can't afford the roaming charges. Hong suggests #Person1# use a local SIM card.", "tokens_evaluated": 176, "tokens_predicted": 30}
+{"i": 149, "output": "#Person1# wants to get a job. #Person2# tells #Person1# EDD has special services to help #Person1# get a job.", "tokens_evaluated": 226, "tokens_predicted": 35}
+{"i": 150, "output": "#Person2# is preparing for a geography class and shows #Person1# a map of the world. #Person1# is surprised by the geographical features and the oceans.", "tokens_evaluated": 232, "tokens_predicted": 37}
+{"i": 151, "output": "Mr. Faber calls York Hotel to book a room for 3 nights.", "tokens_evaluated": 215, "tokens_predicted": 17}
+{"i": 152, "output": "Tom's daughter has a high fever and Tom asks Sara to take care of his son Ken.", "tokens_evaluated": 205, "tokens_predicted": 20}
+{"i": 153, "output": "Shelley helps a tourist who lost his credit card.", "tokens_evaluated": 257, "tokens_predicted": 13}
+{"i": 154, "output": "Tom's new bike is better than #Person1#'s. #Person1# will buy a big car and a plane for Tom and Mom.", "tokens_evaluated": 241, "tokens_predicted": 31}
+{"i": 155, "output": "#Person1# asks #Person2# how to use the two phones on the booth. #Person2# tells #Person1# how to use them.", "tokens_evaluated": 210, "tokens_predicted": 34}
+{"i": 156, "output": "#Person1# wants to take flight 513 to New York but it has been canceled. #Person2# suggests booking tomorrow's flight and offers a 50% discount.", "tokens_evaluated": 255, "tokens_predicted": 40}
+{"i": 157, "output": "#Person1# asks Mike about his sister. Mike says she's tall and pretty but not as clever as him.", "tokens_evaluated": 117, "tokens_predicted": 25}
+{"i": 158, "output": "#Person1# wants to buy a pen and #Person2# helps #Person1# find it.", "tokens_evaluated": 128, "tokens_predicted": 23}
+{"i": 159, "output": "Frank tells Judy he got a new job at the Post Office and he will work at 5am every day. He applies for such a demanding job because the government offers excellent health insurance benefits.", "tokens_evaluated": 223, "tokens_predicted": 40}
+{"i": 160, "output": "#Person1# is lost and asks #Person2# for directions to the science museum. #Person2# helps #Person1# get the ticket and tells #Person1# how to get to the museum.", "tokens_evaluated": 276, "tokens_predicted": 45}
+{"i": 161, "output": "#Person1# helps #Person2# to use the machine and tells #Person2# how to stretch before pumping iron.", "tokens_evaluated": 297, "tokens_predicted": 27}
+{"i": 162, "output": "#Person1# and #Person2# are talking about #Person2#'s long bus ride to Berlin. #Person1# thinks #Person2# should be more careful with health.", "tokens_evaluated": 307, "tokens_predicted": 40}
+{"i": 163, "output": "#Person1# wants to send a package by first-class mail and wants it insured. #Person2# tells #Person1# where to get stamps and money orders.", "tokens_evaluated": 146, "tokens_predicted": 36}
+{"i": 164, "output": "#Person1# takes #Person2# to the French Garden Restaurant and #Person3# serves #Person2#.", "tokens_evaluated": 188, "tokens_predicted": 25}
+{"i": 165, "output": "#Person1# and #Person2# are going to call an emergency meeting about an order.", "tokens_evaluated": 143, "tokens_predicted": 21}
+{"i": 166, "output": "#Person1# asks #Person2# about the founding time of the Washington Post, the New York Times, and the Los Angeles Times.", "tokens_evaluated": 177, "tokens_predicted": 30}
+{"i": 167, "output": "#Person1# introduces the 2006 fiscal year marketing plan and the sales figures for 2005 and 2006.", "tokens_evaluated": 313, "tokens_predicted": 33}
+{"i": 168, "output": "#Person1# wants to improve handwriting but feels it's not working. #Person2# encourages #Person1# to be patient and persevere.", "tokens_evaluated": 200, "tokens_predicted": 32}
+{"i": 169, "output": "#Person1# and #Person2# talk about #Person2#'s interest in computer programming and #Person1#'s interest in #Person2#'s college admission.", "tokens_evaluated": 189, "tokens_predicted": 37}
+{"i": 170, "output": "Sterling and Walter talk about Professor Wood.", "tokens_evaluated": 114, "tokens_predicted": 10}
+{"i": 171, "output": "#Person1# and #Person2# discuss the delivery time of the wool. #Person1# will ship the order on the first vessel available that will leave Auckland next month.", "tokens_evaluated": 214, "tokens_predicted": 38}
+{"i": 172, "output": "#Person1# and Jane plan to meet next Monday afternoon to discuss some ideas.", "tokens_evaluated": 117, "tokens_predicted": 18}
+{"i": 173, "output": "#Person1# doesn't know how to adjust his life. #Person2# gives him some advice.", "tokens_evaluated": 196, "tokens_predicted": 23}
+{"i": 174, "output": "#Person1# asks #Person2# for directions to City Hall. #Person2# gives directions and #Person1# follows them.", "tokens_evaluated": 222, "tokens_predicted": 30}
+{"i": 175, "output": "Jane is going to the hospital to see Susan. Henry tells her she can take a number 13 bus but she'll have to walk two miles to catch one.", "tokens_evaluated": 205, "tokens_predicted": 35}
+{"i": 176, "output": "Joshua asks his dad for his allowance. His dad forgot to pay him. Joshua will use the money to put some in savings, give some to the poor people, and use the rest to buy books.", "tokens_evaluated": 274, "tokens_predicted": 43}
+{"i": 177, "output": "#Person2# wants to take Professor Turner's Advanced Geology course but Turner thinks #Person2# is too young. #Person2# explains that #Person2# has read a lot in the field and wants to learn something. Turner will speak to Professor Burman.", "tokens_evaluated": 266, "tokens_predicted": 57}
+{"i": 178, "output": "#Person1# interviews #Person2# and asks about #Person2#'s strengths, weaknesses, and future plans. #Person1# thinks #Person2# might be the person they're looking for.", "tokens_evaluated": 307, "tokens_predicted": 44}
+{"i": 179, "output": "#Person1# asks #Person2# to show him how to use the buttons and switches in the bathroom.", "tokens_evaluated": 143, "tokens_predicted": 24}
+{"i": 180, "output": "Judy and #Person1# are discussing the budget for their trip.", "tokens_evaluated": 241, "tokens_predicted": 16}
+{"i": 181, "output": "#Person2# wants to book a room for tomorrow but #Person1# says they are full. #Person1# suggests the Sunset Hotel.", "tokens_evaluated": 113, "tokens_predicted": 31}
+{"i": 182, "output": "Jim asks Bill about Dick's health. Bill tells Jim Dick is better now.", "tokens_evaluated": 124, "tokens_predicted": 17}
+{"i": 183, "output": "#Person1# wants to get special discount coupons. #Person2# tells #Person1# how to get them and how to use them.", "tokens_evaluated": 231, "tokens_predicted": 31}
+{"i": 184, "output": "#Person1# wants to trade in his old Ford Pinto and buy a new one. #Person2# recommends the Ford Focus and tells #Person1# the price and features. #Person1# decides to buy it.", "tokens_evaluated": 337, "tokens_predicted": 48}
+{"i": 185, "output": "#Person1# and #Person2# are talking about their age and their heritage.", "tokens_evaluated": 319, "tokens_predicted": 19}
+{"i": 186, "output": "#Person1# and #Person2# are talking about their past work experience. #Person1# thinks #Person2# used to work at the movie theater and the Whole Bean Cafe, but #Person2# says no.", "tokens_evaluated": 246, "tokens_predicted": 48}
+{"i": 187, "output": "Tom and Mary talk about Mary's job and Tom's father's company. Tom will tell his father about Mary's interest and Mary will call Tom's father.", "tokens_evaluated": 289, "tokens_predicted": 33}
+{"i": 188, "output": "Tom Wilson checks out and pays his bill.", "tokens_evaluated": 167, "tokens_predicted": 10}
+{"i": 189, "output": "#Person1# wants to take a break from studying while #Person2# wants to take a business class and work part time.", "tokens_evaluated": 188, "tokens_predicted": 28}
+{"i": 190, "output": "#Person1# and #Person2# are talking about their future plans.", "tokens_evaluated": 209, "tokens_predicted": 17}
+{"i": 191, "output": "#Person1# and #Person2# talk about the weather and the rainy season.", "tokens_evaluated": 203, "tokens_predicted": 19}
+{"i": 192, "output": "#Person1# and #Person2# are going to Burger Queen for lunch. They will wait in the long line to order their food.", "tokens_evaluated": 327, "tokens_predicted": 30}
+{"i": 193, "output": "#Person1# passed the interview with ABC Company and invites Tina to celebrate.", "tokens_evaluated": 157, "tokens_predicted": 17}
+{"i": 194, "output": "#Person1# wants to try some Chinese wine and dishes. #Person2# recommends Moutan and Roast Beijing Duck.", "tokens_evaluated": 148, "tokens_predicted": 28}
+{"i": 195, "output": "#Person2# is going to meet his girlfriend in Thailand. #Person1# is surprised because #Person2# has never seen her before.", "tokens_evaluated": 241, "tokens_predicted": 31}
+{"i": 196, "output": "#Person1# suggests #Person2# become a TV news director or write for a magazine. #Person2# prefers interactive media.", "tokens_evaluated": 167, "tokens_predicted": 29}
+{"i": 197, "output": "Jack tells #Person1# his favorite class was business communication.", "tokens_evaluated": 155, "tokens_predicted": 14}
+{"i": 198, "output": "Martin tells Miss Eliza he has been working at weekends to get some pocket money and he thinks the students welfare club really helped him.", "tokens_evaluated": 227, "tokens_predicted": 28}
+{"i": 199, "output": "#Person1# tells #Person2# the benefits of the Network Settlement Service and offers to sign up tomorrow.", "tokens_evaluated": 201, "tokens_predicted": 24}
+{"i": 200, "output": "#Person1# asks #Person2# about #Person2#'s family in New Zealand. #Person2# explains the relationships among the family members and tells #Person1# they will visit them next year.", "tokens_evaluated": 258, "tokens_predicted": 45}
+{"i": 201, "output": "#Person2# doesn't know where to get his ballot. #Person1# helps him get the ballot and tells him how to vote.", "tokens_evaluated": 162, "tokens_predicted": 30}
+{"i": 202, "output": "Tom invites Jane to go swimming but Jane has a paper due. Tom suggests dinner at the Grill and Tom will stay until Jane is ready to go. Jane agrees.", "tokens_evaluated": 320, "tokens_predicted": 34}
+{"i": 203, "output": "#Person1# asks Alice how to use the washing machines. Alice tells #Person1# to put soap in and #Person1# buys a lot of soap. Alice warns #Person1# not to use too much soap. #Person1# tells Alice #Person1# never washed clothes before.", "tokens_evaluated": 414, "tokens_predicted": 63}
+{"i": 204, "output": "#Person1# pays for the food and #Person2# gives the change.", "tokens_evaluated": 145, "tokens_predicted": 18}
+{"i": 205, "output": "Jack invites Charlie to play video games after school. Jack shows Charlie the new game and Charlie agrees to come.", "tokens_evaluated": 185, "tokens_predicted": 23}
+{"i": 206, "output": "Daisy and Jack are talking about Jack's new car.", "tokens_evaluated": 229, "tokens_predicted": 13}
+{"i": 207, "output": "#Person2# wants to buy a new mobile phone with camera, MP3 player, and video calling.", "tokens_evaluated": 97, "tokens_predicted": 23}
+{"i": 208, "output": "#Person1# and #Person2# are enjoying the nice weather and plan to go to the beach this weekend.", "tokens_evaluated": 255, "tokens_predicted": 25}
+{"i": 209, "output": "#Person1# is a new member and needs some help to get started using the machines. Johnson shows #Person1# how to use the machines and how to keep track of progress. #Person1# is exhausted and Johnson suggests stopping.", "tokens_evaluated": 634, "tokens_predicted": 50}
+{"i": 210, "output": "#Person2# returns a book and checks out a video. #Person1# reminds #Person2# to take care of the video.", "tokens_evaluated": 173, "tokens_predicted": 30}
+{"i": 211, "output": "#Person1# complains about the pain in his back. #Person2# suggests taking the medicine three times a day.", "tokens_evaluated": 87, "tokens_predicted": 26}
+{"i": 212, "output": "Brian tells #Person1# he speaks English well and he has been in the U.S. for 3 weeks. Brian's wife just got here yesterday. Brian has never been to California but he went to Las Vegas once.", "tokens_evaluated": 198, "tokens_predicted": 47}
+{"i": 213, "output": "Pete and Henry are from the same city. Pete is an expat in China and he loves it. Pete and Henry are going to have dinner and then go to a bar.", "tokens_evaluated": 494, "tokens_predicted": 38}
+{"i": 214, "output": "#Person1# and #Person2# are going to the cinema and #Person2# will take #Person1#'s mom. They will go to McDonald's after the movie.", "tokens_evaluated": 230, "tokens_predicted": 39}
+{"i": 215, "output": "#Person1# tells Mr. Smith about the visit to a village planned for tomorrow and Mr. Smith prefers the one in the mountains. #Person1# will get up early tomorrow.", "tokens_evaluated": 235, "tokens_predicted": 39}
+{"i": 216, "output": "#Person1# wants to buy a snack from the machine but the money won't go in. #Person2# helps #Person1# to buy it.", "tokens_evaluated": 229, "tokens_predicted": 34}
+{"i": 217, "output": "#Person1# and #Person2# are discussing where to have dinner. They finally decide to go to the Carrots tomorrow evening.", "tokens_evaluated": 213, "tokens_predicted": 29}
+{"i": 218, "output": "Greg Sonders from Brown College calls Mary to ask about her college sports. Mary tells Greg she played high school basketball and volleyball.", "tokens_evaluated": 230, "tokens_predicted": 27}
+{"i": 219, "output": "James and Muriel Douglas meet for the first time and talk about their holidays.", "tokens_evaluated": 325, "tokens_predicted": 18}
+{"i": 220, "output": "#Person2# wants to request a loan but has a terrible credit score. #Person1# explains the loan policies but #Person2# doesn't need the money.", "tokens_evaluated": 292, "tokens_predicted": 36}
+{"i": 221, "output": "Harry was ripped off at a street market in China. #Person2# tells Harry bargaining is the norm of free trade and recommends Harry to consult the price tags in the supermarket first.", "tokens_evaluated": 338, "tokens_predicted": 38}
+{"i": 222, "output": "#Person2# wants to buy a gift for his mother. #Person1# recommends a gold watch but #Person2# thinks it's too fancy. #Person1# explains it sells well and the old ladies like it. #Person2# decides to buy it.", "tokens_evaluated": 270, "tokens_predicted": 57}
+{"i": 223, "output": "#Person1# helps #Person2# and #Person2# thanks #Person1#.", "tokens_evaluated": 117, "tokens_predicted": 20}
+{"i": 224, "output": "#Person1# invites Lily to go to the river for a picnic.", "tokens_evaluated": 113, "tokens_predicted": 16}
+{"i": 225, "output": "#Person1# and #Person2# are sharing a room and they decide who gets the bottom bunk, stereo, and desk by flipping a coin. #Person2# wins the bottom bunk and the stereo. #Person1# gets the desk by the window. They will unpack the boxes later.", "tokens_evaluated": 582, "tokens_predicted": 62}
+{"i": 226, "output": "#Person1# and #Person2# talk about their drinking habits and #Person2# invites #Person1# to go out tomorrow night.", "tokens_evaluated": 350, "tokens_predicted": 31}
+{"i": 227, "output": "#Person1# warns #Person2# about the trouble that may come from what they're doing.", "tokens_evaluated": 193, "tokens_predicted": 22}
+{"i": 228, "output": "#Person1# is about to take a flight and asks #Person2# to take care of Pamela. #Person1# thanks #Person2# for being a friend.", "tokens_evaluated": 319, "tokens_predicted": 37}
+{"i": 229, "output": "#Person1# asks #Person2# the way to the Peak Tram. #Person2# tells #Person1# the way and #Person1# asks #Person2# for a pencil.", "tokens_evaluated": 211, "tokens_predicted": 43}
+{"i": 230, "output": "Ann tells #Person1# she had a lot of meetings during her trip to the states and she didn't have much time to see New York. #Person1# has a trip to New York next week. Ann recommends #Person1# to do the well-being in the air program.", "tokens_evaluated": 422, "tokens_predicted": 60}
+{"i": 231, "output": "Mary had a big argument with Ann because Ann canceled their beach trip. Mary was angry but Mary thinks she was being a little selfish. Mary will call Ann later to patch things up.", "tokens_evaluated": 337, "tokens_predicted": 38}
+{"i": 232, "output": "Monica's presentation at the meeting was successful and #Person1# congratulates her. Monica thanks #Person1# and shares her preparation process.", "tokens_evaluated": 237, "tokens_predicted": 31}
+{"i": 233, "output": "#Person1# takes #Person2#'s order and will serve it later.", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 234, "output": "Frank and Mary talk about their favorite movies and their movie watching habits.", "tokens_evaluated": 291, "tokens_predicted": 15}
+{"i": 235, "output": "#Person1# invites #Person2# to his office and asks #Person2# about #Person2#'s interest in the position at #Person1#'s paper.", "tokens_evaluated": 123, "tokens_predicted": 37}
+{"i": 236, "output": "#Person1# asks for fruit for the picnic. #Person2# brings bananas and grapes.", "tokens_evaluated": 109, "tokens_predicted": 21}
+{"i": 237, "output": "#Person1# and #Person2# talk about the factors that have great impact on the perspective of this corporation.", "tokens_evaluated": 117, "tokens_predicted": 25}
+{"i": 238, "output": "#Person1# asks #Person2# the way to the busiest street and the bus to take.", "tokens_evaluated": 139, "tokens_predicted": 22}
+{"i": 239, "output": "Emily asks Susan about her paycheck. Susan explains the deductions on the paycheck and Emily understands them.", "tokens_evaluated": 497, "tokens_predicted": 20}
+{"i": 240, "output": "Myrdal lost her purse. Charlie asks her when she had it last and they go back to the hotdog stand.", "tokens_evaluated": 146, "tokens_predicted": 26}
+{"i": 241, "output": "#Person1# and #Person2# talk about the cold weather in spring.", "tokens_evaluated": 170, "tokens_predicted": 18}
+{"i": 242, "output": "#Person1# and #Person2# talk about the differences between Chinese and Western dining etiquette.", "tokens_evaluated": 322, "tokens_predicted": 21}
+{"i": 243, "output": "#Person1# wants to play card games but #Person2# forbids #Person1# to make noise.", "tokens_evaluated": 192, "tokens_predicted": 25}
+{"i": 244, "output": "#Person1# tells Tony that #Person1# feels tired because of the Christmas shopping season.", "tokens_evaluated": 271, "tokens_predicted": 21}
+{"i": 245, "output": "#Person1# wants to try some real Chinese cuisine. #Person2# recommends #Person1# try the Cantonese one but #Person1# cannot have it. #Person2# then recommends #Person1# try the Beijing roast duck at Quanjude restaurant.", "tokens_evaluated": 433, "tokens_predicted": 57}
+{"i": 246, "output": "#Person1# invites #Person2# to the movies but #Person2# refuses because #Person2# doesn't like horror, detective, comedy, romance, and war movies.", "tokens_evaluated": 220, "tokens_predicted": 39}
+{"i": 247, "output": "Harry was almost hit by a car while crossing the street. He tells #Person1# he will be more careful in the future.", "tokens_evaluated": 230, "tokens_predicted": 28}
+{"i": 248, "output": "#Person1# blames #Person2# for getting stopped by the police, but #Person2# blames #Person1# for not booking tickets.", "tokens_evaluated": 221, "tokens_predicted": 32}
+{"i": 249, "output": "#Person1# wants to find a cheap single room. #Person2# recommends West Derby but there are mostly larger houses. #Person2# suggests calling John Godfrey in South Derby.", "tokens_evaluated": 320, "tokens_predicted": 40}
+{"i": 250, "output": "#Person1# wants to take a date to a restaurant. #Person2# suggests a hotel restaurant but #Person1# doesn't want to be cooped up. #Person2# then suggests The Gramercy Tavern and calls to reserve a table.", "tokens_evaluated": 215, "tokens_predicted": 54}
+{"i": 251, "output": "#Person1# calls Ballam to offer her the position of computer engineer. Ballam asks for a higher salary and #Person1# agrees to pay her 4,000 yuan a month. Ballam will start on next Monday.", "tokens_evaluated": 266, "tokens_predicted": 51}
+{"i": 252, "output": "Nick has never washed clothes before. Alice helps Nick learn how to use the washing machines.", "tokens_evaluated": 658, "tokens_predicted": 19}
+{"i": 253, "output": "James is packing for his trip to the country. #Person1# reminds him to pack the jacket, camera, and cookies. James will take the cookies and the jacket.", "tokens_evaluated": 342, "tokens_predicted": 36}
+{"i": 254, "output": "#Person1# shows #Person2# some traditional Chinese arts and crafts and #Person2# buys two small sandalwood fans and a big one.", "tokens_evaluated": 186, "tokens_predicted": 33}
+{"i": 255, "output": "#Person1# asks #Person2# what's for dinner. #Person2# says dad and mom are going on a date. #Person1# wants to order pizza.", "tokens_evaluated": 157, "tokens_predicted": 38}
+{"i": 256, "output": "Julie has been ill since last Sunday. Mr. Jones asks her about the illness and she explains it was food poisoning. Julie feels better now and she can keep up with her lessons.", "tokens_evaluated": 306, "tokens_predicted": 39}
+{"i": 257, "output": "#Person1# is freaking out because #Person1# can't go through with marriage. #Person2# tells #Person1# to think this through and #Person1# finally agrees to marry Amy.", "tokens_evaluated": 356, "tokens_predicted": 44}
+{"i": 258, "output": "#Person1# asks Ayden for a loan to pay his landlady. Ayden can only lend #Person1# $20. #Person1# invites Ayden to have dinner.", "tokens_evaluated": 343, "tokens_predicted": 42}
+{"i": 259, "output": "#Person1# and #Person2# talk about how to relieve their anger.", "tokens_evaluated": 178, "tokens_predicted": 18}
+{"i": 260, "output": "#Person2# tells #Person1# about the programme about Islam and the haj. #Person2# also tells #Person1# about the pilgrimages in many faiths.", "tokens_evaluated": 390, "tokens_predicted": 39}
+{"i": 261, "output": "Tom tells #Person1# he started a web-designed company in high school and raised 18 million dollars from about 50 people. Tom is mildly green and he biked cross Canada.", "tokens_evaluated": 308, "tokens_predicted": 41}
+{"i": 262, "output": "#Person1# comes to Mrs. Todd's house to say hello and offers to buy something for her.", "tokens_evaluated": 198, "tokens_predicted": 23}
+{"i": 263, "output": "#Person2# wants to buy presents for his children and wife. #Person1# recommends some sneakers for the children and a bottle of perfume for the wife.", "tokens_evaluated": 397, "tokens_predicted": 34}
+{"i": 264, "output": "Mr. Polly wants a break from his job and wants to buy a soft drink. #Person1# will go to the shop for him.", "tokens_evaluated": 175, "tokens_predicted": 30}
+{"i": 265, "output": "#Person2# complains to the Tenants Advocacy Resource Center about the house owner's unwillingness to pay for the repairs.", "tokens_evaluated": 326, "tokens_predicted": 27}
+{"i": 266, "output": "#Person1# asks #Person2# for some advice on books for killing time on the train. #Person2# recommends a novel written by a famous Japanese novelist.", "tokens_evaluated": 143, "tokens_predicted": 36}
+{"i": 267, "output": "Jim and #Person1# are going to the gym to play singsong and meet some of their friends.", "tokens_evaluated": 249, "tokens_predicted": 23}
+{"i": 268, "output": "Detective Chief Superintendent John Day explains the man's movements in the early hours of this morning and the gap of time between the man's leaving the Level One Club and being found in the underpass.", "tokens_evaluated": 490, "tokens_predicted": 41}
+{"i": 269, "output": "#Person1# and #Person2# are talking about the sandstorms in Hebei.", "tokens_evaluated": 178, "tokens_predicted": 20}
+{"i": 270, "output": "#Person2# orders a glass of lemonade and barbeque wings. #Person2# then orders the baby-back ribs.", "tokens_evaluated": 200, "tokens_predicted": 28}
+{"i": 271, "output": "#Person2# wants to buy a skirt. #Person1# recommends one but #Person2# thinks it's too expensive.", "tokens_evaluated": 146, "tokens_predicted": 28}
+{"i": 272, "output": "#Person2# and her husband want to pay for the goods. #Person1# shows them to the cashier and they pay by credit card.", "tokens_evaluated": 247, "tokens_predicted": 31}
+{"i": 273, "output": "#Person1# and #Person2# are going to an exhibition of Greek and Roman sculpture tomorrow. They will meet at the bus stop at 12:30.", "tokens_evaluated": 287, "tokens_predicted": 37}
+{"i": 274, "output": "#Person1# and #Person2# talk about the weather in Beijing. #Person2# reminds #Person1# to put on more clothes in the evening.", "tokens_evaluated": 349, "tokens_predicted": 35}
+{"i": 275, "output": "Laura is going to the gym to exercise. #Person1# walks for exercise and enjoys sports. Laura invites #Person1# to join her at the gym, but #Person1# is too lazy.", "tokens_evaluated": 325, "tokens_predicted": 43}
+{"i": 276, "output": "Ted is afraid to tell Jenny he likes her. Mike encourages him to take a chance.", "tokens_evaluated": 279, "tokens_predicted": 19}
+{"i": 277, "output": "#Person1# invites Mr. Simpson to have lunch on Thursday at 12:30.", "tokens_evaluated": 138, "tokens_predicted": 22}
+{"i": 278, "output": "#Person1# wants to go to China for sight-seeing. #Person2# will not go with #Person1#.", "tokens_evaluated": 101, "tokens_predicted": 27}
+{"i": 279, "output": "#Person2# has some experience in guiding and shows some places of interest to tourists.", "tokens_evaluated": 128, "tokens_predicted": 19}
+{"i": 280, "output": "Peter tells Kate he was almost on line the whole night and he needs a rest.", "tokens_evaluated": 129, "tokens_predicted": 18}
+{"i": 281, "output": "Susan asks John for a memo about office procedures. John doesn't know where it is.", "tokens_evaluated": 113, "tokens_predicted": 19}
+{"i": 282, "output": "Daniel tells #Person2# he likes science and he is clever. #Person2# thinks Daniel is a naughty boy.", "tokens_evaluated": 214, "tokens_predicted": 26}
+{"i": 283, "output": "#Person1# and Jack discuss how to inquire about the results of interview.", "tokens_evaluated": 239, "tokens_predicted": 17}
+{"i": 284, "output": "#Person1# and #Person2# talk about environmental problems and the importance of protecting the environment. #Person2# wants to join an organization to protect the environment.", "tokens_evaluated": 367, "tokens_predicted": 36}
+{"i": 285, "output": "#Person1# serves #Person2# a glass of lemonade and an order of barbeque wings. #Person2# then orders the baby-back ribs.", "tokens_evaluated": 211, "tokens_predicted": 35}
+{"i": 286, "output": "#Person1# tells #Person2# about the rules of bowling.", "tokens_evaluated": 153, "tokens_predicted": 16}
+{"i": 287, "output": "#Person1# is lost and asks #Person2# for directions to Liu Ichang. #Person2# tells #Person1# to take Bus No. 713.", "tokens_evaluated": 211, "tokens_predicted": 39}
+{"i": 288, "output": "Lucy wants to just listen but #Person1# insists she sing. Lucy will sing an Elvis song for Stanley.", "tokens_evaluated": 165, "tokens_predicted": 25}
+{"i": 289, "output": "Kate and James are talking about Kate's new furniture and carpet.", "tokens_evaluated": 253, "tokens_predicted": 14}
+{"i": 290, "output": "#Person1# and #Person2# think John and her are a perfect match.", "tokens_evaluated": 98, "tokens_predicted": 19}
+{"i": 291, "output": "#Person1# tells #Person2# #Person2# is going to be a father.", "tokens_evaluated": 121, "tokens_predicted": 21}
+{"i": 292, "output": "#Person1# wants to buy a house in Pasadena or Arcadia with a view and in the ABC School District. #Person2# will search for the perfect home for #Person1#.", "tokens_evaluated": 204, "tokens_predicted": 40}
+{"i": 293, "output": "#Person1# is hungry again. #Person2# suggests #Person1# make a peanut butter and jelly sandwich.", "tokens_evaluated": 170, "tokens_predicted": 26}
+{"i": 294, "output": "Bill invites Sue to eat his cake but Sue refuses because she's on a diet. Bill then offers her a salad and soup but she prefers to stay and chat with the guests.", "tokens_evaluated": 348, "tokens_predicted": 37}
+{"i": 295, "output": "#Person1# and #Person2# are at a meeting. #Person2# is bored and wants to listen to music. #Person1# tells #Person2# to read the newspapers and do crossword puzzles.", "tokens_evaluated": 300, "tokens_predicted": 46}
+{"i": 296, "output": "#Person1# and Steven are talking about Steven's household budget and the dog.", "tokens_evaluated": 181, "tokens_predicted": 18}
+{"i": 297, "output": "Brandon shows #Person1# a new website that helps improve writing skills for free. Brandon signs up and enters his bank information. #Person1# thinks it's not free and thinks the website is a scam. Brandon thinks the website is honest. #Person1# shuts down Brandon's computer.", "tokens_evaluated": 505, "tokens_predicted": 61}
+{"i": 298, "output": "#Person1# and #Person2# discuss how to contact each other and when #Person1#'s organization can make a decision.", "tokens_evaluated": 98, "tokens_predicted": 29}
+{"i": 299, "output": "#Person2# tells #Person1# #Person2# is an outgoing person and the most important thing in communication is sincerity.", "tokens_evaluated": 95, "tokens_predicted": 28}
+{"i": 300, "output": "#Person2# tells #Person1# #Person2# learned a lot from the charity organization and it had direct impact on #Person2#'s way of thinking.", "tokens_evaluated": 143, "tokens_predicted": 36}
+{"i": 301, "output": "#Person1# thinks Mirella's casual dressing is strange. #Person2# thinks it's because of the relaxed working atmosphere in California. Mirella's dressing down is not acceptable so management decided to give her four brand new white dresses.", "tokens_evaluated": 294, "tokens_predicted": 52}
+{"i": 302, "output": "#Person1# and #Person2# are having dinner. They order the chicken feet and a bottle of the house red.", "tokens_evaluated": 164, "tokens_predicted": 27}
+{"i": 303, "output": "#Person2# wants to have a table beside the window but there's no such table. #Person1# shows #Person2# a table in the centre and takes #Person2#'s order. #Person2# wants to wait for his friend and asks #Person1# to get the food ready in 20 minutes.", "tokens_evaluated": 241, "tokens_predicted": 70}
+{"i": 304, "output": "#Person1# and #Person2# talk about Abraham Lincoln's character.", "tokens_evaluated": 187, "tokens_predicted": 17}
+{"i": 305, "output": "#Person1# comes to pick up his international flight ticket but #Person2# says he didn't come to reconfirm recently. #Person1# wants the next one.", "tokens_evaluated": 144, "tokens_predicted": 37}
+{"i": 306, "output": "#Person1# tells Mr. Blake Mr. Foster wants the training manuals dropped off this afternoon. Mr. Blake says they will be back tomorrow.", "tokens_evaluated": 133, "tokens_predicted": 31}
+{"i": 307, "output": "#Person1# and #Person2# are worried about #Person2#'s brother who hasn't come back.", "tokens_evaluated": 135, "tokens_predicted": 25}
+{"i": 308, "output": "#Person1# asks Ms. Dawson to take a dictation for him. #Person1# tells her the new policy about the use of Instant Messaging in the office.", "tokens_evaluated": 338, "tokens_predicted": 36}
+{"i": 309, "output": "#Person1# and #Person2# talk about Barry and Paul and their personalities. They will be at #Person2#'s birthday party.", "tokens_evaluated": 244, "tokens_predicted": 31}
+{"i": 310, "output": "#Person1# examines #Person2#'s shoulder and asks #Person2# to stay in hospital for the night.", "tokens_evaluated": 218, "tokens_predicted": 26}
+{"i": 311, "output": "#Person2# complains about the noise in the room and asks for a change. #Person1# apologizes and offers to change the room tomorrow.", "tokens_evaluated": 295, "tokens_predicted": 32}
+{"i": 312, "output": "#Person1# wants to know the test results. #Person2# says the results aren't clear and needs more tests. #Person2# will talk about it this afternoon.", "tokens_evaluated": 219, "tokens_predicted": 38}
+{"i": 313, "output": "#Person2# wants to rent a Toyota Carola for 3 days. #Person1# helps #Person2# choose the color and gives #Person2# the keys.", "tokens_evaluated": 244, "tokens_predicted": 38}
+{"i": 314, "output": "Mrs. Robinson thanks Steve for helping Johnny with the dishes and the garbage.", "tokens_evaluated": 144, "tokens_predicted": 16}
+{"i": 315, "output": "Kalina calls Professor Clark to tell her she will miss a few days of school because she ran her car into a tree.", "tokens_evaluated": 192, "tokens_predicted": 26}
+{"i": 316, "output": "#Person1# tells #Person2# to pay the excess luggage charge and gives #Person2# a fragile label.", "tokens_evaluated": 109, "tokens_predicted": 26}
+{"i": 317, "output": "#Person1# wants to get a bite to eat. #Person2# suggests some food and #Person1# will get food from Panda Express.", "tokens_evaluated": 190, "tokens_predicted": 32}
+{"i": 318, "output": "Dave calls Sally to ask for Jim but Jim is not in. Sally tells Dave Jim will be back soon.", "tokens_evaluated": 202, "tokens_predicted": 23}
+{"i": 319, "output": "#Person2# lost his wallet and #Person1# lends him 50 dollars. #Person1# will go with #Person2# to buy books and the gas station.", "tokens_evaluated": 233, "tokens_predicted": 39}
+{"i": 320, "output": "#Person1# wants to rent an economy car. #Person2# asks for #Person1#'s license and helps #Person1# complete the form.", "tokens_evaluated": 119, "tokens_predicted": 34}
+{"i": 321, "output": "#Person1# and #Person2# talk about the divorce rate and the short-lived marriage. They think the post-80s generation tends to know little about marriage.", "tokens_evaluated": 353, "tokens_predicted": 37}
+{"i": 322, "output": "#Person1# asks Mr. Tang about his certificate and working status.", "tokens_evaluated": 129, "tokens_predicted": 16}
+{"i": 323, "output": "#Person2# got stuck in traffic and #Person1# suggests #Person2# take public transport or bike to work. #Person2# agrees.", "tokens_evaluated": 325, "tokens_predicted": 33}
+{"i": 324, "output": "#Person1# and #Person2# are having a department meeting. #Person1# shows #Person2# the photocopier and tells #Person2# where to get the stationary. #Person1# also tells #Person2# what's usually discussed at the department meetings.", "tokens_evaluated": 263, "tokens_predicted": 60}
+{"i": 325, "output": "#Person1# calls ABC Rent-a-car Company to report a car accident. #Person2# will call an ambulance and the police.", "tokens_evaluated": 177, "tokens_predicted": 29}
+{"i": 326, "output": "Tom invites #Person1# to go for a run tomorrow morning. #Person1# will try if he has someone to go with.", "tokens_evaluated": 262, "tokens_predicted": 29}
+{"i": 327, "output": "#Person2# wants to buy a gold watch but #Person1# says the price is too high. #Person2# finally takes it.", "tokens_evaluated": 190, "tokens_predicted": 31}
+{"i": 328, "output": "Steve and Matthew haven't seen each other for a year. Steve is looking for a place to live and Matthew offers to help Steve by showing the apartment to Steve.", "tokens_evaluated": 280, "tokens_predicted": 34}
+{"i": 329, "output": "#Person2# orders a beef-burger, a French fries and a milk shake. #Person1# helps #Person2# choose the banana flavor.", "tokens_evaluated": 148, "tokens_predicted": 33}
+{"i": 330, "output": "#Person1# and #Person2# talk about dormitory deposit and living off campus. #Person2# thinks living off campus is better for studying but #Person1# thinks it's expensive.", "tokens_evaluated": 307, "tokens_predicted": 42}
+{"i": 331, "output": "#Person1# wants to know where the relationship is going. #Person2# says #Person1# is awesome and #Person1# loves #Person2#.", "tokens_evaluated": 263, "tokens_predicted": 35}
+{"i": 332, "output": "#Person1# wants to go to the railway station by taxi. #Person2# tells #Person1# it'll take about 20 minutes and it's the rush hour now.", "tokens_evaluated": 194, "tokens_predicted": 40}
+{"i": 333, "output": "#Person1# and #Person2# talk about Sarah's love for Dick.", "tokens_evaluated": 141, "tokens_predicted": 18}
+{"i": 334, "output": "#Person1# wants to start a business but #Person2# tells #Person1# a business plan is not that easy to write. #Person1# decides to stay in the old job.", "tokens_evaluated": 441, "tokens_predicted": 42}
+{"i": 335, "output": "#Person1# recommends a cotton dress to #Person2# because it's suitable in spring. #Person2# chooses a white one.", "tokens_evaluated": 146, "tokens_predicted": 30}
+{"i": 336, "output": "#Person1# wants to buy a gift for his niece. #Person2# recommends a digital Barbie doll and #Person1# buys it.", "tokens_evaluated": 229, "tokens_predicted": 31}
+{"i": 337, "output": "#Person2# is paid on a salary basis and gets 1,800 yuan per month. Mr. Brown offers #Person2# a higher salary and some holidays.", "tokens_evaluated": 198, "tokens_predicted": 38}
+{"i": 338, "output": "#Person1# asks #Person2# where to park on campus. #Person2# tells #Person1# the parking structure is on the western side of the campus.", "tokens_evaluated": 187, "tokens_predicted": 37}
+{"i": 339, "output": "#Person1# and #Person2# talk about the unemployment problem.", "tokens_evaluated": 93, "tokens_predicted": 16}
+{"i": 340, "output": "#Person1# is American and comes to #Person2#'s city for tourism. #Person1# will stay here for another 2 days.", "tokens_evaluated": 169, "tokens_predicted": 32}
+{"i": 341, "output": "#Person2# tells Mary about the accident when #Person2# was delivering milk.", "tokens_evaluated": 254, "tokens_predicted": 19}
+{"i": 342, "output": "#Person1# is excited to take the interview class. #Person2# tells #Person1# some important considerations going into the interview.", "tokens_evaluated": 243, "tokens_predicted": 30}
+{"i": 343, "output": "Brian speaks English well and has been in the U.S. for 3 weeks. Brian's wife just got here yesterday. Brian has never been to California but went to Las Vegas once.", "tokens_evaluated": 185, "tokens_predicted": 39}
+{"i": 344, "output": "#Person1# and #Person2# are planning a surprise party for grandpa's birthday. They decide to have it on Saturday at their house.", "tokens_evaluated": 307, "tokens_predicted": 32}
+{"i": 345, "output": "Tim and Karren are leaving after talking.", "tokens_evaluated": 112, "tokens_predicted": 10}
+{"i": 346, "output": "#Person2# describes the relationship with the boss and his strengths.", "tokens_evaluated": 109, "tokens_predicted": 15}
+{"i": 347, "output": "#Person2# tells #Person1# about the company and the job. #Person2# wants to work in the sales department. #Person1# tells #Person2# the salary and fringe benefits.", "tokens_evaluated": 338, "tokens_predicted": 44}
+{"i": 348, "output": "#Person1# lost his passport in the shoe department of a department store. #Person2# calls the shoe department to check but there's no passport. #Person2# suggests #Person1# fill in a lost property report and contact the embassy.", "tokens_evaluated": 310, "tokens_predicted": 53}
+{"i": 349, "output": "#Person2# tells #Person1# #Person2#'s major and past work experience.", "tokens_evaluated": 123, "tokens_predicted": 21}
+{"i": 350, "output": "Lucy and Lin Fang talk about their favorite subjects.", "tokens_evaluated": 249, "tokens_predicted": 12}
+{"i": 351, "output": "#Person1# tells #Person2# Tony says painful words to #Person1#. #Person2# suggests #Person1# treat Tony with patience, affection, and respect and reward his good behavior.", "tokens_evaluated": 305, "tokens_predicted": 43}
+{"i": 352, "output": "#Person1# tells #Person2# Murphy Music and U-Tunes are merging. #Person2# thinks it's a rumor but #Person1# read it on the financial page.", "tokens_evaluated": 247, "tokens_predicted": 40}
+{"i": 353, "output": "#Person1# and #Person2# are talking about the plant. #Person2# tells #Person1# the plant covers an area of 75,000 square meters and has 500 employees.", "tokens_evaluated": 212, "tokens_predicted": 48}
+{"i": 354, "output": "#Person1# asks Fred for 200 yuan because #Person1#'s phone is out of service. Fred lends #Person1# the money.", "tokens_evaluated": 194, "tokens_predicted": 34}
+{"i": 355, "output": "#Person1# and #Person2# complain about the office's problems and they think the handyman should fix them.", "tokens_evaluated": 202, "tokens_predicted": 26}
+{"i": 356, "output": "#Person2# is going to travel around Europe and will go to the UK to attend the festival. #Person1# will buy a souvenir.", "tokens_evaluated": 233, "tokens_predicted": 31}
+{"i": 357, "output": "Amy calls Jimmy because she wants to return his book. Jimmy explains he went to Beihai Park for a picnic with Jennie and Bill. They will meet at the cafe downstairs in 30 minutes.", "tokens_evaluated": 373, "tokens_predicted": 43}
+{"i": 358, "output": "#Person2# takes pictures in the museum and #Person1# confiscates #Person2#'s camera. #Person2# can buy slides and picture postcards at the souvenir shop near the exit.", "tokens_evaluated": 152, "tokens_predicted": 43}
+{"i": 359, "output": "Peter must water the garden first because it's terribly dry. #Person1# will have tea by himself.", "tokens_evaluated": 208, "tokens_predicted": 23}
+{"i": 360, "output": "#Person1# wants #Person2# to watch TV with him but #Person2# thinks it's boring. #Person2# suggests doing music together.", "tokens_evaluated": 251, "tokens_predicted": 34}
+{"i": 361, "output": "Mr. Lee offers Mrs. Word a lift home and Mrs. Word holds his umbrella.", "tokens_evaluated": 125, "tokens_predicted": 19}
+{"i": 362, "output": "#Person2# lost his train ticket and wallet. #Person1# helps #Person2# buy a soft sleeper ticket.", "tokens_evaluated": 474, "tokens_predicted": 27}
+{"i": 363, "output": "#Person1# and #Person2# are having dessert. #Person2# wants to try traditional Greek yogurt and #Person1# wants to try Italian tiramisu. #Person2# likes #Person1#'s tiramisu and #Person1# wants #Person2# to finish it. #Person1# will get two fried bananas for them.", "tokens_evaluated": 404, "tokens_predicted": 76}
+{"i": 364, "output": "Ted and #Person1# talk about their holiday plans.", "tokens_evaluated": 188, "tokens_predicted": 13}
+{"i": 365, "output": "#Person1# wants to print business cards and #Person2# helps #Person1# fill out the form.", "tokens_evaluated": 219, "tokens_predicted": 25}
+{"i": 366, "output": "Mary is tired because she goes to the personnel market every day. #Person1# suggests she try job hunting on the Internet.", "tokens_evaluated": 260, "tokens_predicted": 27}
+{"i": 367, "output": "Ann interviews Robin about the mountain lake cycle tour.", "tokens_evaluated": 265, "tokens_predicted": 11}
+{"i": 368, "output": "#Person1# and #Person2# are browsing through a secondhand bookstore. #Person1# finds an old book with a note dated 1893 and thinks it might be worth something. #Person2# thinks #Person1#'s poetry book may make #Person1# rich.", "tokens_evaluated": 324, "tokens_predicted": 63}
+{"i": 369, "output": "#Person1# broke the reading lamp in his room and wants to pay for it. #Person2# will bring him a new one.", "tokens_evaluated": 119, "tokens_predicted": 30}
+{"i": 370, "output": "#Person1# and #Person2# are worried about the company's cutbacks. They are discussing who will be sacked. #Person1# thinks it might be #Person1# while #Person2# thinks it might be #Person2#.", "tokens_evaluated": 384, "tokens_predicted": 52}
+{"i": 371, "output": "#Person1# asks #Person2# for some general information on computers. #Person2# shows #Person1# how to find them.", "tokens_evaluated": 149, "tokens_predicted": 31}
+{"i": 372, "output": "#Person1# and #Person2# are discussing whether the headmaster will build a new lab building. They think it's possible but money is a problem.", "tokens_evaluated": 238, "tokens_predicted": 34}
+{"i": 373, "output": "#Person1# and #Person2# talk about #Person2#'s hobby of collecting stamps.", "tokens_evaluated": 227, "tokens_predicted": 22}
+{"i": 374, "output": "#Person1# wants to check out and leave his luggage in the storage space. #Person2# asks #Person1# to leave a deposit.", "tokens_evaluated": 229, "tokens_predicted": 32}
+{"i": 375, "output": "#Person1# wants to buy a pan and #Person2# recommends a lightweight pan with a wooden handle. #Person1# buys it and gets a lid.", "tokens_evaluated": 266, "tokens_predicted": 35}
+{"i": 376, "output": "#Person1# asks #Person2# about the robbery. #Person2# says he saw the robber come in with a gun and he was wearing a mask. #Person1# invites #Person2# to the station for more questioning.", "tokens_evaluated": 165, "tokens_predicted": 51}
+{"i": 377, "output": "#Person1# and Mike are discussing the feeling of Jason and Laura's breakup.", "tokens_evaluated": 240, "tokens_predicted": 18}
+{"i": 378, "output": "#Person1# asks #Person2# to print a copy and edit it.", "tokens_evaluated": 129, "tokens_predicted": 18}
+{"i": 379, "output": "Jimmy Fox made a reservation for a mid-size vehicle but there is none available. #Person2# offers a compact and insurance.", "tokens_evaluated": 334, "tokens_predicted": 27}
+{"i": 380, "output": "Fanny tells Andy she had a bad dream last night and she is worried about getting into the University of Michigan.", "tokens_evaluated": 278, "tokens_predicted": 24}
+{"i": 381, "output": "Mr. Murray wants to get a library card. #Person2# helps him fill out the form and checks his license.", "tokens_evaluated": 214, "tokens_predicted": 26}
+{"i": 382, "output": "Harry and his wife are going to spend their holidays in Egypt. They are considering whether to travel by sea or by air. Harry's wife worries about the dog, the house and the garden.", "tokens_evaluated": 217, "tokens_predicted": 40}
+{"i": 383, "output": "#Person1# wants to withdraw money from the ATM but the machine transfers 10000 USD to the World Wildlife Foundation. #Person1# is angry and demands the money back. #Person2# says the exits have been sealed and the doors will remain locked until the local authorities arrive.", "tokens_evaluated": 301, "tokens_predicted": 63}
+{"i": 384, "output": "#Person2# and David are going to have a vacation. They will start out from Long Island and visit Salt Lake City.", "tokens_evaluated": 239, "tokens_predicted": 27}
+{"i": 385, "output": "#Person1# tells #Person2# Flight CA216 to Chengdu has been delayed due to heavy rain. #Person2# tells #Person1# the extent of the delay is unknown.", "tokens_evaluated": 267, "tokens_predicted": 43}
+{"i": 386, "output": "Tom tells #Person1# he bought a second-hand car for 300 dollars. #Person1# is considering buying a second-hand computer.", "tokens_evaluated": 170, "tokens_predicted": 32}
+{"i": 387, "output": "#Person1# and #Person2# are going to Mike's birthday party. #Person1# will take #Person2#'s car.", "tokens_evaluated": 146, "tokens_predicted": 31}
+{"i": 388, "output": "#Person1# and #Person2# are reading the paper. They talk about the weather, the bank robbers, and the scores of last night's games.", "tokens_evaluated": 185, "tokens_predicted": 35}
+{"i": 389, "output": "Frank got a promotion and will throw a party for his friends. Betsy will come to the party.", "tokens_evaluated": 265, "tokens_predicted": 22}
+{"i": 390, "output": "#Person1# wants to put up a curtain. #Person2# helps.", "tokens_evaluated": 109, "tokens_predicted": 18}
+{"i": 391, "output": "#Person1# comes to pick up a ticket and pays by card.", "tokens_evaluated": 123, "tokens_predicted": 16}
+{"i": 392, "output": "Gregory and Eric are going for lunch. Eric tells Gregory he went bungee jumping last weekend and he thinks Gregory would like it. But Gregory is scared of bungee jumping. Then Eric lost his wallet.", "tokens_evaluated": 325, "tokens_predicted": 45}
+{"i": 393, "output": "#Person1# orders a pint of Heineken and half a pint of Bud and some appetizers. #Person2# charges #Person1# 80 bucks.", "tokens_evaluated": 165, "tokens_predicted": 37}
+{"i": 394, "output": "#Person2# tells #Person1# that #Person2#'s house was robbed and #Person2# has to wait for the police.", "tokens_evaluated": 102, "tokens_predicted": 31}
+{"i": 395, "output": "#Person2# is here for an annual physical and has been having a little trouble breathing. #Person1# will do an allergy test and an asthma test.", "tokens_evaluated": 245, "tokens_predicted": 34}
+{"i": 396, "output": "Mr. Grant is not in a position to make a decision, so #Person2# will leave the samples with him.", "tokens_evaluated": 131, "tokens_predicted": 26}
+{"i": 397, "output": "Mr. Fisher and Ms. Ross are discussing the presentation details. Mr. Fisher wants to open a branch in New Zealand and Ms. Ross will charge for the room, coffee and snack buffet at the standard rate less 15%. Mr. Fisher will bring his own stands and the technician will be with them when they're setting everything up.", "tokens_evaluated": 938, "tokens_predicted": 70}
+{"i": 398, "output": "#Person1# asks #Person2# where to buy cigarettes and souvenirs and where the men's room is.", "tokens_evaluated": 149, "tokens_predicted": 26}
+{"i": 399, "output": "#Person1# thanks #Person2# for organizing the baby shower and opens the presents. #Person1# then guesses the due date but #Person1# is in labor.", "tokens_evaluated": 238, "tokens_predicted": 38}
+{"i": 400, "output": "Simon invites Cleo to the demonstration to stop the spread of nuclear weapons but Cleo refuses because she thinks demonstrations don't accomplish anything and she wants to study for her physics exam.", "tokens_evaluated": 443, "tokens_predicted": 37}
+{"i": 401, "output": "#Person1# wants to send a letter and a package. #Person2# advises #Person1# to send the letter by certified mail and the package by registered mail.", "tokens_evaluated": 157, "tokens_predicted": 37}
+{"i": 402, "output": "#Person1# wants to develop the roll of film. #Person2# says it takes 6 hours.", "tokens_evaluated": 101, "tokens_predicted": 24}
+{"i": 403, "output": "#Person1# asks #Person2# about #Person2#'s English proficiency and education.", "tokens_evaluated": 151, "tokens_predicted": 21}
+{"i": 404, "output": "Adam's knee feels better today. #Person1# suggests Adam rest and watch the game films about Michigan.", "tokens_evaluated": 289, "tokens_predicted": 23}
+{"i": 405, "output": "#Person2# tells #Person1# the city grew into a key industrial centre because of the coal deposits. #Person2# also tells #Person1# the city has some old history.", "tokens_evaluated": 248, "tokens_predicted": 41}
+{"i": 406, "output": "#Person1# apologizes to Mr. Wilson for the mistakes in goods and promises to improve the package of exported goods.", "tokens_evaluated": 179, "tokens_predicted": 26}
+{"i": 407, "output": "Mary tells #Person1# online shopping is convenient and time-saving. She shows #Person1# how to pay for online shopping.", "tokens_evaluated": 196, "tokens_predicted": 28}
+{"i": 408, "output": "#Person1# wants to give their kitchen the works because it's out-of-date. #Person2# disagrees.", "tokens_evaluated": 126, "tokens_predicted": 25}
+{"i": 409, "output": "#Person1# helps #Person2# get into the car and tells #Person2# the way to the Beijing hotel. #Person1# also invites #Person2# to the banquet in the evening and arranges some sightseeing for #Person2#.", "tokens_evaluated": 289, "tokens_predicted": 54}
+{"i": 410, "output": "#Person1# asks #Person2# about the plane and the hotel. #Person2# tells #Person1# the airport is closed and they will stay in the airport hotel.", "tokens_evaluated": 176, "tokens_predicted": 39}
+{"i": 411, "output": "#Person1# orders food and drinks at a restaurant. #Person2# recommends egg soup and #Person1# decides to try it.", "tokens_evaluated": 199, "tokens_predicted": 30}
+{"i": 412, "output": "#Person2# was born in Chicago and grew up in Wilmette. #Person2# went to high school in Los Angeles and then went to Europe.", "tokens_evaluated": 252, "tokens_predicted": 34}
+{"i": 413, "output": "#Person2# wants to take a short tour. #Person1# suggests a one-day trip along the river.", "tokens_evaluated": 117, "tokens_predicted": 25}
+{"i": 414, "output": "Gene tells #Person1# he's taking a driving test and plans to buy a 2016 Honda Accord because it has the safety features he wants.", "tokens_evaluated": 316, "tokens_predicted": 34}
+{"i": 415, "output": "#Person1# is broke and needs to catch another bus. #Person2# helps #Person1# get a transfer from the bus driver.", "tokens_evaluated": 188, "tokens_predicted": 31}
+{"i": 416, "output": "Mr. Steven Kayne tells #Person1# he started his own bicycle shop because he loves racing bikes and fixing them. He doesn't keep regular hours and has hired some friends to work with him.", "tokens_evaluated": 354, "tokens_predicted": 42}
+{"i": 417, "output": "John asks Susan to help him look after his cousin during the weekend. Susan agrees and they will touch base on Friday night.", "tokens_evaluated": 361, "tokens_predicted": 26}
+{"i": 418, "output": "Darlene calls Dan to check on the delayed order of 100 computers. Dan tells her the factory is short of hands and the order will be delivered by the 18th. Darlene will call Steve to inform him.", "tokens_evaluated": 246, "tokens_predicted": 49}
+{"i": 419, "output": "#Person1# wants to borrow $50 from #Person2# but #Person2# asks for the repayment time. #Person1# explains he is looking for a job and #Person2# agrees to lend him the money.", "tokens_evaluated": 229, "tokens_predicted": 50}
+{"i": 420, "output": "#Person2# wants to get his car washed. #Person1# explains the regular car wash package and #Person2# agrees.", "tokens_evaluated": 197, "tokens_predicted": 29}
+{"i": 421, "output": "#Person1# serves #Person2# coffee and asks #Person2# to take the dessert order later.", "tokens_evaluated": 107, "tokens_predicted": 24}
+{"i": 422, "output": "Tom wins the Nobel Prize and #Person1# is proud of him.", "tokens_evaluated": 144, "tokens_predicted": 16}
+{"i": 423, "output": "Bill is tired because he has been working until ten every night. #Person1# suggests he go home and take it easy. Bill tells #Person1# his brother is busy and won't come back for several weeks. #Person1# will meet a friend at five o'clock sharp.", "tokens_evaluated": 273, "tokens_predicted": 60}
+{"i": 424, "output": "#Person1# and #Person2# are watching a baseball game. #Person2# tells #Person1# Cal Ripen just hit a home run and Baltimore is winning.", "tokens_evaluated": 214, "tokens_predicted": 38}
+{"i": 425, "output": "#Person1# answers the phone and tells Carol the party is tomorrow night at 8:30 at Jills House.", "tokens_evaluated": 213, "tokens_predicted": 27}
+{"i": 426, "output": "Mike's mom is preparing for her friends' visit. Mike will go and buy some drinks and apples.", "tokens_evaluated": 300, "tokens_predicted": 22}
+{"i": 427, "output": "#Person1# brings Mr. Lee's parcel to #Person2#.", "tokens_evaluated": 93, "tokens_predicted": 16}
+{"i": 428, "output": "Nancy takes a message from #Person2# for Naomi.", "tokens_evaluated": 123, "tokens_predicted": 14}
+{"i": 429, "output": "Wang Miao calls to inform Liang that Mr. Green will not come tomorrow because of an urgent case.", "tokens_evaluated": 178, "tokens_predicted": 24}
+{"i": 430, "output": "#Person1# comes to have his blood drawn. #Person2# explains the test and takes the blood.", "tokens_evaluated": 188, "tokens_predicted": 24}
+{"i": 431, "output": "#Person2# can't send out an e-mail because the attachment is too large. #Person1# helps #Person2# to compress it.", "tokens_evaluated": 162, "tokens_predicted": 32}
+{"i": 432, "output": "#Person1# asks #Person2# about the future of movie theatres. #Person2# thinks movie theatres should be a place to meet people.", "tokens_evaluated": 118, "tokens_predicted": 34}
+{"i": 433, "output": "#Person1# bought a pendant from #Person2# but it's broken. #Person2# will replace it with a new one.", "tokens_evaluated": 180, "tokens_predicted": 30}
+{"i": 434, "output": "#Person1# wants to mail a package to Korea. #Person2# offers two ways and #Person1# chooses the cheaper one.", "tokens_evaluated": 161, "tokens_predicted": 30}
+{"i": 435, "output": "#Person1# asks Adam to show him around the school. Adam introduces the library, the new classroom building, and the swimming pool.", "tokens_evaluated": 234, "tokens_predicted": 29}
+{"i": 436, "output": "#Person1# asks #Person2# for directions to Sons from PHS. #Person2# tells #Person1# to take two buses.", "tokens_evaluated": 207, "tokens_predicted": 32}
+{"i": 437, "output": "#Person2# orders a Compari and a Singer with #Person1#'s help.", "tokens_evaluated": 236, "tokens_predicted": 20}
+{"i": 438, "output": "#Person1# and #Person2# are touring #Person2#'s house. #Person1# is impressed by the corn ears hanging on the tree branch.", "tokens_evaluated": 208, "tokens_predicted": 35}
+{"i": 439, "output": "#Person1# asks for a medium rare steak but it's too well done. #Person2# will bring another one.", "tokens_evaluated": 169, "tokens_predicted": 27}
+{"i": 440, "output": "#Person1# tells #Person2# the fare and the route of the bus. #Person2# asks about the route and #Person1# tells #Person2# the route.", "tokens_evaluated": 271, "tokens_predicted": 40}
+{"i": 441, "output": "Ben is nervous about the new school life. #Person1# tells him the schedule of the school and how to get along with classmates.", "tokens_evaluated": 302, "tokens_predicted": 29}
+{"i": 442, "output": "#Person1# and #Person2# are talking about the history of London and the places they want to visit.", "tokens_evaluated": 375, "tokens_predicted": 25}
+{"i": 443, "output": "#Person1# doesn't know the way to the Grand Hotel. #Person2# tells #Person1# the address.", "tokens_evaluated": 120, "tokens_predicted": 27}
+{"i": 444, "output": "Amy tells #Person1# her first job and her duties.", "tokens_evaluated": 191, "tokens_predicted": 14}
+{"i": 445, "output": "Jane invites Peter to go to Xi'an in July. Peter is interested and asks about the cost. Jane tells him it's about 2000 yuan. Peter then asks Jane where she'd like to go for a holiday.", "tokens_evaluated": 358, "tokens_predicted": 48}
+{"i": 446, "output": "#Person1# and Mike are discussing the feeling of Jason and Laura's breakup.", "tokens_evaluated": 236, "tokens_predicted": 18}
+{"i": 447, "output": "Linda calls #Person1#'s phone but it's dead. #Person1# remembers it was left in the bakery. Linda will call the bakery to pick it up.", "tokens_evaluated": 247, "tokens_predicted": 37}
+{"i": 448, "output": "#Person2# and #Person1# are having a meal. #Person2# wants to split a dessert and drinks. #Person1# will prepare the desserts and drinks.", "tokens_evaluated": 256, "tokens_predicted": 38}
+{"i": 449, "output": "#Person2# orders a turkey sandwich with cheese, beef with vegetables, and a Diet Coke. #Person1# charges #Person2# $9.", "tokens_evaluated": 199, "tokens_predicted": 33}
+{"i": 450, "output": "Tom complains about the food at the food station and Catherine shares her opinion about fast food.", "tokens_evaluated": 355, "tokens_predicted": 19}
+{"i": 451, "output": "Tina has been learning the piano for 8 years and she teaches #Person1# how to learn from her piano teacher.", "tokens_evaluated": 184, "tokens_predicted": 27}
+{"i": 452, "output": "#Person1# tells Carol about #Person1#'s New Year's resolution to go on a diet.", "tokens_evaluated": 201, "tokens_predicted": 23}
+{"i": 453, "output": "#Person1# wants to sign the agreement today but #Person2# says it's not ready. #Person2# will prepare it and #Person1# will check it.", "tokens_evaluated": 188, "tokens_predicted": 38}
+{"i": 454, "output": "#Person1# and #Person2# are planning to cook dinner together. #Person1# teaches #Person2# how to cook spicy chicken curry.", "tokens_evaluated": 368, "tokens_predicted": 33}
+{"i": 455, "output": "#Person2# orders a double cheeseburger, large curly fries, and a medium Pepsi. #Person1# charges #Person2# $5.48.", "tokens_evaluated": 183, "tokens_predicted": 35}
+{"i": 456, "output": "#Person1# and #Person2# talk about their working days. #Person2# works longer than 9 to 5 and gets a bonus each month. #Person2# has a lunch break and coffee breaks. #Person1# works in a cubicle but doesn't like it.", "tokens_evaluated": 289, "tokens_predicted": 62}
+{"i": 457, "output": "Jack calls to check his reservation.", "tokens_evaluated": 127, "tokens_predicted": 8}
+{"i": 458, "output": "#Person1# asks #Person2# for directions to the school clinic.", "tokens_evaluated": 132, "tokens_predicted": 17}
+{"i": 459, "output": "Tom and Catherine talk about the movie Fast Food Nation and the American fast food culture.", "tokens_evaluated": 342, "tokens_predicted": 18}
+{"i": 460, "output": "#Person1# thinks #Person2#'s eyelash curling looks like torture. #Person2# thinks #Person1# is a wimp.", "tokens_evaluated": 136, "tokens_predicted": 33}
+{"i": 461, "output": "#Person1# gives Brian a birthday gift and they dance together. Brian compliments #Person1# and they have a drink to celebrate Brian's birthday.", "tokens_evaluated": 204, "tokens_predicted": 32}
+{"i": 462, "output": "#Person1# and Ben are looking for evening classes. They are interested in photography, Indian cooking, and web design.", "tokens_evaluated": 354, "tokens_predicted": 26}
+{"i": 463, "output": "#Person1# and #Person2# talk about the terrorist attacks on 9-11. #Person1# was in Beijing and #Person1#'s uncle died in the tower.", "tokens_evaluated": 339, "tokens_predicted": 41}
+{"i": 464, "output": "#Person1# is worried about losing his job and not being able to make ends meet. #Person2# suggests #Person1# move in with #Person2# and live frugally to save money.", "tokens_evaluated": 467, "tokens_predicted": 45}
+{"i": 465, "output": "#Person2# wants to send a registered letter. #Person1# charges #Person2# seven dollars.", "tokens_evaluated": 180, "tokens_predicted": 24}
+{"i": 466, "output": "#Person1# and #Person2# are going to visit #Person1#'s grandmother in Florida.", "tokens_evaluated": 95, "tokens_predicted": 23}
+{"i": 467, "output": "#Person1# is in a hurry and forgot his umbrella. #Person2# offers to share his umbrella and they walk together to the Garden Hotel.", "tokens_evaluated": 170, "tokens_predicted": 32}
+{"i": 468, "output": "Lisa tells #Person1# her husband Mark is cheating on her. Lisa found out from a phone call and Mark admitted to it. Lisa will divorce him.", "tokens_evaluated": 330, "tokens_predicted": 33}
+{"i": 469, "output": "#Person1# and Katie talk about Katie's evaluation. #Person1# praises her for being available and improving her lateness, but criticizes her for daydreaming and not doing things without being asked.", "tokens_evaluated": 205, "tokens_predicted": 44}
+{"i": 470, "output": "#Person1# invites #Person2# to go to the theatre but #Person2# refuses because #Person2#'s husband wouldn't like it.", "tokens_evaluated": 165, "tokens_predicted": 33}
+{"i": 471, "output": "Tom writes a letter to Sally and John and tells them to call him when they arrive in town.", "tokens_evaluated": 199, "tokens_predicted": 21}
+{"i": 472, "output": "#Person2# asks about the new service of transferring money between this bank and securities companies and the additional benefits for stock investors. #Person1# explains the service and the consultation service over the phone or Internet.", "tokens_evaluated": 229, "tokens_predicted": 44}
+{"i": 473, "output": "#Person1# needs to use the ATM but doesn't know how. #Person2# helps #Person1# figure it out.", "tokens_evaluated": 182, "tokens_predicted": 29}
+{"i": 474, "output": "#Person1# and #Person2# talk about the difference between typhoon and earthquake and the people's response to the Wenchuan earthquake.", "tokens_evaluated": 283, "tokens_predicted": 31}
+{"i": 475, "output": "Tom tells #Person1# the time is ten to nine. #Person1# must catch the nine-thirty train.", "tokens_evaluated": 137, "tokens_predicted": 26}
+{"i": 476, "output": "#Person1# and #Person2# think John and her are a perfect match.", "tokens_evaluated": 104, "tokens_predicted": 19}
+{"i": 477, "output": "#Person1# tells #Person2# Mary got married to Jerrod and will live in Paris.", "tokens_evaluated": 119, "tokens_predicted": 22}
+{"i": 478, "output": "#Person1# and #Person2# are both out of jobs. #Person1# is interested in the electrician program. #Person1# and #Person2# decide to apply for the positions.", "tokens_evaluated": 216, "tokens_predicted": 44}
+{"i": 479, "output": "Karen Huang wants to register for Comp Lit 287 but the class is full. #Person1# puts her on a waiting list and gives her a special code to register.", "tokens_evaluated": 511, "tokens_predicted": 38}
+{"i": 480, "output": "James helps Mrs. Thomas clean up the yard and take her dog for a walk. Mrs. Thomas is grateful and James will still work for her after he gets his bike.", "tokens_evaluated": 254, "tokens_predicted": 36}
+{"i": 481, "output": "#Person1# and #Person2# are going to Ruojia's party. #Person1# tells #Person2# Ruojia got married yesterday. #Person2# is happy and will bring a tea set.", "tokens_evaluated": 237, "tokens_predicted": 48}
+{"i": 482, "output": "#Person1# and #Person2# are taking photos. #Person1# thinks it's fun but #Person2# thinks it's cruel.", "tokens_evaluated": 159, "tokens_predicted": 32}
+{"i": 483, "output": "#Person1# wants to leave but #Person2# asks #Person1# to stay.", "tokens_evaluated": 152, "tokens_predicted": 21}
+{"i": 484, "output": "Mr. Smith has an infection and the doctor prescribes antibiotics and cream. Mr. Smith will pick them up at the pharmacy on the fourth floor.", "tokens_evaluated": 179, "tokens_predicted": 31}
+{"i": 485, "output": "#Person1# suggests Sarah buy a house far away from the city center to save money. #Person1# shares an example of #Person1#'s sister-in-law and her husband who bought a house far away from the city center.", "tokens_evaluated": 304, "tokens_predicted": 50}
+{"i": 486, "output": "#Person2# wants to have Chinese food and a cup of bean milk. #Person1# helps #Person2# to order and serves #Person2#.", "tokens_evaluated": 303, "tokens_predicted": 34}
+{"i": 487, "output": "#Person1# and #Person2# are enjoying the lantern festival. They see many lanterns and solve the lantern puzzles. They also see a huge dragon lantern and admire its beauty.", "tokens_evaluated": 317, "tokens_predicted": 39}
+{"i": 488, "output": "#Person2# tells #Person1# how #Person2# got interested in country music and how #Person2# started working for the radio station.", "tokens_evaluated": 195, "tokens_predicted": 33}
+{"i": 489, "output": "Nathan is going to Chicago for his practice. His mom is worried about his future but Nathan is confident.", "tokens_evaluated": 370, "tokens_predicted": 23}
+{"i": 490, "output": "#Person1# asks #Person2# about the travel time, companies, and staff restaurant.", "tokens_evaluated": 166, "tokens_predicted": 21}
+{"i": 491, "output": "Kate tells Henry she used the credit card to buy some beef for dinner. Henry warns her to be careful and tells her the bank allows her to spend up to 1500 dollars.", "tokens_evaluated": 237, "tokens_predicted": 40}
+{"i": 492, "output": "Rebecca tells #Person1# about her first job as an intern in the York Herald and her later job with the London Weekly.", "tokens_evaluated": 271, "tokens_predicted": 28}
+{"i": 493, "output": "#Person1# asks #Person2# the exact time of the big fire. #Person2# says it was about 10 o'clock.", "tokens_evaluated": 119, "tokens_predicted": 32}
+{"i": 494, "output": "Angela calls Dan to remind him of the wedding and asks Dan to tell Megan about it. Dan agrees.", "tokens_evaluated": 296, "tokens_predicted": 23}
+{"i": 495, "output": "#Person1# and #Person2# are happy to be pregnant. But #Person2# is not sure if the baby is his.", "tokens_evaluated": 355, "tokens_predicted": 30}
+{"i": 496, "output": "#Person1# asks the vet about her stress and depression, her future plans, and her advice for teens.", "tokens_evaluated": 484, "tokens_predicted": 24}
+{"i": 497, "output": "Tony got caught cheating and he feels ashamed. Steven tells him to study hard.", "tokens_evaluated": 218, "tokens_predicted": 17}
+{"i": 498, "output": "Leah calls Nathaniel to book an appointment with someone else today because Ms. Collins won't be able to call him back until next week. Nathaniel prefers to speak with Ms. Fonda but she isn't available this afternoon. So, they will be expecting Nathaniel at 11:30.", "tokens_evaluated": 304, "tokens_predicted": 64}
+{"i": 499, "output": "#Person2# complains to #Person1# about the personal stereo #Person2# bought 3 days ago. #Person2# says the stereo has a scratch and the noise is detectable. #Person1# suggests exchanging it for another model.", "tokens_evaluated": 414, "tokens_predicted": 53}

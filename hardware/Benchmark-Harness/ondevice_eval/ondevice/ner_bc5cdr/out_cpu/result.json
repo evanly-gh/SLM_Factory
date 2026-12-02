@@ -1,0 +1,29 @@
+{
+ "f1": 0.7777777777777778,
+ "metric": "span_f1",
+ "per_class": {
+  "entity_f1": 0.7777777777777778,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "21:47:49",
+ "finished": "21:49:06",
+ "run_seconds": 71,
+ "prompt_tokens_max": 202,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "ner_bc5cdr",
+ "cell": "cpu",
+ "llama_cpp": "head",
+ "model": "ft-ner-bc5cdr-model-q4_k_m.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}

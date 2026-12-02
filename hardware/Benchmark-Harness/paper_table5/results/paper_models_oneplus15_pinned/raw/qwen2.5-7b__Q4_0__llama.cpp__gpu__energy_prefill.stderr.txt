@@ -1,0 +1,39 @@
+ggml_opencl: selected platform: 'QUALCOMM Snapdragon(TM)'
+
+ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'
+ggml_opencl: OpenCL driver: OpenCL 3.0 QUALCOMM build: 0842.21 Compiler E031.50.19.14
+ggml_opencl: vector subgroup broadcast support: true
+ggml_opencl: device FP16 support: true
+ggml_opencl: mem base addr align: 128
+ggml_opencl: max mem alloc size: 1889 MB
+ggml_opencl: device max workgroup size: 1024
+ggml_opencl: SVM coarse grain buffer support: true
+ggml_opencl: SVM fine grain buffer support: true
+ggml_opencl: SVM fine grain system support: false
+ggml_opencl: SVM atomics support: true
+ggml_opencl: flattening quantized weights representation as struct of arrays (GGML_OPENCL_SOA_Q)
+ggml_opencl: using kernels optimized for Adreno (GGML_OPENCL_USE_ADRENO_KERNELS)
+ggml_opencl: loading OpenCL kernels.............................................................................
+ggml_opencl: default device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'
+PB_MARK llama rep=0 begin=2977846931814973 end=2977848210330024 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=1 begin=2977848210513878 end=2977849490115232 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=2 begin=2977849490226690 end=2977850781638200 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=3 begin=2977850781742836 end=2977852114424398 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=4 begin=2977852114621794 end=2977853475704449 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=5 begin=2977853475809501 end=2977854859282418 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=6 begin=2977854859477886 end=2977856249408146 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=7 begin=2977856249509709 end=2977857632257625 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=8 begin=2977857632560854 end=2977859025015385 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=9 begin=2977859025253926 end=2977860421162311 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=10 begin=2977860421383405 end=2977861820783352 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=11 begin=2977861821013144 end=2977863223578248 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=12 begin=2977863223821060 end=2977864630027206 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=13 begin=2977864630260435 end=2977866043889913 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=14 begin=2977866044398403 end=2977867462141163 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=15 begin=2977867462387413 end=2977868885846996 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=16 begin=2977868886090746 end=2977870312740537 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=17 begin=2977870312980016 end=2977871755048505 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=18 begin=2977871755291526 end=2977873207293556 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=19 begin=2977873207531421 end=2977874665721160 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=20 begin=2977874665953504 end=2977876134773243 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=21 begin=2977876135007462 end=2977877613396680 n_prompt=256 n_gen=0 n_depth=0

@@ -1,0 +1,871 @@
+{"i": 0, "output": "[{\"text\": \"elevators\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 1, "output": "[{\"text\": \"china\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 172, "tokens_predicted": 17}
+{"i": 2, "output": "[{\"text\": \"packard super eight\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 184, "tokens_predicted": 18}
+{"i": 3, "output": "[{\"text\": \"doellingeria infirma\", \"type\": \"Food\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 4, "output": "[{\"text\": \"henry l. dawes\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 182, "tokens_predicted": 22}
+{"i": 5, "output": "[{\"text\": \"massive attack\", \"type\": \"MusicalGRP\"}, {\"text\": \"sean garrett\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 34}
+{"i": 6, "output": "[{\"text\": \"the man who fell to earth\", \"type\": \"VisualWork\"}, {\"text\": \"michael deeley\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 36}
+{"i": 7, "output": "[{\"text\": \"akira nishiguchi\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 180, "tokens_predicted": 21}
+{"i": 8, "output": "[{\"text\": \"dark rift\", \"type\": \"Software\"}, {\"text\": \"cardinal syn\", \"type\": \"Software\"}]", "tokens_evaluated": 170, "tokens_predicted": 30}
+{"i": 9, "output": "[{\"text\": \"flowers\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 173, "tokens_predicted": 17}
+{"i": 10, "output": "[{\"text\": \"nightmare on elm street 2 : freddy 's revenge\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 176, "tokens_predicted": 28}
+{"i": 11, "output": "[{\"text\": \"phoebe couzins\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 174, "tokens_predicted": 21}
+{"i": 12, "output": "[{\"text\": \"geno auriemma\", \"type\": \"Athlete\"}]", "tokens_evaluated": 168, "tokens_predicted": 20}
+{"i": 13, "output": "[{\"text\": \"rolling stone\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 16}
+{"i": 14, "output": "[{\"text\": \"gregory goodwin pincus\", \"type\": \"OtherPER\"}, {\"text\": \"min chueh chang\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 208, "tokens_predicted": 39}
+{"i": 15, "output": "[{\"text\": \"united states census bureau\", \"type\": \"ORG\"}]", "tokens_evaluated": 187, "tokens_predicted": 19}
+{"i": 16, "output": "[{\"text\": \"general electric\", \"type\": \"ORG\"}]", "tokens_evaluated": 175, "tokens_predicted": 16}
+{"i": 17, "output": "[{\"text\": \"detroit lions\", \"type\": \"SportsGRP\"}, {\"text\": \"seattle seahawks\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 191, "tokens_predicted": 35}
+{"i": 18, "output": "[{\"text\": \"monastery\", \"type\": \"Facility\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 19, "output": "[{\"text\": \"siphon\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 186, "tokens_predicted": 19}
+{"i": 20, "output": "[{\"text\": \"woolworths\", \"type\": \"ORG\"}]", "tokens_evaluated": 175, "tokens_predicted": 18}
+{"i": 21, "output": "[{\"text\": \"vada\", \"type\": \"Food\"}, {\"text\": \"udid\", \"type\": \"Food\"}]", "tokens_evaluated": 181, "tokens_predicted": 29}
+{"i": 22, "output": "[{\"text\": \"yellowish\", \"type\": \"Symptom\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 23, "output": "[{\"text\": \"the last run\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 189, "tokens_predicted": 18}
+{"i": 24, "output": "[{\"text\": \"raffi torres\", \"type\": \"Athlete\"}]", "tokens_evaluated": 170, "tokens_predicted": 19}
+{"i": 25, "output": "[{\"text\": \"peng ming-min\", \"type\": \"OtherPER\"}, {\"text\": \"roger hsieh\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 184, "tokens_predicted": 35}
+{"i": 26, "output": "[{\"text\": \"magnitogorsk\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 178, "tokens_predicted": 20}
+{"i": 27, "output": "[{\"text\": \"sanctus\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 28, "output": "[{\"text\": \"world organization of the scout movement\", \"type\": \"ORG\"}]", "tokens_evaluated": 182, "tokens_predicted": 20}
+{"i": 29, "output": "[{\"text\": \"mental fatigue\", \"type\": \"Symptom\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 30, "output": "[{\"text\": \"republican\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 17}
+{"i": 31, "output": "[{\"text\": \"donna summer\", \"type\": \"Artist\"}, {\"text\": \"about to change my heart\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 35}
+{"i": 32, "output": "[{\"text\": \"congressional cemetery\", \"type\": \"Facility\"}, {\"text\": \"washington , d.c.\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 170, "tokens_predicted": 37}
+{"i": 33, "output": "[{\"text\": \"sidney rivera\", \"type\": \"Athlete\"}]", "tokens_evaluated": 172, "tokens_predicted": 19}
+{"i": 34, "output": "[{\"text\": \"united states census bureau\", \"type\": \"ORG\"}]", "tokens_evaluated": 181, "tokens_predicted": 19}
+{"i": 35, "output": "[{\"text\": \"dublin\", \"type\": \"HumanSettlement\"}, {\"text\": \"smock alley theatre\", \"type\": \"Facility\"}]", "tokens_evaluated": 173, "tokens_predicted": 35}
+{"i": 36, "output": "[{\"text\": \"nick jonas\", \"type\": \"Artist\"}, {\"text\": \"the administration\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 177, "tokens_predicted": 32}
+{"i": 37, "output": "[{\"text\": \"thomas chatterton\", \"type\": \"Artist\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 38, "output": "[{\"text\": \"pizza\", \"type\": \"Food\"}]", "tokens_evaluated": 180, "tokens_predicted": 15}
+{"i": 39, "output": "[{\"text\": \"edwin borchard\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 181, "tokens_predicted": 20}
+{"i": 40, "output": "[{\"text\": \"josephine herrick\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 167, "tokens_predicted": 21}
+{"i": 41, "output": "[{\"text\": \"subcutaneous injection\", \"type\": \"MedicalProcedure\"}, {\"text\": \"intraperitoneal injection\", \"type\": \"MedicalProcedure\"}]", "tokens_evaluated": 180, "tokens_predicted": 36}
+{"i": 42, "output": "[{\"text\": \"dance installations\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 170, "tokens_predicted": 17}
+{"i": 43, "output": "[{\"text\": \"k\\u00e1lm\\u00e1n tisza\", \"type\": \"Politician\"}]", "tokens_evaluated": 182, "tokens_predicted": 31}
+{"i": 44, "output": "[{\"text\": \"san jose sharks\", \"type\": \"SportsGRP\"}, {\"text\": \"tom sestito\", \"type\": \"Athlete\"}]", "tokens_evaluated": 177, "tokens_predicted": 34}
+{"i": 45, "output": "[{\"text\": \"snecma atar 101\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 180, "tokens_predicted": 25}
+{"i": 46, "output": "[{\"text\": \"solovetsky monastery\", \"type\": \"Facility\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 47, "output": "[{\"text\": \"railway station\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 18}
+{"i": 48, "output": "[{\"text\": \"george kaiser\", \"type\": \"OtherPER\"}, {\"text\": \"bok financial corporation\", \"type\": \"PrivateCorp\"}]", "tokens_evaluated": 180, "tokens_predicted": 35}
+{"i": 49, "output": "[{\"text\": \"washington , pennsylvania\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 174, "tokens_predicted": 21}
+{"i": 50, "output": "[{\"text\": \"inflorescence\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 179, "tokens_predicted": 21}
+{"i": 51, "output": "[{\"text\": \"alfred john keene\", \"type\": \"Artist\"}, {\"text\": \"derby art gallery\", \"type\": \"Facility\"}]", "tokens_evaluated": 182, "tokens_predicted": 35}
+{"i": 52, "output": "[{\"text\": \"bless the harts\", \"type\": \"VisualWork\"}, {\"text\": \"clone high\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 34}
+{"i": 53, "output": "[{\"text\": \"r. daneel olivaw\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 183, "tokens_predicted": 22}
+{"i": 54, "output": "[{\"text\": \"adolf bernhard marx\", \"type\": \"Artist\"}]", "tokens_evaluated": 186, "tokens_predicted": 20}
+{"i": 55, "output": "[{\"text\": \"tommy tuberville\", \"type\": \"Athlete\"}]", "tokens_evaluated": 169, "tokens_predicted": 19}
+{"i": 56, "output": "[{\"text\": \"structural carbohydrates\", \"type\": \"Food\"}]", "tokens_evaluated": 168, "tokens_predicted": 16}
+{"i": 57, "output": "[{\"text\": \"nick kyrgios\", \"type\": \"Athlete\"}]", "tokens_evaluated": 168, "tokens_predicted": 19}
+{"i": 58, "output": "[{\"text\": \"detroit tigers\", \"type\": \"SportsGRP\"}, {\"text\": \"cincinnati reds\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 171, "tokens_predicted": 35}
+{"i": 59, "output": "[{\"text\": \"union of democrats and independents\", \"type\": \"ORG\"}]", "tokens_evaluated": 182, "tokens_predicted": 20}
+{"i": 60, "output": "[{\"text\": \"australian criminal intelligence commission\", \"type\": \"ORG\"}]", "tokens_evaluated": 189, "tokens_predicted": 20}
+{"i": 61, "output": "[{\"text\": \"buffalo bills\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 169, "tokens_predicted": 18}
+{"i": 62, "output": "[{\"text\": \"glutamine\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 180, "tokens_predicted": 20}
+{"i": 63, "output": "[{\"text\": \"cubbon park\", \"type\": \"Facility\"}]", "tokens_evaluated": 185, "tokens_predicted": 19}
+{"i": 64, "output": "[{\"text\": \"shipdham airfield\", \"type\": \"Facility\"}]", "tokens_evaluated": 177, "tokens_predicted": 20}
+{"i": 65, "output": "[{\"text\": \"mangg\\u00fcltai\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 178, "tokens_predicted": 25}
+{"i": 66, "output": "[{\"text\": \"hindustan times\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 67, "output": "[{\"text\": \"coving\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 68, "output": "[{\"text\": \"j\\u00fcrgen klopp\", \"type\": \"Athlete\"}]", "tokens_evaluated": 188, "tokens_predicted": 25}
+{"i": 69, "output": "[{\"text\": \"kat von d\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 70, "output": "[{\"text\": \"x-press 2\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 168, "tokens_predicted": 21}
+{"i": 71, "output": "[{\"text\": \"adam schlesinger\", \"type\": \"Artist\"}, {\"text\": \"fountains of wayne\", \"type\": \"MusicalGRP\"}, {\"text\": \"ivy\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 186, "tokens_predicted": 50}
+{"i": 72, "output": "[{\"text\": \"mitsubishi group\", \"type\": \"ORG\"}, {\"text\": \"mitsubishi motors\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 184, "tokens_predicted": 32}
+{"i": 73, "output": "[{\"text\": \"alfred a. mckethan stadium\", \"type\": \"Facility\"}, {\"text\": \"gainesville , florida\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 184, "tokens_predicted": 42}
+{"i": 74, "output": "[{\"text\": \"iheartmedia\", \"type\": \"ORG\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 75, "output": "[{\"text\": \"j. burton rix\", \"type\": \"Athlete\"}]", "tokens_evaluated": 202, "tokens_predicted": 21}
+{"i": 76, "output": "[{\"text\": \"william wardell\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 196, "tokens_predicted": 19}
+{"i": 77, "output": "[{\"text\": \"lusaka\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 179, "tokens_predicted": 18}
+{"i": 78, "output": "[{\"text\": \"from out of town\", \"type\": \"MusicalWork\"}, {\"text\": \"porsche\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 181, "tokens_predicted": 34}
+{"i": 79, "output": "[{\"text\": \"dori k\\u00fcrschner\", \"type\": \"Athlete\"}]", "tokens_evaluated": 177, "tokens_predicted": 25}
+{"i": 80, "output": "[{\"text\": \"bonn\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 81, "output": "[{\"text\": \"rod reed\", \"type\": \"Athlete\"}, {\"text\": \"hale stadium\", \"type\": \"Facility\"}]", "tokens_evaluated": 179, "tokens_predicted": 33}
+{"i": 82, "output": "[{\"text\": \"spinal disc herniations\", \"type\": \"Symptom\"}]", "tokens_evaluated": 185, "tokens_predicted": 20}
+{"i": 83, "output": "[{\"text\": \"chester ronning\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 84, "output": "[{\"text\": \"howie carr\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 85, "output": "[{\"text\": \"ronald de boer\", \"type\": \"Athlete\"}, {\"text\": \"amsterdam\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 174, "tokens_predicted": 34}
+{"i": 86, "output": "[{\"text\": \"the shadow of your smile\", \"type\": \"MusicalWork\"}, {\"text\": \"johnny mandel\", \"type\": \"Artist\"}, {\"text\": \"paul francis webster\", \"type\": \"Artist\"}]", "tokens_evaluated": 180, "tokens_predicted": 53}
+{"i": 87, "output": "[{\"text\": \"topper returns\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 167, "tokens_predicted": 18}
+{"i": 88, "output": "[{\"text\": \"hallelujah\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 20}
+{"i": 89, "output": "[{\"text\": \"adele\", \"type\": \"Artist\"}, {\"text\": \"someone like you\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 172, "tokens_predicted": 32}
+{"i": 90, "output": "[{\"text\": \"abscess\", \"type\": \"Symptom\"}]", "tokens_evaluated": 183, "tokens_predicted": 17}
+{"i": 91, "output": "[{\"text\": \"sambar\", \"type\": \"Food\"}, {\"text\": \"curd\", \"type\": \"Food\"}, {\"text\": \"kuzhambu\", \"type\": \"Food\"}, {\"text\": \"rasam\", \"type\": \"Food\"}]", "tokens_evaluated": 173, "tokens_predicted": 58}
+{"i": 92, "output": "[{\"text\": \"patria of constantinople\", \"type\": \"ORG\"}, {\"text\": \"theodosius ii\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 190, "tokens_predicted": 37}
+{"i": 93, "output": "[{\"text\": \"glen murray\", \"type\": \"Politician\"}]", "tokens_evaluated": 183, "tokens_predicted": 19}
+{"i": 94, "output": "[{\"text\": \"michael\", \"type\": \"Athlete\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 95, "output": "[{\"text\": \"united states census bureau\", \"type\": \"ORG\"}]", "tokens_evaluated": 174, "tokens_predicted": 19}
+{"i": 96, "output": "[{\"text\": \"anchorage daily news\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 175, "tokens_predicted": 19}
+{"i": 97, "output": "[{\"text\": \"jordu\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 98, "output": "[{\"text\": \"kansas city star\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 99, "output": "[{\"text\": \"the bitch\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 17}
+{"i": 100, "output": "[{\"text\": \"lumbar spinal stenosis\", \"type\": \"Symptom\"}]", "tokens_evaluated": 179, "tokens_predicted": 22}
+{"i": 101, "output": "[{\"text\": \"ferry service\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 102, "output": "[{\"text\": \"pudendal nerve\", \"type\": \"AnatomicalStructure\"}, {\"text\": \"pudendal canal\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 184, "tokens_predicted": 41}
+{"i": 103, "output": "[{\"text\": \"deal hudson\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 18}
+{"i": 104, "output": "[{\"text\": \"madventures\", \"type\": \"ORG\"}]", "tokens_evaluated": 167, "tokens_predicted": 17}
+{"i": 105, "output": "[{\"text\": \"columbia pictures\", \"type\": \"ORG\"}]", "tokens_evaluated": 201, "tokens_predicted": 17}
+{"i": 106, "output": "[{\"text\": \"seve ballesteros\\u2013santander airport\", \"type\": \"Facility\"}]", "tokens_evaluated": 185, "tokens_predicted": 30}
+{"i": 107, "output": "[{\"text\": \"48th highlanders of canada\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 21}
+{"i": 108, "output": "[{\"text\": \"leyland and birmingham railway carriage & wagon\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 23}
+{"i": 109, "output": "[{\"text\": \"tobolsk\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 165, "tokens_predicted": 20}
+{"i": 110, "output": "[{\"text\": \"united states census bureau\", \"type\": \"ORG\"}]", "tokens_evaluated": 174, "tokens_predicted": 19}
+{"i": 111, "output": "[{\"text\": \"passing\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 112, "output": "[{\"text\": \"spain\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 170, "tokens_predicted": 17}
+{"i": 113, "output": "[{\"text\": \"virginia historical society\", \"type\": \"ORG\"}]", "tokens_evaluated": 181, "tokens_predicted": 19}
+{"i": 114, "output": "[{\"text\": \"bristol aeroplane company\", \"type\": \"ORG\"}]", "tokens_evaluated": 185, "tokens_predicted": 20}
+{"i": 115, "output": "[{\"text\": \"heroes\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 165, "tokens_predicted": 16}
+{"i": 116, "output": "[{\"text\": \"fully loaded\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 18}
+{"i": 117, "output": "[{\"text\": \"lon bender\", \"type\": \"Athlete\"}]", "tokens_evaluated": 166, "tokens_predicted": 18}
+{"i": 118, "output": "[{\"text\": \"broad front\", \"type\": \"ORG\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 119, "output": "[{\"text\": \"frans van cauwelaert\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 185, "tokens_predicted": 22}
+{"i": 120, "output": "[{\"text\": \"eurelijus \\u017cukauskas\", \"type\": \"Athlete\"}]", "tokens_evaluated": 192, "tokens_predicted": 28}
+{"i": 121, "output": "[{\"text\": \"norway\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 122, "output": "[{\"text\": \"victor davis hanson\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 22}
+{"i": 123, "output": "[{\"text\": \"ibm personal computer\", \"type\": \"OtherPROD\"}, {\"text\": \"apple ii\", \"type\": \"OtherPROD\"}, {\"text\": \"zilog z80\", \"type\": \"OtherPROD\"}, {\"text\": \"mos technology 6502\", \"type\": \"OtherPROD\"}, {\"text\": \"motorola 68000\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 196, "tokens_predicted": 94}
+{"i": 124, "output": "[{\"text\": \"hungary\", \"type\": \"HumanSettlement\"}, {\"text\": \"himnusz\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 34}
+{"i": 125, "output": "[{\"text\": \"morning dew\", \"type\": \"MusicalWork\"}, {\"text\": \"bonnie dobson\", \"type\": \"Artist\"}, {\"text\": \"tim rose\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 47}
+{"i": 126, "output": "[{\"text\": \"chemical weapons facility\", \"type\": \"Facility\"}, {\"text\": \"sudan\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 173, "tokens_predicted": 34}
+{"i": 127, "output": "[{\"text\": \"drive-by truckers\", \"type\": \"MusicalGRP\"}, {\"text\": \"southern rock\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 169, "tokens_predicted": 37}
+{"i": 128, "output": "[{\"text\": \"sinatra\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 16}
+{"i": 129, "output": "[{\"text\": \"chytridiomycosis\", \"type\": \"Disease\"}]", "tokens_evaluated": 187, "tokens_predicted": 21}
+{"i": 130, "output": "[{\"text\": \"graphics engine\", \"type\": \"Software\"}]", "tokens_evaluated": 164, "tokens_predicted": 16}
+{"i": 131, "output": "[{\"text\": \"riviera trains\", \"type\": \"ORG\"}]", "tokens_evaluated": 193, "tokens_predicted": 17}
+{"i": 132, "output": "[{\"text\": \"robert taylor\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 133, "output": "[{\"text\": \"fistula\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 183, "tokens_predicted": 20}
+{"i": 134, "output": "[{\"text\": \"christoffer lundquist\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 19}
+{"i": 135, "output": "[{\"text\": \"frances power cobbe\", \"type\": \"OtherPER\"}, {\"text\": \"priscilla bright mclaren\", \"type\": \"OtherPER\"}, {\"text\": \"lilias ashworth hallett\", \"type\": \"OtherPER\"}, {\"text\": \"agnes garrett\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 186, "tokens_predicted": 75}
+{"i": 136, "output": "[{\"text\": \"dining car\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 188, "tokens_predicted": 17}
+{"i": 137, "output": "[{\"text\": \"pinky no way out\", \"type\": \"VisualWork\"}, {\"text\": \"something of value\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 35}
+{"i": 138, "output": "[{\"text\": \"coca-cola\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 139, "output": "[{\"text\": \"paolo marcello brignoli\", \"type\": \"OtherPER\"}, {\"text\": \"greece\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 185, "tokens_predicted": 38}
+{"i": 140, "output": "[{\"text\": \"dewsbury\", \"type\": \"HumanSettlement\"}, {\"text\": \"brighouse\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 173, "tokens_predicted": 36}
+{"i": 141, "output": "[{\"text\": \"broken sword : the angel of death\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 171, "tokens_predicted": 22}
+{"i": 142, "output": "[{\"text\": \"strand\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 16}
+{"i": 143, "output": "[{\"text\": \"dragon\", \"type\": \"ORG\"}]", "tokens_evaluated": 176, "tokens_predicted": 15}
+{"i": 144, "output": "[{\"text\": \"apgujeong midnight sun\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 21}
+{"i": 145, "output": "[{\"text\": \"joliet , illinois\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 169, "tokens_predicted": 22}
+{"i": 146, "output": "[{\"text\": \"televangelist\", \"type\": \"Artist\"}, {\"text\": \"t. l. osborn\", \"type\": \"Artist\"}]", "tokens_evaluated": 190, "tokens_predicted": 35}
+{"i": 147, "output": "[{\"text\": \"nato\", \"type\": \"ORG\"}]", "tokens_evaluated": 165, "tokens_predicted": 16}
+{"i": 148, "output": "[{\"text\": \"joseph sattler\", \"type\": \"Artist\"}, {\"text\": \"pan\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 33}
+{"i": 149, "output": "[{\"text\": \"jacksonville , florida\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 175, "tokens_predicted": 21}
+{"i": 150, "output": "[{\"text\": \"changi prison\", \"type\": \"Facility\"}]", "tokens_evaluated": 176, "tokens_predicted": 18}
+{"i": 151, "output": "[{\"text\": \"tomokazu sugita\", \"type\": \"Athlete\"}, {\"text\": \"daisuke sakaguchi\", \"type\": \"Athlete\"}, {\"text\": \"rie kugimiya\", \"type\": \"Athlete\"}]", "tokens_evaluated": 179, "tokens_predicted": 55}
+{"i": 152, "output": "[{\"text\": \"fran\\u00e7ois-l\\u00e9on sicard\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 32}
+{"i": 153, "output": "[{\"text\": \"temper\", \"type\": \"VisualWork\"}, {\"text\": \"jyothi lakshmi\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 36}
+{"i": 154, "output": "[{\"text\": \"pulse jet\", \"type\": \"Vehicle\"}, {\"text\": \"argus as 014\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 173, "tokens_predicted": 34}
+{"i": 155, "output": "[{\"text\": \"b\\u00e1et\\u00e1n mac muirchertaig\", \"type\": \"OtherPER\"}, {\"text\": \"eochaid mac domnaill\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 190, "tokens_predicted": 53}
+{"i": 156, "output": "[{\"text\": \"cape town\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 178, "tokens_predicted": 18}
+{"i": 157, "output": "[{\"text\": \"target ship\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 167, "tokens_predicted": 16}
+{"i": 158, "output": "[{\"text\": \"shoreditch\", \"type\": \"Facility\"}]", "tokens_evaluated": 179, "tokens_predicted": 18}
+{"i": 159, "output": "[{\"text\": \"victoria 's secret\", \"type\": \"ORG\"}]", "tokens_evaluated": 184, "tokens_predicted": 20}
+{"i": 160, "output": "[{\"text\": \"pat flynn\", \"type\": \"Artist\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 161, "output": "[{\"text\": \"vienna , virginia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 186, "tokens_predicted": 21}
+{"i": 162, "output": "[{\"text\": \"cfb moose jaw\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 163, "output": "[{\"text\": \"bobcat goldthwait\", \"type\": \"Artist\"}, {\"text\": \"misfits & monsters\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 183, "tokens_predicted": 35}
+{"i": 164, "output": "[{\"text\": \"ronaldo\", \"type\": \"Athlete\"}]", "tokens_evaluated": 175, "tokens_predicted": 17}
+{"i": 165, "output": "[{\"text\": \"eve\", \"type\": \"OtherPER\"}, {\"text\": \"elsword\", \"type\": \"Software\"}]", "tokens_evaluated": 165, "tokens_predicted": 29}
+{"i": 166, "output": "[{\"text\": \"daniel a. d'aniello\", \"type\": \"OtherPER\"}, {\"text\": \"carlyle group\", \"type\": \"PrivateCorp\"}]", "tokens_evaluated": 177, "tokens_predicted": 39}
+{"i": 167, "output": "[{\"text\": \"red adair\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 173, "tokens_predicted": 18}
+{"i": 168, "output": "[{\"text\": \"scarface\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 171, "tokens_predicted": 17}
+{"i": 169, "output": "[{\"text\": \"jaussen\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 17}
+{"i": 170, "output": "[{\"text\": \"diesel locomotives\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 171, "output": "[{\"text\": \"30th street station\", \"type\": \"Station\"}]", "tokens_evaluated": 180, "tokens_predicted": 19}
+{"i": 172, "output": "[{\"text\": \"albany international airport\", \"type\": \"Facility\"}]", "tokens_evaluated": 169, "tokens_predicted": 20}
+{"i": 173, "output": "[{\"text\": \"gabriele ferzetti\", \"type\": \"Artist\"}, {\"text\": \"we still kill the old way\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 176, "tokens_predicted": 40}
+{"i": 174, "output": "[{\"text\": \"luigi\", \"type\": \"OtherPER\"}, {\"text\": \"lorenzo bartolini\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 34}
+{"i": 175, "output": "[{\"text\": \"cologne\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 176, "output": "[{\"text\": \"broken hill\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 17}
+{"i": 177, "output": "[{\"text\": \"sinfonia antartica\", \"type\": \"MusicalWork\"}, {\"text\": \"scott of the antarctic\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 199, "tokens_predicted": 41}
+{"i": 178, "output": "[{\"text\": \"v\\u00e1clav marhoul\", \"type\": \"Artist\"}, {\"text\": \"tobruk\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 185, "tokens_predicted": 40}
+{"i": 179, "output": "[{\"text\": \"zarih\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 182, "tokens_predicted": 17}
+{"i": 180, "output": "[{\"text\": \"palazzo giusti verona\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 22}
+{"i": 181, "output": "[{\"text\": \"washington , d.c.\", \"type\": \"HumanSettlement\"}, {\"text\": \"alexandria , virginia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 185, "tokens_predicted": 40}
+{"i": 182, "output": "[{\"text\": \"contratto\", \"type\": \"Drink\"}]", "tokens_evaluated": 179, "tokens_predicted": 16}
+{"i": 183, "output": "[{\"text\": \"guided weapons\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 165, "tokens_predicted": 18}
+{"i": 184, "output": "[{\"text\": \"bure equity\", \"type\": \"PrivateCorp\"}]", "tokens_evaluated": 164, "tokens_predicted": 18}
+{"i": 185, "output": "[{\"text\": \"infant formula\", \"type\": \"Food\"}]", "tokens_evaluated": 176, "tokens_predicted": 17}
+{"i": 186, "output": "[{\"text\": \"latex\", \"type\": \"Software\"}]", "tokens_evaluated": 170, "tokens_predicted": 15}
+{"i": 187, "output": "[{\"text\": \"seven soldiers\", \"type\": \"Vehicle\"}, {\"text\": \"jeep\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 170, "tokens_predicted": 29}
+{"i": 188, "output": "[{\"text\": \"francesco baracca\", \"type\": \"OtherPER\"}, {\"text\": \"spad s.vii\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 190, "tokens_predicted": 37}
+{"i": 189, "output": "[{\"text\": \"jimmy connors\", \"type\": \"Athlete\"}]", "tokens_evaluated": 178, "tokens_predicted": 20}
+{"i": 190, "output": "[{\"text\": \"bodmin parkway railway station\", \"type\": \"Station\"}]", "tokens_evaluated": 175, "tokens_predicted": 21}
+{"i": 191, "output": "[{\"text\": \"anton hermann fassl\", \"type\": \"OtherPER\"}, {\"text\": \"western colombia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 190, "tokens_predicted": 37}
+{"i": 192, "output": "[{\"text\": \"pneumonia\", \"type\": \"Disease\"}]", "tokens_evaluated": 182, "tokens_predicted": 19}
+{"i": 193, "output": "[{\"text\": \"herod\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 194, "output": "[{\"text\": \"punch\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 172, "tokens_predicted": 17}
+{"i": 195, "output": "[{\"text\": \"raf cranwell\", \"type\": \"Facility\"}]", "tokens_evaluated": 179, "tokens_predicted": 18}
+{"i": 196, "output": "[{\"text\": \"novak djokovic\", \"type\": \"Athlete\"}, {\"text\": \"nick kyrgios\", \"type\": \"Athlete\"}]", "tokens_evaluated": 201, "tokens_predicted": 36}
+{"i": 197, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 198, "output": "[{\"text\": \"pisces , aquarius , capricorn & jones ltd.\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 179, "tokens_predicted": 29}
+{"i": 199, "output": "[{\"text\": \"alex kirilloff\", \"type\": \"Athlete\"}]", "tokens_evaluated": 168, "tokens_predicted": 19}
+{"i": 200, "output": "[{\"text\": \"delfont mackintosh theatres\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 22}
+{"i": 201, "output": "[{\"text\": \"jeff lang\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 17}
+{"i": 202, "output": "[{\"text\": \"m\\u00fcnster\", \"type\": \"HumanSettlement\"}, {\"text\": \"bad salzuflen\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 172, "tokens_predicted": 39}
+{"i": 203, "output": "[{\"text\": \"lomnica monastery\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 204, "output": "[{\"text\": \"jana fett\", \"type\": \"Athlete\"}, {\"text\": \"luksika kumkhum\", \"type\": \"Athlete\"}]", "tokens_evaluated": 191, "tokens_predicted": 38}
+{"i": 205, "output": "[{\"text\": \"toivo salonen\", \"type\": \"Athlete\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 206, "output": "[{\"text\": \"seattle seahawks\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 180, "tokens_predicted": 20}
+{"i": 207, "output": "[{\"text\": \"honda cb750\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 184, "tokens_predicted": 20}
+{"i": 208, "output": "[{\"text\": \"joe louis\", \"type\": \"Athlete\"}]", "tokens_evaluated": 179, "tokens_predicted": 18}
+{"i": 209, "output": "[{\"text\": \"gianluca petecof\", \"type\": \"Athlete\"}, {\"text\": \"roman stan\\u00ebk\", \"type\": \"Athlete\"}, {\"text\": \"joshua d\\u00fcrksen\", \"type\": \"Athlete\"}, {\"text\": \"giorgio carrara\", \"type\": \"Athlete\"}]", "tokens_evaluated": 194, "tokens_predicted": 80}
+{"i": 210, "output": "[{\"text\": \"the chubbchubbs !\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 175, "tokens_predicted": 22}
+{"i": 211, "output": "[{\"text\": \"ivory coast\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 170, "tokens_predicted": 19}
+{"i": 212, "output": "[{\"text\": \"lead boat\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 166, "tokens_predicted": 16}
+{"i": 213, "output": "[{\"text\": \"vladimir simonov\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 174, "tokens_predicted": 21}
+{"i": 214, "output": "[{\"text\": \"landfills\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 17}
+{"i": 215, "output": "[{\"text\": \"wally hammond\", \"type\": \"Athlete\"}, {\"text\": \"ashes series\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 185, "tokens_predicted": 33}
+{"i": 216, "output": "[{\"text\": \"o canada\", \"type\": \"MusicalWork\"}, {\"text\": \"god save the queen\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 35}
+{"i": 217, "output": "[{\"text\": \"charles joseph gahan\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 174, "tokens_predicted": 21}
+{"i": 218, "output": "[{\"text\": \"bob sapp\", \"type\": \"Athlete\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 219, "output": "[{\"text\": \"national team\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 179, "tokens_predicted": 17}
+{"i": 220, "output": "[{\"text\": \"gacha\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 16}
+{"i": 221, "output": "[{\"text\": \"star wars : empire at war\", \"type\": \"Software\"}, {\"text\": \"matt sloan\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 36}
+{"i": 222, "output": "[{\"text\": \"paul simon\", \"type\": \"Artist\"}, {\"text\": \"simon & garfunkel\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 174, "tokens_predicted": 38}
+{"i": 223, "output": "[{\"text\": \"the iron sheik\", \"type\": \"Athlete\"}]", "tokens_evaluated": 170, "tokens_predicted": 19}
+{"i": 224, "output": "[{\"text\": \"augustus radcliffe grote\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 21}
+{"i": 225, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 226, "output": "[{\"text\": \"australian labor party\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 227, "output": "[{\"text\": \"ben hardy\", \"type\": \"Artist\"}]", "tokens_evaluated": 179, "tokens_predicted": 17}
+{"i": 228, "output": "[{\"text\": \"polio\", \"type\": \"Disease\"}]", "tokens_evaluated": 171, "tokens_predicted": 17}
+{"i": 229, "output": "[{\"text\": \"spider-man\", \"type\": \"VisualWork\"}, {\"text\": \"sam raimi\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 33}
+{"i": 230, "output": "[{\"text\": \"inn\", \"type\": \"Facility\"}]", "tokens_evaluated": 171, "tokens_predicted": 16}
+{"i": 231, "output": "[{\"text\": \"bryan talbot\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 232, "output": "[{\"text\": \"rees jones\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 181, "tokens_predicted": 18}
+{"i": 233, "output": "[{\"text\": \"viviane\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 188, "tokens_predicted": 19}
+{"i": 234, "output": "[{\"text\": \"half past dead\", \"type\": \"VisualWork\"}, {\"text\": \"steven seagal\", \"type\": \"Artist\"}, {\"text\": \"ja rule\", \"type\": \"Artist\"}]", "tokens_evaluated": 182, "tokens_predicted": 46}
+{"i": 235, "output": "[{\"text\": \"da yanlin\", \"type\": \"OtherPER\"}, {\"text\": \"balhae\", \"type\": \"ORG\"}]", "tokens_evaluated": 176, "tokens_predicted": 32}
+{"i": 236, "output": "[{\"text\": \"marc wilson\", \"type\": \"Athlete\"}]", "tokens_evaluated": 178, "tokens_predicted": 19}
+{"i": 237, "output": "[{\"text\": \"gustavus franklin swift\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 177, "tokens_predicted": 22}
+{"i": 238, "output": "[{\"text\": \"schooner\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 239, "output": "[{\"text\": \"mrs. soffel\", \"type\": \"VisualWork\"}, {\"text\": \"gillian armstrong\", \"type\": \"Artist\"}, {\"text\": \"diane keaton\", \"type\": \"Artist\"}, {\"text\": \"mel gibson\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 65}
+{"i": 240, "output": "[{\"text\": \"kingdom of mercia\", \"type\": \"ORG\"}]", "tokens_evaluated": 168, "tokens_predicted": 19}
+{"i": 241, "output": "[{\"text\": \"game boy color\", \"type\": \"OtherPROD\"}, {\"text\": \"game boy advance\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 185, "tokens_predicted": 35}
+{"i": 242, "output": "[{\"text\": \"st. louis cardinals\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 243, "output": "[{\"text\": \"municipal council\", \"type\": \"ORG\"}]", "tokens_evaluated": 169, "tokens_predicted": 18}
+{"i": 244, "output": "[{\"text\": \"gunboat\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 179, "tokens_predicted": 16}
+{"i": 245, "output": "[{\"text\": \"t. muthuraj\", \"type\": \"Artist\"}]", "tokens_evaluated": 169, "tokens_predicted": 20}
+{"i": 246, "output": "[{\"text\": \"lord clanricarde\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 19}
+{"i": 247, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 248, "output": "[{\"text\": \"ercole gonzaga\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 249, "output": "[{\"text\": \"john isaac hawkins\", \"type\": \"Artist\"}]", "tokens_evaluated": 168, "tokens_predicted": 20}
+{"i": 250, "output": "[{\"text\": \"sebastian kneipp\", \"type\": \"OtherPER\"}, {\"text\": \"water cure sanatorium\", \"type\": \"Facility\"}, {\"text\": \"w\\u00f6rishofen\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 176, "tokens_predicted": 57}
+{"i": 251, "output": "[{\"text\": \"frocks\", \"type\": \"Clothing\"}]", "tokens_evaluated": 174, "tokens_predicted": 18}
+{"i": 252, "output": "[{\"text\": \"michigan philharmonic\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 175, "tokens_predicted": 22}
+{"i": 253, "output": "[{\"text\": \"kevin aviance\", \"type\": \"Artist\"}, {\"text\": \"phylicia rashad\", \"type\": \"Artist\"}, {\"text\": \"beyonc\\u00e9\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 54}
+{"i": 254, "output": "[{\"text\": \"ginuwine\", \"type\": \"Artist\"}, {\"text\": \"you got served\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 175, "tokens_predicted": 32}
+{"i": 255, "output": "[{\"text\": \"minerva\", \"type\": \"OtherPER\"}, {\"text\": \"the final cutscene\", \"type\": \"VisualWork\"}, {\"text\": \"assassin 's creed ii\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 172, "tokens_predicted": 51}
+{"i": 256, "output": "[{\"text\": \"k\\u00f6lnische rundschau\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 170, "tokens_predicted": 26}
+{"i": 257, "output": "[{\"text\": \"princess margaret\", \"type\": \"OtherPER\"}, {\"text\": \"queen elizabeth ii\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 35}
+{"i": 258, "output": "[{\"text\": \"metallurg magnitogorsk\", \"type\": \"SportsGRP\"}, {\"text\": \"avangard omsk\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 185, "tokens_predicted": 40}
+{"i": 259, "output": "[{\"text\": \"trinity college of music\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 170, "tokens_predicted": 21}
+{"i": 260, "output": "[{\"text\": \"5 ht1a receptors\", \"type\": \"AnatomicalStructure\"}, {\"text\": \"clozapine\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"aripiprazole\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"ziprasidone\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 191, "tokens_predicted": 76}
+{"i": 261, "output": "[{\"text\": \"zodiac aerospace\", \"type\": \"AerospaceManufacturer\"}]", "tokens_evaluated": 171, "tokens_predicted": 20}
+{"i": 262, "output": "[{\"text\": \"yamaha\", \"type\": \"ORG\"}, {\"text\": \"kawai\", \"type\": \"ORG\"}, {\"text\": \"steinway\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 42}
+{"i": 263, "output": "[{\"text\": \"solar cars\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 264, "output": "[{\"text\": \"scott\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 167, "tokens_predicted": 17}
+{"i": 265, "output": "[{\"text\": \"browser extension\", \"type\": \"Software\"}]", "tokens_evaluated": 182, "tokens_predicted": 16}
+{"i": 266, "output": "[{\"text\": \"chris mason\", \"type\": \"Athlete\"}, {\"text\": \"martin adams\", \"type\": \"Athlete\"}]", "tokens_evaluated": 178, "tokens_predicted": 35}
+{"i": 267, "output": "[{\"text\": \"dog\", \"type\": \"Animal\"}]", "tokens_evaluated": 179, "tokens_predicted": 15}
+{"i": 268, "output": "[{\"text\": \"alan boswell\", \"type\": \"Athlete\"}, {\"text\": \"john connaughton\", \"type\": \"Athlete\"}]", "tokens_evaluated": 181, "tokens_predicted": 34}
+{"i": 269, "output": "[{\"text\": \"pope paul vi\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 19}
+{"i": 270, "output": "[{\"text\": \"messalina\", \"type\": \"OtherPER\"}, {\"text\": \"herod agrippa\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 189, "tokens_predicted": 35}
+{"i": 271, "output": "[{\"text\": \"the avengers\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 272, "output": "[{\"text\": \"robert stephenson and company\", \"type\": \"ORG\"}, {\"text\": \"newcastle upon tyne\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 185, "tokens_predicted": 39}
+{"i": 273, "output": "[{\"text\": \"rebecca otto\", \"type\": \"Politician\"}, {\"text\": \"minnesota democratic\\u2013farmer\\u2013labor party\", \"type\": \"ORG\"}]", "tokens_evaluated": 186, "tokens_predicted": 48}
+{"i": 274, "output": "[{\"text\": \"bawag p.s.k.\", \"type\": \"ORG\"}, {\"text\": \"austria\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 175, "tokens_predicted": 35}
+{"i": 275, "output": "[{\"text\": \"johannes winnertz\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 21}
+{"i": 276, "output": "[{\"text\": \"stephen malkmus and the jicks\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 174, "tokens_predicted": 25}
+{"i": 277, "output": "[{\"text\": \"caesarean section\", \"type\": \"MedicalProcedure\"}]", "tokens_evaluated": 184, "tokens_predicted": 20}
+{"i": 278, "output": "[{\"text\": \"mikhailovsky ballet\", \"type\": \"ORG\"}]", "tokens_evaluated": 186, "tokens_predicted": 18}
+{"i": 279, "output": "[{\"text\": \"messiah\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 192, "tokens_predicted": 18}
+{"i": 280, "output": "[{\"text\": \"threshold retinopathy of prematurity\", \"type\": \"Disease\"}]", "tokens_evaluated": 177, "tokens_predicted": 22}
+{"i": 281, "output": "[{\"text\": \"nagma\", \"type\": \"Artist\"}]", "tokens_evaluated": 174, "tokens_predicted": 16}
+{"i": 282, "output": "[{\"text\": \"xenodiagnosis\", \"type\": \"MedicalProcedure\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 283, "output": "[{\"text\": \"penn station\", \"type\": \"Facility\"}, {\"text\": \"new york city\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 177, "tokens_predicted": 34}
+{"i": 284, "output": "[{\"text\": \"self-harm\", \"type\": \"Symptom\"}]", "tokens_evaluated": 183, "tokens_predicted": 18}
+{"i": 285, "output": "[{\"text\": \"thermos\", \"type\": \"ORG\"}]", "tokens_evaluated": 175, "tokens_predicted": 16}
+{"i": 286, "output": "[{\"text\": \"upton sinclair\", \"type\": \"Artist\"}, {\"text\": \"stephen crane\", \"type\": \"Artist\"}, {\"text\": \"hamlin garland\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 47}
+{"i": 287, "output": "[{\"text\": \"geologicheskaya\", \"type\": \"Station\"}, {\"text\": \"chkalovskaya\", \"type\": \"Station\"}]", "tokens_evaluated": 189, "tokens_predicted": 35}
+{"i": 288, "output": "[{\"text\": \"rolf jacobsen\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 20}
+{"i": 289, "output": "[{\"text\": \"os/360\", \"type\": \"Software\"}]", "tokens_evaluated": 174, "tokens_predicted": 19}
+{"i": 290, "output": "[{\"text\": \"john musto\", \"type\": \"Artist\"}, {\"text\": \"paquito d'rivera\", \"type\": \"Artist\"}]", "tokens_evaluated": 184, "tokens_predicted": 34}
+{"i": 291, "output": "[{\"text\": \"georgi iliev\", \"type\": \"Athlete\"}]", "tokens_evaluated": 171, "tokens_predicted": 20}
+{"i": 292, "output": "[{\"text\": \"ebay\", \"type\": \"ORG\"}]", "tokens_evaluated": 181, "tokens_predicted": 16}
+{"i": 293, "output": "[{\"text\": \"hossein faraki\", \"type\": \"Athlete\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 294, "output": "[{\"text\": \"jack kerouac\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 18}
+{"i": 295, "output": "[{\"text\": \"banks of the ohio\", \"type\": \"MusicalWork\"}, {\"text\": \"john farrar\", \"type\": \"Artist\"}, {\"text\": \"bruce welch\", \"type\": \"Artist\"}, {\"text\": \"peter sullivan\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 65}
+{"i": 296, "output": "[{\"text\": \"new london , connecticut\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 180, "tokens_predicted": 21}
+{"i": 297, "output": "[{\"text\": \"franz oppenheimer\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 186, "tokens_predicted": 20}
+{"i": 298, "output": "[{\"text\": \"mosques\", \"type\": \"Facility\"}]", "tokens_evaluated": 182, "tokens_predicted": 17}
+{"i": 299, "output": "[{\"text\": \"judd trump\", \"type\": \"OtherPER\"}, {\"text\": \"ian burns\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 183, "tokens_predicted": 32}
+{"i": 300, "output": "[{\"text\": \"toyota\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 301, "output": "[{\"text\": \"peterborough petes\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 183, "tokens_predicted": 20}
+{"i": 302, "output": "[{\"text\": \"greek\", \"type\": \"HumanSettlement\"}, {\"text\": \"eleftherios venizelos\", \"type\": \"Politician\"}, {\"text\": \"helena schilizzi\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 189, "tokens_predicted": 56}
+{"i": 303, "output": "[{\"text\": \"isaac ibn al-ahdab\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 185, "tokens_predicted": 24}
+{"i": 304, "output": "[{\"text\": \"fortune\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 179, "tokens_predicted": 16}
+{"i": 305, "output": "[{\"text\": \"napoleon\", \"type\": \"OtherPER\"}, {\"text\": \"consulate\", \"type\": \"ORG\"}]", "tokens_evaluated": 182, "tokens_predicted": 30}
+{"i": 306, "output": "[{\"text\": \"alice in chains\", \"type\": \"MusicalGRP\"}, {\"text\": \"phil anselmo\", \"type\": \"Artist\"}, {\"text\": \"dave navarro\", \"type\": \"Artist\"}, {\"text\": \"rufus wainwright\", \"type\": \"Artist\"}, {\"text\": \"carrie underwood\", \"type\": \"Artist\"}]", "tokens_evaluated": 184, "tokens_predicted": 81}
+{"i": 307, "output": "[{\"text\": \"nome\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 308, "output": "[{\"text\": \"st. luke 's church\", \"type\": \"Facility\"}, {\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 181, "tokens_predicted": 39}
+{"i": 309, "output": "[{\"text\": \"rotational angiography\", \"type\": \"MedicalProcedure\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 310, "output": "[{\"text\": \"wayne jones\", \"type\": \"Athlete\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 311, "output": "[{\"text\": \"chaebol\", \"type\": \"ORG\"}, {\"text\": \"south korean\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 182, "tokens_predicted": 33}
+{"i": 312, "output": "[{\"text\": \"ct (cat) scan\", \"type\": \"MedicalProcedure\"}]", "tokens_evaluated": 191, "tokens_predicted": 20}
+{"i": 313, "output": "[{\"text\": \"short cutscenes\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 176, "tokens_predicted": 18}
+{"i": 314, "output": "[{\"text\": \"h\\u00f4tel-dieu de lyon\", \"type\": \"Facility\"}]", "tokens_evaluated": 183, "tokens_predicted": 26}
+{"i": 315, "output": "[{\"text\": \"i see love\", \"type\": \"MusicalWork\"}, {\"text\": \"third day\", \"type\": \"MusicalGRP\"}, {\"text\": \"steven curtis chapman\", \"type\": \"Artist\"}]", "tokens_evaluated": 186, "tokens_predicted": 51}
+{"i": 316, "output": "[{\"text\": \"mark webber\", \"type\": \"Athlete\"}, {\"text\": \"ferrari\", \"type\": \"SportsGRP\"}, {\"text\": \"fernando alonso\", \"type\": \"Athlete\"}]", "tokens_evaluated": 175, "tokens_predicted": 49}
+{"i": 317, "output": "[{\"text\": \"village\", \"type\": \"HumanSettlement\"}, {\"text\": \"lajkovac municipality\", \"type\": \"ORG\"}, {\"text\": \"serbia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 173, "tokens_predicted": 49}
+{"i": 318, "output": "[{\"text\": \"naltrexone\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"nalmefene\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 190, "tokens_predicted": 39}
+{"i": 319, "output": "[{\"text\": \"angela haynes\", \"type\": \"Athlete\"}, {\"text\": \"ahsha rolle\", \"type\": \"Athlete\"}]", "tokens_evaluated": 183, "tokens_predicted": 35}
+{"i": 320, "output": "[{\"text\": \"charles neville\", \"type\": \"Artist\"}, {\"text\": \"the neville brothers\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 181, "tokens_predicted": 35}
+{"i": 321, "output": "[{\"text\": \"theodore beza\", \"type\": \"Artist\"}, {\"text\": \"right of magistrates\", \"type\": \"WrittenWork\"}, {\"text\": \"vindiciae contra tyrannos\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 188, "tokens_predicted": 54}
+{"i": 322, "output": "[{\"text\": \"tavares , florida\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 168, "tokens_predicted": 21}
+{"i": 323, "output": "[{\"text\": \"mona lisa\", \"type\": \"ArtWork\"}, {\"text\": \"venus de milo\", \"type\": \"ArtWork\"}, {\"text\": \"statue liberty\", \"type\": \"ArtWork\"}, {\"text\": \"leading the people\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 182, "tokens_predicted": 66}
+{"i": 324, "output": "[{\"text\": \"george bernard shaw\", \"type\": \"Artist\"}, {\"text\": \"douglas fairbanks\", \"type\": \"Artist\"}, {\"text\": \"mary pickford\", \"type\": \"Artist\"}, {\"text\": \"margaret thatcher\", \"type\": \"Politician\"}]", "tokens_evaluated": 187, "tokens_predicted": 67}
+{"i": 325, "output": "[{\"text\": \"charlie kimball\", \"type\": \"Athlete\"}]", "tokens_evaluated": 177, "tokens_predicted": 19}
+{"i": 326, "output": "[{\"text\": \"fry 's turkish delight\", \"type\": \"Food\"}]", "tokens_evaluated": 171, "tokens_predicted": 21}
+{"i": 327, "output": "[{\"text\": \"on foot , on horse , and on wheels\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 172, "tokens_predicted": 24}
+{"i": 328, "output": "[{\"text\": \"heritage railway\", \"type\": \"ORG\"}]", "tokens_evaluated": 173, "tokens_predicted": 17}
+{"i": 329, "output": "[{\"text\": \"new york yankees\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 185, "tokens_predicted": 19}
+{"i": 330, "output": "[{\"text\": \"meg mallon\", \"type\": \"Athlete\"}, {\"text\": \"karen stupples\", \"type\": \"Athlete\"}]", "tokens_evaluated": 176, "tokens_predicted": 35}
+{"i": 331, "output": "[{\"text\": \"amulet\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 332, "output": "[{\"text\": \"mithun chakraborty\", \"type\": \"Artist\"}, {\"text\": \"moushumi shabnur\", \"type\": \"Artist\"}, {\"text\": \"ferdous ahmed\", \"type\": \"Artist\"}, {\"text\": \"prabir mitra\", \"type\": \"Artist\"}, {\"text\": \"ahmed sharif\", \"type\": \"Artist\"}]", "tokens_evaluated": 191, "tokens_predicted": 87}
+{"i": 333, "output": "[{\"text\": \"paris\", \"type\": \"HumanSettlement\"}, {\"text\": \"modest mussorgsky\", \"type\": \"Artist\"}, {\"text\": \"boris godunov\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 182, "tokens_predicted": 52}
+{"i": 334, "output": "[{\"text\": \"peace corps\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 16}
+{"i": 335, "output": "[{\"text\": \"crabtree valley mall\", \"type\": \"Facility\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 336, "output": "[{\"text\": \"zlata tkach\", \"type\": \"Artist\"}, {\"text\": \"grigore vieru\", \"type\": \"Artist\"}]", "tokens_evaluated": 186, "tokens_predicted": 34}
+{"i": 337, "output": "[{\"text\": \"eevee\", \"type\": \"MusicalGRP\"}, {\"text\": \"davao city\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 172, "tokens_predicted": 36}
+{"i": 338, "output": "[{\"text\": \"alphonsus j. donlon\", \"type\": \"Athlete\"}]", "tokens_evaluated": 169, "tokens_predicted": 22}
+{"i": 339, "output": "[{\"text\": \"tripod\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 340, "output": "[{\"text\": \"alice agogino\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 165, "tokens_predicted": 19}
+{"i": 341, "output": "[{\"text\": \"flight testing\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 169, "tokens_predicted": 18}
+{"i": 342, "output": "[{\"text\": \"one true thing\", \"type\": \"VisualWork\"}, {\"text\": \"carl franklin\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 33}
+{"i": 343, "output": "[{\"text\": \"packard motors\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 166, "tokens_predicted": 18}
+{"i": 344, "output": "[{\"text\": \"taegeuk\", \"type\": \"AnatomicalStructure\"}, {\"text\": \"korean empire\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 35}
+{"i": 345, "output": "[{\"text\": \"whang peng\", \"type\": \"OtherPER\"}, {\"text\": \"lions clubs international\", \"type\": \"ORG\"}, {\"text\": \"china daily news\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 48}
+{"i": 346, "output": "[{\"text\": \"university college london\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 347, "output": "[{\"text\": \"get in that cell nigger\", \"type\": \"MusicalWork\"}, {\"text\": \"black steel in the hour of chaos\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 42}
+{"i": 348, "output": "[{\"text\": \"mechanical system\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 169, "tokens_predicted": 20}
+{"i": 349, "output": "[{\"text\": \"czajka\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 184, "tokens_predicted": 17}
+{"i": 350, "output": "[{\"text\": \"pittsburgh pirates\", \"type\": \"SportsGRP\"}, {\"text\": \"altoona curve\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 183, "tokens_predicted": 34}
+{"i": 351, "output": "[{\"text\": \"ron carter\", \"type\": \"Artist\"}, {\"text\": \"billy cobham\", \"type\": \"Artist\"}, {\"text\": \"airto moreira\", \"type\": \"Artist\"}]", "tokens_evaluated": 182, "tokens_predicted": 47}
+{"i": 352, "output": "[{\"text\": \"niacin\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 192, "tokens_predicted": 19}
+{"i": 353, "output": "[{\"text\": \"terrance gore\", \"type\": \"Athlete\"}]", "tokens_evaluated": 167, "tokens_predicted": 18}
+{"i": 354, "output": "[{\"text\": \"kokomian\", \"type\": \"HumanSettlement\"}, {\"text\": \"ivory coast\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 178, "tokens_predicted": 35}
+{"i": 355, "output": "[{\"text\": \"romanian communist party\", \"type\": \"ORG\"}]", "tokens_evaluated": 175, "tokens_predicted": 18}
+{"i": 356, "output": "[{\"text\": \"yerington\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 166, "tokens_predicted": 19}
+{"i": 357, "output": "[{\"text\": \"fuchun mountains\", \"type\": \"OtherLOC\"}, {\"text\": \"huang gongwang\", \"type\": \"Artist\"}]", "tokens_evaluated": 169, "tokens_predicted": 35}
+{"i": 358, "output": "[{\"text\": \"salome\", \"type\": \"OtherPER\"}, {\"text\": \"herodias\", \"type\": \"OtherPER\"}, {\"text\": \"john the baptist\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 189, "tokens_predicted": 48}
+{"i": 359, "output": "[{\"text\": \"mark edmondson\", \"type\": \"Athlete\"}, {\"text\": \"roscoe tanner\", \"type\": \"Athlete\"}]", "tokens_evaluated": 188, "tokens_predicted": 35}
+{"i": 360, "output": "[{\"text\": \"peder br\\u00f8nnum scavenius\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 180, "tokens_predicted": 28}
+{"i": 361, "output": "[{\"text\": \"ladybird\", \"type\": \"MusicalWork\"}, {\"text\": \"tadd dameron\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 34}
+{"i": 362, "output": "[{\"text\": \"symantec\", \"type\": \"ORG\"}, {\"text\": \"verisign\", \"type\": \"ORG\"}]", "tokens_evaluated": 173, "tokens_predicted": 31}
+{"i": 363, "output": "[{\"text\": \"uralvagonzavod\", \"type\": \"ORG\"}]", "tokens_evaluated": 169, "tokens_predicted": 20}
+{"i": 364, "output": "[{\"text\": \"st. jakob stadium\", \"type\": \"Facility\"}]", "tokens_evaluated": 171, "tokens_predicted": 20}
+{"i": 365, "output": "[{\"text\": \"rhinosinusitis\", \"type\": \"Disease\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 366, "output": "[{\"text\": \"cbs\", \"type\": \"ORG\"}]", "tokens_evaluated": 164, "tokens_predicted": 16}
+{"i": 367, "output": "[{\"text\": \"byu cougars\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 169, "tokens_predicted": 19}
+{"i": 368, "output": "[{\"text\": \"bi\\u0142goraj style\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 181, "tokens_predicted": 25}
+{"i": 369, "output": "[{\"text\": \"juraj ratkaj\", \"type\": \"OtherPER\"}, {\"text\": \"mikl\\u00f3s istv\\u00e1nnffy\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 182, "tokens_predicted": 51}
+{"i": 370, "output": "[{\"text\": \"outkast\", \"type\": \"MusicalGRP\"}, {\"text\": \"gucci mane\", \"type\": \"Artist\"}, {\"text\": \"hot boys\", \"type\": \"MusicalGRP\"}, {\"text\": \"lil wayne\", \"type\": \"Artist\"}, {\"text\": \"master p\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 76}
+{"i": 371, "output": "[{\"text\": \"steve sabol\", \"type\": \"Artist\"}, {\"text\": \"nfl films\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 32}
+{"i": 372, "output": "[{\"text\": \"the persian boy\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 184, "tokens_predicted": 19}
+{"i": 373, "output": "[{\"text\": \"venezuela\", \"type\": \"HumanSettlement\"}, {\"text\": \"rolf singer\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 182, "tokens_predicted": 34}
+{"i": 374, "output": "[{\"text\": \"liberal democrat\", \"type\": \"ORG\"}]", "tokens_evaluated": 187, "tokens_predicted": 17}
+{"i": 375, "output": "[{\"text\": \"redwood bowl\", \"type\": \"Facility\"}, {\"text\": \"arcata , california\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 172, "tokens_predicted": 35}
+{"i": 376, "output": "[{\"text\": \"streetwear\", \"type\": \"Clothing\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 377, "output": "[{\"text\": \"lms ivatt class 2 2-6-2t\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 178, "tokens_predicted": 28}
+{"i": 378, "output": "[{\"text\": \"kausaly\\u0101\", \"type\": \"OtherPER\"}, {\"text\": \"ayodhy\\u0101\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 182, "tokens_predicted": 44}
+{"i": 379, "output": "[{\"text\": \"secret chiefs 3\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 171, "tokens_predicted": 20}
+{"i": 380, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 381, "output": "[{\"text\": \"arnold palmer\", \"type\": \"Athlete\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 382, "output": "[{\"text\": \"richard wagner\", \"type\": \"Artist\"}, {\"text\": \"richard strauss\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 33}
+{"i": 383, "output": "[{\"text\": \"city of petah tikva\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 180, "tokens_predicted": 22}
+{"i": 384, "output": "[{\"text\": \"black jack\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 17}
+{"i": 385, "output": "[{\"text\": \"wheelhouse\", \"type\": \"MusicalWork\"}, {\"text\": \"cracker barrel\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 32}
+{"i": 386, "output": "[{\"text\": \"tetsuya mizuguchi\", \"type\": \"Artist\"}]", "tokens_evaluated": 186, "tokens_predicted": 21}
+{"i": 387, "output": "[{\"text\": \"tha carter iii\", \"type\": \"Artist\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 388, "output": "[{\"text\": \"shaquille leonard\", \"type\": \"Athlete\"}]", "tokens_evaluated": 176, "tokens_predicted": 21}
+{"i": 389, "output": "[{\"text\": \"unoosa\", \"type\": \"ORG\"}, {\"text\": \"united nations office at vienna\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 34}
+{"i": 390, "output": "[{\"text\": \"david duke\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 391, "output": "[{\"text\": \"julia mckenzie\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 19}
+{"i": 392, "output": "[{\"text\": \"henry iii of england\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 171, "tokens_predicted": 21}
+{"i": 393, "output": "[{\"text\": \"earth song\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 18}
+{"i": 394, "output": "[{\"text\": \"ivan lendl\", \"type\": \"Athlete\"}]", "tokens_evaluated": 174, "tokens_predicted": 18}
+{"i": 395, "output": "[{\"text\": \"the feast of the gods\", \"type\": \"ArtWork\"}, {\"text\": \"bacchus and ariadne\", \"type\": \"ArtWork\"}, {\"text\": \"giovanni bellini\", \"type\": \"Artist\"}, {\"text\": \"titian\", \"type\": \"Artist\"}]", "tokens_evaluated": 185, "tokens_predicted": 68}
+{"i": 396, "output": "[{\"text\": \"german\", \"type\": \"HumanSettlement\"}, {\"text\": \"friedrich arnold brockhaus\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 188, "tokens_predicted": 38}
+{"i": 397, "output": "[{\"text\": \"intermediate life support\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 171, "tokens_predicted": 20}
+{"i": 398, "output": "[{\"text\": \"baldur bett\", \"type\": \"Athlete\"}, {\"text\": \"valur\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 181, "tokens_predicted": 34}
+{"i": 399, "output": "[{\"text\": \"frank welker\", \"type\": \"Artist\"}, {\"text\": \"dee bradley baker\", \"type\": \"Artist\"}, {\"text\": \"gotham girls\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 190, "tokens_predicted": 50}
+{"i": 400, "output": "[{\"text\": \"tauron polska energia s.a.\", \"type\": \"ORG\"}, {\"text\": \"poland\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 176, "tokens_predicted": 37}
+{"i": 401, "output": "[{\"text\": \"buffalo , new york\", \"type\": \"HumanSettlement\"}, {\"text\": \"lawrenceville school\", \"type\": \"Facility\"}]", "tokens_evaluated": 182, "tokens_predicted": 37}
+{"i": 402, "output": "[{\"text\": \"harris english\", \"type\": \"Athlete\"}]", "tokens_evaluated": 187, "tokens_predicted": 18}
+{"i": 403, "output": "[{\"text\": \"cumulus media\", \"type\": \"ORG\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 404, "output": "[{\"text\": \"steam locomotives\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 184, "tokens_predicted": 18}
+{"i": 405, "output": "[{\"text\": \"prince albert , saskatchewan\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 178, "tokens_predicted": 24}
+{"i": 406, "output": "[{\"text\": \"m. e. clifton james\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 174, "tokens_predicted": 22}
+{"i": 407, "output": "[{\"text\": \"bigtha\", \"type\": \"OtherPER\"}, {\"text\": \"king xerxes\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 174, "tokens_predicted": 33}
+{"i": 408, "output": "[{\"text\": \"roy makaay\", \"type\": \"Athlete\"}, {\"text\": \"michael ballack\", \"type\": \"Athlete\"}]", "tokens_evaluated": 175, "tokens_predicted": 34}
+{"i": 409, "output": "[{\"text\": \"brad shepherd\", \"type\": \"Artist\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 410, "output": "[{\"text\": \"sarah-jane potts\", \"type\": \"Artist\"}, {\"text\": \"holby city\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 190, "tokens_predicted": 35}
+{"i": 411, "output": "[{\"text\": \"b\\u00e9la\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 184, "tokens_predicted": 22}
+{"i": 412, "output": "[{\"text\": \"meet me in st. louis\", \"type\": \"VisualWork\"}, {\"text\": \"judy garland\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 36}
+{"i": 413, "output": "[{\"text\": \"nys\\u00f8 manor\", \"type\": \"Facility\"}]", "tokens_evaluated": 202, "tokens_predicted": 24}
+{"i": 414, "output": "[{\"text\": \"brandenburg , kentucky\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 182, "tokens_predicted": 22}
+{"i": 415, "output": "[{\"text\": \"australia\", \"type\": \"ORG\"}, {\"text\": \"kristy hinze\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 33}
+{"i": 416, "output": "[{\"text\": \"bruce dickinson\", \"type\": \"Artist\"}, {\"text\": \"daniel gildenl\\u00f6w\", \"type\": \"Artist\"}, {\"text\": \"ronnie james dio\", \"type\": \"Artist\"}]", "tokens_evaluated": 183, "tokens_predicted": 55}
+{"i": 417, "output": "[{\"text\": \"antibiotic\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 177, "tokens_predicted": 20}
+{"i": 418, "output": "[{\"text\": \"yasunari kawabata\", \"type\": \"Artist\"}, {\"text\": \"snow country\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 185, "tokens_predicted": 35}
+{"i": 419, "output": "[{\"text\": \"avi arad\", \"type\": \"Artist\"}, {\"text\": \"sam raimi\", \"type\": \"Artist\"}, {\"text\": \"tobey maguire\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 48}
+{"i": 420, "output": "[{\"text\": \"everready\", \"type\": \"MusicalWork\"}, {\"text\": \"tech n9ne\", \"type\": \"Artist\"}]", "tokens_evaluated": 175, "tokens_predicted": 33}
+{"i": 421, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 422, "output": "[{\"text\": \"goods depot\", \"type\": \"Facility\"}, {\"text\": \"railway station\", \"type\": \"Station\"}]", "tokens_evaluated": 171, "tokens_predicted": 31}
+{"i": 423, "output": "[{\"text\": \"barbados\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 188, "tokens_predicted": 19}
+{"i": 424, "output": "[{\"text\": \"daily mirror\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 17}
+{"i": 425, "output": "[{\"text\": \"lewis hamilton\", \"type\": \"Athlete\"}, {\"text\": \"valtteri bottas\", \"type\": \"Athlete\"}, {\"text\": \"ferrari\", \"type\": \"SportsGRP\"}, {\"text\": \"sebastian vettel\", \"type\": \"Athlete\"}]", "tokens_evaluated": 184, "tokens_predicted": 68}
+{"i": 426, "output": "[{\"text\": \"johann andreas silbermann\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 22}
+{"i": 427, "output": "[{\"text\": \"sjumandjaja\", \"type\": \"Artist\"}, {\"text\": \"christine hakim\", \"type\": \"Artist\"}]", "tokens_evaluated": 187, "tokens_predicted": 34}
+{"i": 428, "output": "[{\"text\": \"bruce pie\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 170, "tokens_predicted": 18}
+{"i": 429, "output": "[{\"text\": \"philadelphia phillies\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 184, "tokens_predicted": 20}
+{"i": 430, "output": "[{\"text\": \"hollywood walk of fame\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 21}
+{"i": 431, "output": "[{\"text\": \"munich stadtmuseum\", \"type\": \"Facility\"}]", "tokens_evaluated": 181, "tokens_predicted": 20}
+{"i": 432, "output": "[{\"text\": \"f . k . 51\", \"type\": \"Vehicle\"}, {\"text\": \"aviolanda\", \"type\": \"Facility\"}]", "tokens_evaluated": 178, "tokens_predicted": 36}
+{"i": 433, "output": "[{\"text\": \"requiem canticles\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 189, "tokens_predicted": 20}
+{"i": 434, "output": "[{\"text\": \"ham\", \"type\": \"Food\"}]", "tokens_evaluated": 172, "tokens_predicted": 15}
+{"i": 435, "output": "[{\"text\": \"postural orthostatic tachycardia syndrome\", \"type\": \"Symptom\"}]", "tokens_evaluated": 174, "tokens_predicted": 26}
+{"i": 436, "output": "[{\"text\": \"andrew cashner\", \"type\": \"Athlete\"}, {\"text\": \"atlanta braves\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 182, "tokens_predicted": 35}
+{"i": 437, "output": "[{\"text\": \"hanna-barbera\", \"type\": \"ORG\"}, {\"text\": \"perils of penelope pitstop\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 188, "tokens_predicted": 38}
+{"i": 438, "output": "[{\"text\": \"jean-henri-nicolas bouillet\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 25}
+{"i": 439, "output": "[{\"text\": \"pyruvate\", \"type\": \"Food\"}]", "tokens_evaluated": 185, "tokens_predicted": 18}
+{"i": 440, "output": "[{\"text\": \"gordon hunt\", \"type\": \"Artist\"}, {\"text\": \"kris zimmerman\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 33}
+{"i": 441, "output": "[{\"text\": \"ming dynasty\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 16}
+{"i": 442, "output": "[{\"text\": \"richard neutra\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 185, "tokens_predicted": 19}
+{"i": 443, "output": "[{\"text\": \"nfl films\", \"type\": \"ORG\"}]", "tokens_evaluated": 165, "tokens_predicted": 17}
+{"i": 444, "output": "[{\"text\": \"new england conservatory\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 169, "tokens_predicted": 21}
+{"i": 445, "output": "[{\"text\": \"fentanyl\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"lidocaine\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 179, "tokens_predicted": 36}
+{"i": 446, "output": "[{\"text\": \"carmam aiglon\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 447, "output": "[{\"text\": \"kuba kingdom\", \"type\": \"ORG\"}]", "tokens_evaluated": 184, "tokens_predicted": 17}
+{"i": 448, "output": "[{\"text\": \"mifepristone\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"misoprostol\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 185, "tokens_predicted": 40}
+{"i": 449, "output": "[{\"text\": \"new party nippon\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 450, "output": "[{\"text\": \"adhesions\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 183, "tokens_predicted": 20}
+{"i": 451, "output": "[{\"text\": \"pope julius i\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 166, "tokens_predicted": 20}
+{"i": 452, "output": "[{\"text\": \"censer\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 170, "tokens_predicted": 18}
+{"i": 453, "output": "[{\"text\": \"amnesty of 1859\", \"type\": \"ORG\"}, {\"text\": \"paris\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 188, "tokens_predicted": 37}
+{"i": 454, "output": "[{\"text\": \"william chapman hewitson\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 176, "tokens_predicted": 23}
+{"i": 455, "output": "[{\"text\": \"tommy wright\", \"type\": \"Athlete\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 456, "output": "[{\"text\": \"dagens nyheter\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 457, "output": "[{\"text\": \"christoph haberland\", \"type\": \"OtherPER\"}, {\"text\": \"italy\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 183, "tokens_predicted": 34}
+{"i": 458, "output": "[{\"text\": \"benjamin ferrey\", \"type\": \"OtherPER\"}, {\"text\": \"pugin\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 184, "tokens_predicted": 33}
+{"i": 459, "output": "[{\"text\": \"timex social club\", \"type\": \"MusicalGRP\"}, {\"text\": \"rumors\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 35}
+{"i": 460, "output": "[{\"text\": \"the view\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 177, "tokens_predicted": 17}
+{"i": 461, "output": "[{\"text\": \"volvopluteus gloiocephalus\", \"type\": \"Food\"}]", "tokens_evaluated": 177, "tokens_predicted": 23}
+{"i": 462, "output": "[{\"text\": \"alexander shulgin\", \"type\": \"OtherPER\"}, {\"text\": \"pihkal\", \"type\": \"WrittenWork\"}, {\"text\": \"tihkal\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 185, "tokens_predicted": 50}
+{"i": 463, "output": "[{\"text\": \"narain\", \"type\": \"Athlete\"}, {\"text\": \"pooja\", \"type\": \"Athlete\"}]", "tokens_evaluated": 169, "tokens_predicted": 32}
+{"i": 464, "output": "[{\"text\": \"w. h. weeks\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 168, "tokens_predicted": 20}
+{"i": 465, "output": "[{\"text\": \"kate carnell\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 209, "tokens_predicted": 19}
+{"i": 466, "output": "[{\"text\": \"robert kronfeld\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 180, "tokens_predicted": 19}
+{"i": 467, "output": "[{\"text\": \"santragachi kedarnath institution , howrah\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 25}
+{"i": 468, "output": "[{\"text\": \"all er nothin'\", \"type\": \"MusicalWork\"}, {\"text\": \"grahame nelson\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 36}
+{"i": 469, "output": "[{\"text\": \"akon\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 16}
+{"i": 470, "output": "[{\"text\": \"ofcom\", \"type\": \"ORG\"}]", "tokens_evaluated": 206, "tokens_predicted": 16}
+{"i": 471, "output": "[{\"text\": \"planescape : torment\", \"type\": \"Software\"}]", "tokens_evaluated": 184, "tokens_predicted": 18}
+{"i": 472, "output": "[{\"text\": \"musical film\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 18}
+{"i": 473, "output": "[{\"text\": \"wausau , wisconsin\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 173, "tokens_predicted": 22}
+{"i": 474, "output": "[{\"text\": \"jerusalem\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 170, "tokens_predicted": 18}
+{"i": 475, "output": "[{\"text\": \"crush\", \"type\": \"Drink\"}]", "tokens_evaluated": 162, "tokens_predicted": 16}
+{"i": 476, "output": "[{\"text\": \"jakub swinka\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 182, "tokens_predicted": 19}
+{"i": 477, "output": "[{\"text\": \"ford\", \"type\": \"ORG\"}]", "tokens_evaluated": 178, "tokens_predicted": 15}
+{"i": 478, "output": "[{\"text\": \"hal prince\", \"type\": \"Artist\"}]", "tokens_evaluated": 171, "tokens_predicted": 16}
+{"i": 479, "output": "[{\"text\": \"hickory\", \"type\": \"HumanSettlement\"}, {\"text\": \"lenoir\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 169, "tokens_predicted": 34}
+{"i": 480, "output": "[{\"text\": \"stade fran\\u00e7ais\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 169, "tokens_predicted": 24}
+{"i": 481, "output": "[{\"text\": \"gloucestershire\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 178, "tokens_predicted": 19}
+{"i": 482, "output": "[{\"text\": \"christianity today\", \"type\": \"WrittenWork\"}, {\"text\": \"dallas willard\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 35}
+{"i": 483, "output": "[{\"text\": \"studio 54\", \"type\": \"Facility\"}]", "tokens_evaluated": 181, "tokens_predicted": 19}
+{"i": 484, "output": "[{\"text\": \"prussia\", \"type\": \"ORG\"}, {\"text\": \"germany\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 192, "tokens_predicted": 31}
+{"i": 485, "output": "[{\"text\": \"dan povenmire\", \"type\": \"Artist\"}, {\"text\": \"jeff swampy marsh\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 35}
+{"i": 486, "output": "[{\"text\": \"uss san marcos (lsd-25)\", \"type\": \"Vehicle\"}, {\"text\": \"casa grande class\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 175, "tokens_predicted": 39}
+{"i": 487, "output": "[{\"text\": \"fever\", \"type\": \"Symptom\"}, {\"text\": \"chest pain\", \"type\": \"Symptom\"}, {\"text\": \"shortness of breath\", \"type\": \"Symptom\"}]", "tokens_evaluated": 172, "tokens_predicted": 47}
+{"i": 488, "output": "[{\"text\": \"molotov cocktails\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 489, "output": "[{\"text\": \"chuck ainlay\", \"type\": \"Artist\"}]", "tokens_evaluated": 165, "tokens_predicted": 18}
+{"i": 490, "output": "[{\"text\": \"boeing 767\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 184, "tokens_predicted": 20}
+{"i": 491, "output": "[{\"text\": \"detroit institute of arts\", \"type\": \"Facility\"}]", "tokens_evaluated": 192, "tokens_predicted": 20}
+{"i": 492, "output": "[{\"text\": \"mark d\", \"type\": \"Artist\"}]", "tokens_evaluated": 169, "tokens_predicted": 16}
+{"i": 493, "output": "[{\"text\": \"surabaya\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 181, "tokens_predicted": 19}
+{"i": 494, "output": "[{\"text\": \"new recreation ground\", \"type\": \"Facility\"}]", "tokens_evaluated": 167, "tokens_predicted": 18}
+{"i": 495, "output": "[{\"text\": \"reserve teams\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 176, "tokens_predicted": 17}
+{"i": 496, "output": "[{\"text\": \"amphotericin b\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 168, "tokens_predicted": 22}
+{"i": 497, "output": "[{\"text\": \"beatrice hastings\", \"type\": \"Artist\"}, {\"text\": \"modigliani\", \"type\": \"VisualWork\"}, {\"text\": \"andy garc\\u00eda\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 51}
+{"i": 498, "output": "[{\"text\": \"chorzele\", \"type\": \"HumanSettlement\"}, {\"text\": \"przasnysz\", \"type\": \"HumanSettlement\"}, {\"text\": \"warsaw\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 176, "tokens_predicted": 52}
+{"i": 499, "output": "[{\"text\": \"w j hemp\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 190, "tokens_predicted": 18}
+{"i": 500, "output": "[{\"text\": \"volkswagen of south africa\", \"type\": \"ORG\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 501, "output": "[{\"text\": \"gy\\u00f6r\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 176, "tokens_predicted": 23}
+{"i": 502, "output": "[{\"text\": \"alejandro villanueva\", \"type\": \"Athlete\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 503, "output": "[{\"text\": \"szczerbiec\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 171, "tokens_predicted": 21}
+{"i": 504, "output": "[{\"text\": \"mongol invasions\", \"type\": \"ORG\"}]", "tokens_evaluated": 187, "tokens_predicted": 18}
+{"i": 505, "output": "[{\"text\": \"south dragons\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 506, "output": "[{\"text\": \"united states\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 177, "tokens_predicted": 19}
+{"i": 507, "output": "[{\"text\": \"chlorine\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"detergents\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 184, "tokens_predicted": 36}
+{"i": 508, "output": "[{\"text\": \"film\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 170, "tokens_predicted": 16}
+{"i": 509, "output": "[{\"text\": \"bad brains\", \"type\": \"MusicalGRP\"}, {\"text\": \"bad brains\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 180, "tokens_predicted": 33}
+{"i": 510, "output": "[{\"text\": \"before the storm\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 511, "output": "[{\"text\": \"telangiectasia\", \"type\": \"Symptom\"}]", "tokens_evaluated": 181, "tokens_predicted": 19}
+{"i": 512, "output": "[{\"text\": \"portland\", \"type\": \"HumanSettlement\"}, {\"text\": \"mayor\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 31}
+{"i": 513, "output": "[{\"text\": \"petta\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 514, "output": "[{\"text\": \"mukesh\", \"type\": \"Artist\"}, {\"text\": \"suma\", \"type\": \"Artist\"}, {\"text\": \"sukumari\", \"type\": \"Artist\"}, {\"text\": \"kalabhavan mani\", \"type\": \"Artist\"}, {\"text\": \"adoor bhavani\", \"type\": \"Artist\"}]", "tokens_evaluated": 183, "tokens_predicted": 76}
+{"i": 515, "output": "[{\"text\": \"australia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 163, "tokens_predicted": 19}
+{"i": 516, "output": "[{\"text\": \"amiga\", \"type\": \"OtherPROD\"}, {\"text\": \"atari st\", \"type\": \"OtherPROD\"}, {\"text\": \"commodore 64\", \"type\": \"OtherPROD\"}, {\"text\": \"ms-dos\", \"type\": \"Software\"}]", "tokens_evaluated": 196, "tokens_predicted": 67}
+{"i": 517, "output": "[{\"text\": \"rice puddings\", \"type\": \"Food\"}]", "tokens_evaluated": 172, "tokens_predicted": 17}
+{"i": 518, "output": "[{\"text\": \"fischer-z\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 519, "output": "[{\"text\": \"une petite qui voit grand\", \"type\": \"MusicalWork\"}, {\"text\": \"germaine acremant\", \"type\": \"Artist\"}]", "tokens_evaluated": 169, "tokens_predicted": 38}
+{"i": 520, "output": "[{\"text\": \"you again ?\", \"type\": \"VisualWork\"}, {\"text\": \"jack klugman\", \"type\": \"Artist\"}]", "tokens_evaluated": 175, "tokens_predicted": 32}
+{"i": 521, "output": "[{\"text\": \"greg puciato\", \"type\": \"Artist\"}, {\"text\": \"the dillinger escape plan\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 172, "tokens_predicted": 37}
+{"i": 522, "output": "[{\"text\": \"alexander rich\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 170, "tokens_predicted": 18}
+{"i": 523, "output": "[{\"text\": \"johnny marr\", \"type\": \"Artist\"}, {\"text\": \"morrissey\", \"type\": \"Artist\"}]", "tokens_evaluated": 174, "tokens_predicted": 32}
+{"i": 524, "output": "[{\"text\": \"tomasz na\\u0144cz\", \"type\": \"Politician\"}]", "tokens_evaluated": 173, "tokens_predicted": 25}
+{"i": 525, "output": "[{\"text\": \"dormitory\", \"type\": \"Facility\"}]", "tokens_evaluated": 182, "tokens_predicted": 18}
+{"i": 526, "output": "[{\"text\": \"bosnia and herzegovina\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 190, "tokens_predicted": 23}
+{"i": 527, "output": "[{\"text\": \"st. louis blues\", \"type\": \"SportsGRP\"}, {\"text\": \"pittsburgh penguins\", \"type\": \"SportsGRP\"}, {\"text\": \"vegas golden knights\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 177, "tokens_predicted": 52}
+{"i": 528, "output": "[{\"text\": \"aluminium\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 183, "tokens_predicted": 18}
+{"i": 529, "output": "[{\"text\": \"north woolwich old station museum\", \"type\": \"Facility\"}]", "tokens_evaluated": 178, "tokens_predicted": 21}
+{"i": 530, "output": "[{\"text\": \"kiswe\", \"type\": \"PrivateCorp\"}]", "tokens_evaluated": 176, "tokens_predicted": 18}
+{"i": 531, "output": "[{\"text\": \"jos\\u00e9 antonio abreu\", \"type\": \"Artist\"}, {\"text\": \"el sistema\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 170, "tokens_predicted": 39}
+{"i": 532, "output": "[{\"text\": \"roberto bonano\", \"type\": \"Athlete\"}]", "tokens_evaluated": 177, "tokens_predicted": 20}
+{"i": 533, "output": "[{\"text\": \"kumamoto prefecture\", \"type\": \"ORG\"}]", "tokens_evaluated": 167, "tokens_predicted": 19}
+{"i": 534, "output": "[{\"text\": \"middle ear\", \"type\": \"AnatomicalStructure\"}, {\"text\": \"inner ear\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 186, "tokens_predicted": 35}
+{"i": 535, "output": "[{\"text\": \"sir henry cromwell\", \"type\": \"OtherPER\"}, {\"text\": \"oliver cromwell\", \"type\": \"Politician\"}]", "tokens_evaluated": 177, "tokens_predicted": 39}
+{"i": 536, "output": "[{\"text\": \"lockheed corporation\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 17}
+{"i": 537, "output": "[{\"text\": \"clu gulager\", \"type\": \"Artist\"}, {\"text\": \"claude akins\", \"type\": \"Artist\"}, {\"text\": \"norman fell\", \"type\": \"Artist\"}]", "tokens_evaluated": 174, "tokens_predicted": 47}
+{"i": 538, "output": "[{\"text\": \"john sterling\", \"type\": \"Athlete\"}, {\"text\": \"new york yankees\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 176, "tokens_predicted": 33}
+{"i": 539, "output": "[{\"text\": \"remain in light\", \"type\": \"MusicalWork\"}, {\"text\": \"talking heads\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 173, "tokens_predicted": 35}
+{"i": 540, "output": "[{\"text\": \"franti\\u0161ek vl\\u00e1\\u0107il\", \"type\": \"Artist\"}]", "tokens_evaluated": 183, "tokens_predicted": 34}
+{"i": 541, "output": "[{\"text\": \"last embrace\", \"type\": \"VisualWork\"}, {\"text\": \"jonathan demme\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 32}
+{"i": 542, "output": "[{\"text\": \"american comic books\", \"type\": \"WrittenWork\"}, {\"text\": \"marvel comics\", \"type\": \"ORG\"}]", "tokens_evaluated": 173, "tokens_predicted": 32}
+{"i": 543, "output": "[{\"text\": \"ubisoft montreal\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 18}
+{"i": 544, "output": "[{\"text\": \"i pity the fool\", \"type\": \"MusicalWork\"}, {\"text\": \"malone\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 33}
+{"i": 545, "output": "[{\"text\": \"julio iglesias\", \"type\": \"Artist\"}]", "tokens_evaluated": 180, "tokens_predicted": 20}
+{"i": 546, "output": "[{\"text\": \"bent\", \"type\": \"VisualWork\"}, {\"text\": \"clive owen\", \"type\": \"Artist\"}, {\"text\": \"martin sherman\", \"type\": \"Artist\"}]", "tokens_evaluated": 184, "tokens_predicted": 47}
+{"i": 547, "output": "[{\"text\": \"mark 39\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 181, "tokens_predicted": 20}
+{"i": 548, "output": "[{\"text\": \"frances cuka\", \"type\": \"Artist\"}, {\"text\": \"catherine of aragon\", \"type\": \"OtherPER\"}, {\"text\": \"jane asher\", \"type\": \"Artist\"}, {\"text\": \"jane seymour\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 187, "tokens_predicted": 67}
+{"i": 549, "output": "[{\"text\": \"ben braun\", \"type\": \"Athlete\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 550, "output": "[{\"text\": \"she rocks , vol. 1\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 176, "tokens_predicted": 23}
+{"i": 551, "output": "[{\"text\": \"hybrid vehicles\", \"type\": \"Vehicle\"}, {\"text\": \"dual mode vehicles\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 177, "tokens_predicted": 32}
+{"i": 552, "output": "[{\"text\": \"castle cornet\", \"type\": \"Facility\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 553, "output": "[{\"text\": \"roger ebert\", \"type\": \"Artist\"}, {\"text\": \"chicago sun-times\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 182, "tokens_predicted": 34}
+{"i": 554, "output": "[{\"text\": \"erving goffman\", \"type\": \"Artist\"}, {\"text\": \"the presentation of self in everyday life\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 194, "tokens_predicted": 37}
+{"i": 555, "output": "[{\"text\": \"japan\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 174, "tokens_predicted": 18}
+{"i": 556, "output": "[{\"text\": \"cz 5b\", \"type\": \"Vehicle\"}, {\"text\": \"cz 5\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 190, "tokens_predicted": 32}
+{"i": 557, "output": "[{\"text\": \"privy counselor\", \"type\": \"ORG\"}, {\"text\": \"ch'oe family\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 32}
+{"i": 558, "output": "[{\"text\": \"eldritch\", \"type\": \"MusicalGRP\"}, {\"text\": \"my sharona\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 34}
+{"i": 559, "output": "[{\"text\": \"blackjack mulligan\", \"type\": \"Athlete\"}]", "tokens_evaluated": 171, "tokens_predicted": 20}
+{"i": 560, "output": "[{\"text\": \"polydactyly\", \"type\": \"Symptom\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 561, "output": "[{\"text\": \"another country\", \"type\": \"WrittenWork\"}, {\"text\": \"james baldwin\", \"type\": \"Artist\"}]", "tokens_evaluated": 182, "tokens_predicted": 32}
+{"i": 562, "output": "[{\"text\": \"pieter cramer\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 19}
+{"i": 563, "output": "[{\"text\": \"fort margherita\", \"type\": \"Facility\"}, {\"text\": \"kuching\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 171, "tokens_predicted": 35}
+{"i": 564, "output": "[{\"text\": \"publishers weekly\", \"type\": \"ORG\"}]", "tokens_evaluated": 178, "tokens_predicted": 17}
+{"i": 565, "output": "[{\"text\": \"gaucher 's disease\", \"type\": \"Disease\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 566, "output": "[{\"text\": \"penistone paramount cinema\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 567, "output": "[{\"text\": \"chili festival\", \"type\": \"Food\"}]", "tokens_evaluated": 181, "tokens_predicted": 17}
+{"i": 568, "output": "[{\"text\": \"west japan railway company\", \"type\": \"ORG\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 569, "output": "[{\"text\": \"sir frank kitto\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 168, "tokens_predicted": 20}
+{"i": 570, "output": "[{\"text\": \"pipes and drums\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 186, "tokens_predicted": 19}
+{"i": 571, "output": "[{\"text\": \"reanne evans\", \"type\": \"Athlete\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 572, "output": "[{\"text\": \"rijksmuseum\", \"type\": \"Facility\"}, {\"text\": \"wereldmuseum\", \"type\": \"Facility\"}]", "tokens_evaluated": 178, "tokens_predicted": 35}
+{"i": 573, "output": "[{\"text\": \"villous hairs\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 183, "tokens_predicted": 21}
+{"i": 574, "output": "[{\"text\": \"ernie els\", \"type\": \"Athlete\"}, {\"text\": \"lee janzen\", \"type\": \"Athlete\"}, {\"text\": \"tom kite\", \"type\": \"Athlete\"}, {\"text\": \"corey pavin\", \"type\": \"Athlete\"}, {\"text\": \"payne stewart\", \"type\": \"Athlete\"}]", "tokens_evaluated": 218, "tokens_predicted": 79}
+{"i": 575, "output": "[{\"text\": \"metropolitan museum of art\", \"type\": \"Facility\"}, {\"text\": \"faience\", \"type\": \"ArtWork\"}, {\"text\": \"ancient egypt\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 183, "tokens_predicted": 51}
+{"i": 576, "output": "[{\"text\": \"twitch\", \"type\": \"ORG\"}]", "tokens_evaluated": 166, "tokens_predicted": 16}
+{"i": 577, "output": "[{\"text\": \"old devil moon\", \"type\": \"MusicalWork\"}, {\"text\": \"burton lane\", \"type\": \"Artist\"}, {\"text\": \"yip harburg\", \"type\": \"Artist\"}]", "tokens_evaluated": 175, "tokens_predicted": 48}
+{"i": 578, "output": "[{\"text\": \"mary of guise\", \"type\": \"OtherPER\"}, {\"text\": \"louis ii d'orl\\u00e9ans , duke of longueville\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 49}
+{"i": 579, "output": "[{\"text\": \"jehovah 's witnesses\", \"type\": \"ORG\"}]", "tokens_evaluated": 181, "tokens_predicted": 20}
+{"i": 580, "output": "[{\"text\": \"juan luna\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 17}
+{"i": 581, "output": "[{\"text\": \"counter-revolutionary\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 582, "output": "[{\"text\": \"admiral hood\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 583, "output": "[{\"text\": \"like me\", \"type\": \"MusicalWork\"}, {\"text\": \"jeremih\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 32}
+{"i": 584, "output": "[{\"text\": \"lockheed corporation\", \"type\": \"ORG\"}]", "tokens_evaluated": 175, "tokens_predicted": 17}
+{"i": 585, "output": "[{\"text\": \"paolo orsi\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 174, "tokens_predicted": 19}
+{"i": 586, "output": "[{\"text\": \"beep\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 168, "tokens_predicted": 16}
+{"i": 587, "output": "[{\"text\": \"picasso\", \"type\": \"Artist\"}, {\"text\": \"yuki saito\", \"type\": \"Artist\"}, {\"text\": \"sumi shimamoto\", \"type\": \"Artist\"}, {\"text\": \"takao kisugi\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 63}
+{"i": 588, "output": "[{\"text\": \"ekta kapoor\", \"type\": \"Artist\"}, {\"text\": \"balaji telefilms\", \"type\": \"ORG\"}]", "tokens_evaluated": 173, "tokens_predicted": 33}
+{"i": 589, "output": "[{\"text\": \"undershirt\", \"type\": \"Clothing\"}]", "tokens_evaluated": 194, "tokens_predicted": 18}
+{"i": 590, "output": "[{\"text\": \"wine\", \"type\": \"Drink\"}]", "tokens_evaluated": 166, "tokens_predicted": 15}
+{"i": 591, "output": "[{\"text\": \"flavia pennetta\", \"type\": \"Athlete\"}]", "tokens_evaluated": 170, "tokens_predicted": 19}
+{"i": 592, "output": "[{\"text\": \"tame impala\", \"type\": \"MusicalGRP\"}, {\"text\": \"lonerism\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 180, "tokens_predicted": 36}
+{"i": 593, "output": "[{\"text\": \"nc state wolfpack\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 168, "tokens_predicted": 19}
+{"i": 594, "output": "[{\"text\": \"lockheed\", \"type\": \"AerospaceManufacturer\"}]", "tokens_evaluated": 175, "tokens_predicted": 19}
+{"i": 595, "output": "[{\"text\": \"troels bech\", \"type\": \"Athlete\"}, {\"text\": \"svendborg\", \"type\": \"HumanSettlement\"}, {\"text\": \"br\\u00f8ndby if\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 192, "tokens_predicted": 56}
+{"i": 596, "output": "[{\"text\": \"tidal\", \"type\": \"ORG\"}]", "tokens_evaluated": 163, "tokens_predicted": 16}
+{"i": 597, "output": "[{\"text\": \"london charing cross\", \"type\": \"Station\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 598, "output": "[{\"text\": \"austrian armed forces\", \"type\": \"ORG\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 599, "output": "[{\"text\": \"when i paint my masterpiece\", \"type\": \"MusicalWork\"}, {\"text\": \"bob dylan\", \"type\": \"Artist\"}]", "tokens_evaluated": 174, "tokens_predicted": 35}
+{"i": 600, "output": "[{\"text\": \"san jose , california\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 601, "output": "[{\"text\": \"abc\", \"type\": \"ORG\"}, {\"text\": \"ugly betty\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 190, "tokens_predicted": 31}
+{"i": 602, "output": "[{\"text\": \"doris day\", \"type\": \"Artist\"}, {\"text\": \"billy rose 's jumbo\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 171, "tokens_predicted": 37}
+{"i": 603, "output": "[{\"text\": \"jeff gardner\", \"type\": \"Artist\"}]", "tokens_evaluated": 165, "tokens_predicted": 18}
+{"i": 604, "output": "[{\"text\": \"dinesh subasinghe\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 605, "output": "[{\"text\": \"fernand l\\u00e9ger\", \"type\": \"Artist\"}, {\"text\": \"sorbonne\", \"type\": \"Facility\"}]", "tokens_evaluated": 180, "tokens_predicted": 39}
+{"i": 606, "output": "[{\"text\": \"children in need\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 607, "output": "[{\"text\": \"pump up the jam\", \"type\": \"MusicalWork\"}, {\"text\": \"terry dome\", \"type\": \"Artist\"}, {\"text\": \"kamosi bogaert\", \"type\": \"Artist\"}]", "tokens_evaluated": 183, "tokens_predicted": 52}
+{"i": 608, "output": "[{\"text\": \"united kingdom\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 189, "tokens_predicted": 19}
+{"i": 609, "output": "[{\"text\": \"julie andrews\", \"type\": \"Artist\"}, {\"text\": \"our sons\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 182, "tokens_predicted": 34}
+{"i": 610, "output": "[{\"text\": \"ford\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 174, "tokens_predicted": 16}
+{"i": 611, "output": "[{\"text\": \"arif mardin\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 18}
+{"i": 612, "output": "[{\"text\": \"andr\\u00e9 lemoine\", \"type\": \"Athlete\"}]", "tokens_evaluated": 174, "tokens_predicted": 24}
+{"i": 613, "output": "[{\"text\": \"kenneth anger\", \"type\": \"Artist\"}, {\"text\": \"inauguration of the pleasure dome\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 180, "tokens_predicted": 37}
+{"i": 614, "output": "[{\"text\": \"dysentery\", \"type\": \"Disease\"}]", "tokens_evaluated": 172, "tokens_predicted": 19}
+{"i": 615, "output": "[{\"text\": \"arthur scargill\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 616, "output": "[{\"text\": \"oschersleben\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 19}
+{"i": 617, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 618, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 619, "output": "[{\"text\": \"reserve teams\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 170, "tokens_predicted": 17}
+{"i": 620, "output": "[{\"text\": \"flavr savr tomato\", \"type\": \"Food\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 621, "output": "[{\"text\": \"john bromwich\", \"type\": \"Athlete\"}, {\"text\": \"adrian quist\", \"type\": \"Athlete\"}, {\"text\": \"geoff brown\", \"type\": \"Athlete\"}, {\"text\": \"bill sidwell\", \"type\": \"Athlete\"}]", "tokens_evaluated": 198, "tokens_predicted": 64}
+{"i": 622, "output": "[{\"text\": \"gummas\", \"type\": \"Symptom\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 623, "output": "[{\"text\": \"diuretic\", \"type\": \"Medication/Vaccine\"}, {\"text\": \"common cold\", \"type\": \"Disease\"}]", "tokens_evaluated": 180, "tokens_predicted": 34}
+{"i": 624, "output": "[{\"text\": \"otaru\", \"type\": \"HumanSettlement\"}, {\"text\": \"hokkaido takushoku bank\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 38}
+{"i": 625, "output": "[{\"text\": \"shinkansen\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 172, "tokens_predicted": 17}
+{"i": 626, "output": "[{\"text\": \"athletic park\", \"type\": \"Facility\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 627, "output": "[{\"text\": \"siliana\", \"type\": \"HumanSettlement\"}, {\"text\": \"tunisia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 171, "tokens_predicted": 34}
+{"i": 628, "output": "[{\"text\": \"columella\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 168, "tokens_predicted": 20}
+{"i": 629, "output": "[{\"text\": \"richard jobson\", \"type\": \"Artist\"}, {\"text\": \"skids\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 190, "tokens_predicted": 33}
+{"i": 630, "output": "[{\"text\": \"ch\\u014d\\u014d-jinbutsu-giga\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 189, "tokens_predicted": 33}
+{"i": 631, "output": "[{\"text\": \"widukind of corvey\", \"type\": \"OtherPER\"}, {\"text\": \"wipo of burgundy\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 176, "tokens_predicted": 38}
+{"i": 632, "output": "[{\"text\": \"sokurov\", \"type\": \"Artist\"}, {\"text\": \"days of eclipse\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 179, "tokens_predicted": 33}
+{"i": 633, "output": "[{\"text\": \"charles v\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 181, "tokens_predicted": 18}
+{"i": 634, "output": "[{\"text\": \"enaer ogma\", \"type\": \"ORG\"}, {\"text\": \"boeing\", \"type\": \"AerospaceManufacturer\"}]", "tokens_evaluated": 179, "tokens_predicted": 34}
+{"i": 635, "output": "[{\"text\": \"wereldmuseum\", \"type\": \"Facility\"}, {\"text\": \"rotterdam\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 173, "tokens_predicted": 34}
+{"i": 636, "output": "[{\"text\": \"global greens\", \"type\": \"ORG\"}]", "tokens_evaluated": 174, "tokens_predicted": 16}
+{"i": 637, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 638, "output": "[{\"text\": \"william mcgonagall\", \"type\": \"Artist\"}]", "tokens_evaluated": 174, "tokens_predicted": 20}
+{"i": 639, "output": "[{\"text\": \"alan r. lynn\", \"type\": \"Artist\"}]", "tokens_evaluated": 185, "tokens_predicted": 19}
+{"i": 640, "output": "[{\"text\": \"buddhist temples\", \"type\": \"Facility\"}, {\"text\": \"japan\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 173, "tokens_predicted": 34}
+{"i": 641, "output": "[{\"text\": \"paul brown\", \"type\": \"Athlete\"}]", "tokens_evaluated": 167, "tokens_predicted": 18}
+{"i": 642, "output": "[{\"text\": \"bjp\", \"type\": \"ORG\"}, {\"text\": \"congress\", \"type\": \"ORG\"}, {\"text\": \"jd(s)\", \"type\": \"ORG\"}, {\"text\": \"independent\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 55}
+{"i": 643, "output": "[{\"text\": \"kew\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 17}
+{"i": 644, "output": "[{\"text\": \"one direction : this is us\", \"type\": \"VisualWork\"}, {\"text\": \"morgan spurlock\", \"type\": \"Artist\"}]", "tokens_evaluated": 177, "tokens_predicted": 35}
+{"i": 645, "output": "[{\"text\": \"showroom\", \"type\": \"Facility\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 646, "output": "[{\"text\": \"charles francis adams sr.\", \"type\": \"Politician\"}]", "tokens_evaluated": 174, "tokens_predicted": 22}
+{"i": 647, "output": "[{\"text\": \"protected cruiser\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 168, "tokens_predicted": 16}
+{"i": 648, "output": "[{\"text\": \"summertime\", \"type\": \"MusicalWork\"}, {\"text\": \"george gershwin\", \"type\": \"Artist\"}, {\"text\": \"ira gershwin\", \"type\": \"Artist\"}, {\"text\": \"dubose heyward\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 65}
+{"i": 649, "output": "[{\"text\": \"renaissance\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 185, "tokens_predicted": 18}
+{"i": 650, "output": "[{\"text\": \"rotterdam\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 166, "tokens_predicted": 18}
+{"i": 651, "output": "[{\"text\": \"dale earnhardt\", \"type\": \"Athlete\"}, {\"text\": \"richard childress racing\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 188, "tokens_predicted": 35}
+{"i": 652, "output": "[{\"text\": \"don't save it all for christmas day\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 175, "tokens_predicted": 24}
+{"i": 653, "output": "[{\"text\": \"edema\", \"type\": \"Symptom\"}]", "tokens_evaluated": 185, "tokens_predicted": 17}
+{"i": 654, "output": "[{\"text\": \"pitch perfect 2\", \"type\": \"VisualWork\"}, {\"text\": \"elizabeth banks\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 33}
+{"i": 655, "output": "[{\"text\": \"telegram\", \"type\": \"Software\"}]", "tokens_evaluated": 179, "tokens_predicted": 15}
+{"i": 656, "output": "[{\"text\": \"joseph lyons\", \"type\": \"Politician\"}, {\"text\": \"prime minister of australia\", \"type\": \"ORG\"}, {\"text\": \"james scullin\", \"type\": \"Politician\"}]", "tokens_evaluated": 182, "tokens_predicted": 52}
+{"i": 657, "output": "[{\"text\": \"gustavo cerati\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 19}
+{"i": 658, "output": "[{\"text\": \"stephen hendry\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 191, "tokens_predicted": 19}
+{"i": 659, "output": "[{\"text\": \"mohammad khanlu tribe\", \"type\": \"ORG\"}]", "tokens_evaluated": 177, "tokens_predicted": 21}
+{"i": 660, "output": "[{\"text\": \"ibm\", \"type\": \"ORG\"}, {\"text\": \"thomas j. watson research center\", \"type\": \"Facility\"}]", "tokens_evaluated": 184, "tokens_predicted": 36}
+{"i": 661, "output": "[{\"text\": \"sc dhfk leipzig\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 170, "tokens_predicted": 20}
+{"i": 662, "output": "[{\"text\": \"cincinnati reds\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 663, "output": "[{\"text\": \"walter johnson\", \"type\": \"Athlete\"}]", "tokens_evaluated": 187, "tokens_predicted": 19}
+{"i": 664, "output": "[{\"text\": \"tom johnston\", \"type\": \"Artist\"}]", "tokens_evaluated": 165, "tokens_predicted": 17}
+{"i": 665, "output": "[{\"text\": \"tate\", \"type\": \"Facility\"}]", "tokens_evaluated": 171, "tokens_predicted": 17}
+{"i": 666, "output": "[{\"text\": \"guns n' roses\", \"type\": \"MusicalGRP\"}, {\"text\": \"ron bumblefoot\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 35}
+{"i": 667, "output": "[{\"text\": \"pau pyr\\u00e9n\\u00e9es airport\", \"type\": \"Facility\"}]", "tokens_evaluated": 170, "tokens_predicted": 32}
+{"i": 668, "output": "[{\"text\": \"bark\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 165, "tokens_predicted": 19}
+{"i": 669, "output": "[{\"text\": \"cbs\", \"type\": \"ORG\"}, {\"text\": \"made in jersey\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 192, "tokens_predicted": 31}
+{"i": 670, "output": "[{\"text\": \"sam robards\", \"type\": \"Artist\"}, {\"text\": \"brynn thayer\", \"type\": \"Artist\"}, {\"text\": \"leon russom\", \"type\": \"Artist\"}, {\"text\": \"andrew cassese\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 62}
+{"i": 671, "output": "[{\"text\": \"hydrogen powered rickshaw\", \"type\": \"Vehicle\"}, {\"text\": \"international centre for hydrogen energy technologies\", \"type\": \"ORG\"}]", "tokens_evaluated": 178, "tokens_predicted": 37}
+{"i": 672, "output": "[{\"text\": \"golden horde\", \"type\": \"ORG\"}, {\"text\": \"tsardom of russia\", \"type\": \"ORG\"}]", "tokens_evaluated": 197, "tokens_predicted": 34}
+{"i": 673, "output": "[{\"text\": \"port townsend , washington\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 180, "tokens_predicted": 21}
+{"i": 674, "output": "[{\"text\": \"filtering facepiece respirator\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 179, "tokens_predicted": 22}
+{"i": 675, "output": "[{\"text\": \"edward meyrick\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 173, "tokens_predicted": 20}
+{"i": 676, "output": "[{\"text\": \"griddle\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 167, "tokens_predicted": 18}
+{"i": 677, "output": "[{\"text\": \"paterson , new jersey united states\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 171, "tokens_predicted": 23}
+{"i": 678, "output": "[{\"text\": \"word processor\", \"type\": \"Software\"}]", "tokens_evaluated": 168, "tokens_predicted": 16}
+{"i": 679, "output": "[{\"text\": \"eli lilly\", \"type\": \"OtherPER\"}, {\"text\": \"eli lilly and company\", \"type\": \"PrivateCorp\"}]", "tokens_evaluated": 172, "tokens_predicted": 35}
+{"i": 680, "output": "[{\"text\": \"democratic nationalist party\", \"type\": \"ORG\"}, {\"text\": \"nicolae iorga\", \"type\": \"Politician\"}, {\"text\": \"a. c. cuza\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 187, "tokens_predicted": 54}
+{"i": 681, "output": "[{\"text\": \"judith schwentner\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 173, "tokens_predicted": 20}
+{"i": 682, "output": "[{\"text\": \"cathedral\", \"type\": \"Facility\"}, {\"text\": \"john the baptist\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 34}
+{"i": 683, "output": "[{\"text\": \"madagascar\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 164, "tokens_predicted": 18}
+{"i": 684, "output": "[{\"text\": \"the spice girls\", \"type\": \"MusicalGRP\"}, {\"text\": \"wannabe\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 176, "tokens_predicted": 35}
+{"i": 685, "output": "[{\"text\": \"williams syndrome\", \"type\": \"Symptom\"}]", "tokens_evaluated": 188, "tokens_predicted": 18}
+{"i": 686, "output": "[{\"text\": \"athanasius kircher\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 687, "output": "[{\"text\": \"ukiyo e\", \"type\": \"ArtWork\"}, {\"text\": \"hikone screen\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 190, "tokens_predicted": 34}
+{"i": 688, "output": "[{\"text\": \"jockey club\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 183, "tokens_predicted": 18}
+{"i": 689, "output": "[{\"text\": \"stage fright\", \"type\": \"Symptom\"}]", "tokens_evaluated": 164, "tokens_predicted": 17}
+{"i": 690, "output": "[{\"text\": \"canadian golf hall of fame\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 177, "tokens_predicted": 21}
+{"i": 691, "output": "[{\"text\": \"ga\\u00e9tan vestris\", \"type\": \"Artist\"}]", "tokens_evaluated": 175, "tokens_predicted": 23}
+{"i": 692, "output": "[{\"text\": \"steam rocket\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 185, "tokens_predicted": 16}
+{"i": 693, "output": "[{\"text\": \"mickey redmond\", \"type\": \"Athlete\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 694, "output": "[{\"text\": \"stationary engines\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 190, "tokens_predicted": 17}
+{"i": 695, "output": "[{\"text\": \"de donde vengo yo\", \"type\": \"MusicalWork\"}, {\"text\": \"chocquibtown\", \"type\": \"Artist\"}]", "tokens_evaluated": 167, "tokens_predicted": 37}
+{"i": 696, "output": "[{\"text\": \"edward meyrick\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 173, "tokens_predicted": 20}
+{"i": 697, "output": "[{\"text\": \"tachyphylaxis\", \"type\": \"Symptom\"}, {\"text\": \"tolerance\", \"type\": \"Symptom\"}]", "tokens_evaluated": 175, "tokens_predicted": 36}
+{"i": 698, "output": "[{\"text\": \"st\\u00e9phane houdet\", \"type\": \"Athlete\"}, {\"text\": \"shingo kunieda\", \"type\": \"Athlete\"}, {\"text\": \"robin ammerlaan\", \"type\": \"Athlete\"}, {\"text\": \"stefan olsson\", \"type\": \"Athlete\"}]", "tokens_evaluated": 200, "tokens_predicted": 78}
+{"i": 699, "output": "[{\"text\": \"german\", \"type\": \"HumanSettlement\"}, {\"text\": \"u-17\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 170, "tokens_predicted": 33}
+{"i": 700, "output": "[{\"text\": \"queen 's park station\", \"type\": \"Station\"}, {\"text\": \"toronto subway\", \"type\": \"ORG\"}]", "tokens_evaluated": 173, "tokens_predicted": 33}
+{"i": 701, "output": "[{\"text\": \"chevron corporation\", \"type\": \"ORG\"}, {\"text\": \"exxonmobil\", \"type\": \"ORG\"}, {\"text\": \"koch industries\", \"type\": \"ORG\"}, {\"text\": \"marathon petroleum\", \"type\": \"ORG\"}, {\"text\": \"valero energy\", \"type\": \"ORG\"}]", "tokens_evaluated": 179, "tokens_predicted": 74}
+{"i": 702, "output": "[{\"text\": \"beechcraft 18\", \"type\": \"Vehicle\"}, {\"text\": \"convair 400\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 184, "tokens_predicted": 37}
+{"i": 703, "output": "[{\"text\": \"caramel\", \"type\": \"Food\"}]", "tokens_evaluated": 166, "tokens_predicted": 16}
+{"i": 704, "output": "[{\"text\": \"henry vaughan\", \"type\": \"Artist\"}, {\"text\": \"george herbert\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 34}
+{"i": 705, "output": "[{\"text\": \"ferrari\", \"type\": \"CarManufacturer\"}, {\"text\": \"fiat\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 174, "tokens_predicted": 32}
+{"i": 706, "output": "[{\"text\": \"fanny gates\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 707, "output": "[{\"text\": \"jim peterik\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 18}
+{"i": 708, "output": "[{\"text\": \"john baker saunders\", \"type\": \"Artist\"}, {\"text\": \"mad season\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 175, "tokens_predicted": 33}
+{"i": 709, "output": "[{\"text\": \"thales leites\", \"type\": \"Athlete\"}, {\"text\": \"jesse taylor\", \"type\": \"Athlete\"}]", "tokens_evaluated": 177, "tokens_predicted": 35}
+{"i": 710, "output": "[{\"text\": \"joseph stalin\", \"type\": \"Politician\"}]", "tokens_evaluated": 185, "tokens_predicted": 20}
+{"i": 711, "output": "[{\"text\": \"cbs\", \"type\": \"ORG\"}, {\"text\": \"jim nantz\", \"type\": \"Athlete\"}]", "tokens_evaluated": 175, "tokens_predicted": 32}
+{"i": 712, "output": "[{\"text\": \"edoardo sanguineti\", \"type\": \"Artist\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 713, "output": "[{\"text\": \"wvu coliseum\", \"type\": \"Facility\"}, {\"text\": \"morgantown , west virginia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 178, "tokens_predicted": 40}
+{"i": 714, "output": "[{\"text\": \"muhammad\", \"type\": \"OtherPER\"}, {\"text\": \"ta if\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 174, "tokens_predicted": 32}
+{"i": 715, "output": "[{\"text\": \"novolipetsk metallurgical combine\", \"type\": \"ORG\"}]", "tokens_evaluated": 178, "tokens_predicted": 21}
+{"i": 716, "output": "[{\"text\": \"finnair\", \"type\": \"ORG\"}, {\"text\": \"norwegian air shuttle\", \"type\": \"ORG\"}, {\"text\": \"helsinki airport\", \"type\": \"Facility\"}, {\"text\": \"oulu airport\", \"type\": \"Facility\"}]", "tokens_evaluated": 180, "tokens_predicted": 62}
+{"i": 717, "output": "[{\"text\": \"william john fitzpatrick\", \"type\": \"OtherPER\"}, {\"text\": \"dictionary of national biography\", \"type\": \"WrittenWork\"}, {\"text\": \"o connor\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 187, "tokens_predicted": 52}
+{"i": 718, "output": "[{\"text\": \"forza horizon 3\", \"type\": \"Software\"}]", "tokens_evaluated": 175, "tokens_predicted": 19}
+{"i": 719, "output": "[{\"text\": \"rice wine\", \"type\": \"Drink\"}]", "tokens_evaluated": 177, "tokens_predicted": 16}
+{"i": 720, "output": "[{\"text\": \"karsten solheim\", \"type\": \"OtherPER\"}, {\"text\": \"ping\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 31}
+{"i": 721, "output": "[{\"text\": \"english electric\", \"type\": \"ORG\"}, {\"text\": \"vulcan foundry\", \"type\": \"Facility\"}, {\"text\": \"newton-le-willows\", \"type\": \"HumanSettlement\"}, {\"text\": \"robert stephenson and hawthorns\", \"type\": \"ORG\"}, {\"text\": \"darlington\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 188, "tokens_predicted": 88}
+{"i": 722, "output": "[{\"text\": \"ark royal s\", \"type\": \"Vehicle\"}, {\"text\": \"fleet air arm museum\", \"type\": \"Facility\"}, {\"text\": \"yeovilton\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 186, "tokens_predicted": 49}
+{"i": 723, "output": "[{\"text\": \"pakistan national cricket team\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 180, "tokens_predicted": 20}
+{"i": 724, "output": "[{\"text\": \"justin bieber\", \"type\": \"Artist\"}]", "tokens_evaluated": 168, "tokens_predicted": 18}
+{"i": 725, "output": "[{\"text\": \"oliver nelson\", \"type\": \"Artist\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 726, "output": "[{\"text\": \"anne dudley\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 18}
+{"i": 727, "output": "[{\"text\": \"hawken\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 728, "output": "[{\"text\": \"oscilloscope\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 180, "tokens_predicted": 19}
+{"i": 729, "output": "[{\"text\": \"cleveland browns\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 170, "tokens_predicted": 19}
+{"i": 730, "output": "[{\"text\": \"petticoats\", \"type\": \"Clothing\"}]", "tokens_evaluated": 169, "tokens_predicted": 19}
+{"i": 731, "output": "[{\"text\": \"ketchikan international airport\", \"type\": \"Facility\"}]", "tokens_evaluated": 178, "tokens_predicted": 20}
+{"i": 732, "output": "[{\"text\": \"the man from tallahassee\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 21}
+{"i": 733, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 20}
+{"i": 734, "output": "[{\"text\": \"on the waterfront\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 735, "output": "[{\"text\": \"w. b. yeats\", \"type\": \"Artist\"}, {\"text\": \"irish\", \"type\": \"HumanSettlement\"}, {\"text\": \"united kingdom\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 172, "tokens_predicted": 51}
+{"i": 736, "output": "[{\"text\": \"democrats\", \"type\": \"ORG\"}, {\"text\": \"republicans\", \"type\": \"ORG\"}]", "tokens_evaluated": 185, "tokens_predicted": 30}
+{"i": 737, "output": "[{\"text\": \"fatimah hashim\", \"type\": \"Artist\"}]", "tokens_evaluated": 194, "tokens_predicted": 19}
+{"i": 738, "output": "[{\"text\": \"angina\", \"type\": \"Symptom\"}]", "tokens_evaluated": 180, "tokens_predicted": 17}
+{"i": 739, "output": "[{\"text\": \"purina one\", \"type\": \"Food\"}]", "tokens_evaluated": 166, "tokens_predicted": 17}
+{"i": 740, "output": "[{\"text\": \"steinway piano\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 741, "output": "[{\"text\": \"pax forlag\", \"type\": \"ORG\"}]", "tokens_evaluated": 187, "tokens_predicted": 18}
+{"i": 742, "output": "[{\"text\": \"kilkenny\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 185, "tokens_predicted": 18}
+{"i": 743, "output": "[{\"text\": \"barn church\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 18}
+{"i": 744, "output": "[{\"text\": \"d\\u00e9senvant\\u00e9e\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 184, "tokens_predicted": 31}
+{"i": 745, "output": "[{\"text\": \"the starlost\", \"type\": \"VisualWork\"}, {\"text\": \"canada / us\", \"type\": \"ORG\"}]", "tokens_evaluated": 176, "tokens_predicted": 33}
+{"i": 746, "output": "[{\"text\": \"fly-by-wire\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 176, "tokens_predicted": 20}
+{"i": 747, "output": "[{\"text\": \"u.d.o.\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 168, "tokens_predicted": 19}
+{"i": 748, "output": "[{\"text\": \"william foulke\", \"type\": \"Athlete\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 749, "output": "[{\"text\": \"western france\", \"type\": \"HumanSettlement\"}, {\"text\": \"north coast\", \"type\": \"OtherLOC\"}]", "tokens_evaluated": 184, "tokens_predicted": 32}
+{"i": 750, "output": "[{\"text\": \"hall & oates\", \"type\": \"MusicalGRP\"}, {\"text\": \"two rooms\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 178, "tokens_predicted": 35}
+{"i": 751, "output": "[{\"text\": \"amader shomoy\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 752, "output": "[{\"text\": \"peter thiel\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 178, "tokens_predicted": 19}
+{"i": 753, "output": "[{\"text\": \"trace bundy\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 17}
+{"i": 754, "output": "[{\"text\": \"massachusetts senate\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 17}
+{"i": 755, "output": "[{\"text\": \"wes anderson\", \"type\": \"Artist\"}, {\"text\": \"the grand budapest hotel\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 172, "tokens_predicted": 35}
+{"i": 756, "output": "[{\"text\": \"kozhikode\", \"type\": \"HumanSettlement\"}, {\"text\": \"bangalore\", \"type\": \"HumanSettlement\"}, {\"text\": \"canada\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 175, "tokens_predicted": 50}
+{"i": 757, "output": "[{\"text\": \"handscrolls\", \"type\": \"ArtWork\"}]", "tokens_evaluated": 171, "tokens_predicted": 18}
+{"i": 758, "output": "[{\"text\": \"tower\", \"type\": \"Facility\"}]", "tokens_evaluated": 183, "tokens_predicted": 16}
+{"i": 759, "output": "[{\"text\": \"missing persons\", \"type\": \"MusicalGRP\"}, {\"text\": \"dale bozzio\", \"type\": \"Artist\"}, {\"text\": \"terry bozzio\", \"type\": \"Artist\"}, {\"text\": \"warren cuccurullo\", \"type\": \"Artist\"}, {\"text\": \"patrick o'hearn\", \"type\": \"Artist\"}]", "tokens_evaluated": 191, "tokens_predicted": 82}
+{"i": 760, "output": "[{\"text\": \"caguas\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 180, "tokens_predicted": 19}
+{"i": 761, "output": "[{\"text\": \"arati prabhakar\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 169, "tokens_predicted": 21}
+{"i": 762, "output": "[{\"text\": \"julien mertine\", \"type\": \"Athlete\"}]", "tokens_evaluated": 177, "tokens_predicted": 21}
+{"i": 763, "output": "[{\"text\": \"maxim\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 167, "tokens_predicted": 17}
+{"i": 764, "output": "[{\"text\": \"bill belichick\", \"type\": \"Athlete\"}, {\"text\": \"cleveland browns\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 191, "tokens_predicted": 34}
+{"i": 765, "output": "[{\"text\": \"cakes\", \"type\": \"Food\"}, {\"text\": \"ice cream\", \"type\": \"Food\"}]", "tokens_evaluated": 189, "tokens_predicted": 28}
+{"i": 766, "output": "[{\"text\": \"indian national congress\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 767, "output": "[{\"text\": \"facebook\", \"type\": \"ORG\"}, {\"text\": \"google\", \"type\": \"ORG\"}]", "tokens_evaluated": 178, "tokens_predicted": 27}
+{"i": 768, "output": "[{\"text\": \"pei wei asian diner\", \"type\": \"Food\"}, {\"text\": \"steak 'n shake\", \"type\": \"Food\"}, {\"text\": \"einstein bros. bagels\", \"type\": \"Food\"}]", "tokens_evaluated": 186, "tokens_predicted": 52}
+{"i": 769, "output": "[{\"text\": \"rose dugdale\", \"type\": \"OtherPER\"}, {\"text\": \"provisional irish republican army\", \"type\": \"ORG\"}]", "tokens_evaluated": 172, "tokens_predicted": 36}
+{"i": 770, "output": "[{\"text\": \"profoto\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 16}
+{"i": 771, "output": "[{\"text\": \"pinnate\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 181, "tokens_predicted": 20}
+{"i": 772, "output": "[{\"text\": \"tin oo\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 181, "tokens_predicted": 17}
+{"i": 773, "output": "[{\"text\": \"jamie whincup\", \"type\": \"Athlete\"}]", "tokens_evaluated": 182, "tokens_predicted": 20}
+{"i": 774, "output": "[{\"text\": \"yoga\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 177, "tokens_predicted": 18}
+{"i": 775, "output": "[{\"text\": \"caesar ii\", \"type\": \"Software\"}]", "tokens_evaluated": 190, "tokens_predicted": 17}
+{"i": 776, "output": "[{\"text\": \"beverly lowry\", \"type\": \"Artist\"}, {\"text\": \"who killed these girls ?\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 183, "tokens_predicted": 35}
+{"i": 777, "output": "[{\"text\": \"il re pastore\", \"type\": \"MusicalWork\"}, {\"text\": \"pietro metastasio\", \"type\": \"Artist\"}]", "tokens_evaluated": 179, "tokens_predicted": 35}
+{"i": 778, "output": "[{\"text\": \"eugenius birch\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 20}
+{"i": 779, "output": "[{\"text\": \"hiv\", \"type\": \"Disease\"}]", "tokens_evaluated": 168, "tokens_predicted": 17}
+{"i": 780, "output": "[{\"text\": \"alliance of independent social democrats\", \"type\": \"ORG\"}]", "tokens_evaluated": 193, "tokens_predicted": 21}
+{"i": 781, "output": "[{\"text\": \"in the wee small hours of the morning\", \"type\": \"MusicalWork\"}, {\"text\": \"bob hilliard\", \"type\": \"Artist\"}, {\"text\": \"david mann\", \"type\": \"Artist\"}]", "tokens_evaluated": 179, "tokens_predicted": 52}
+{"i": 782, "output": "[{\"text\": \"pokerstars\", \"type\": \"ORG\"}, {\"text\": \"tom mcevoy\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 176, "tokens_predicted": 33}
+{"i": 783, "output": "[{\"text\": \"mount vernon , new york\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 168, "tokens_predicted": 22}
+{"i": 784, "output": "[{\"text\": \"burbank , california\", \"type\": \"HumanSettlement\"}, {\"text\": \"emphysema\", \"type\": \"Disease\"}]", "tokens_evaluated": 174, "tokens_predicted": 36}
+{"i": 785, "output": "[{\"text\": \"alexey diakonoff\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 175, "tokens_predicted": 21}
+{"i": 786, "output": "[{\"text\": \"spain\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 180, "tokens_predicted": 18}
+{"i": 787, "output": "[{\"text\": \"beignet\", \"type\": \"Food\"}]", "tokens_evaluated": 175, "tokens_predicted": 16}
+{"i": 788, "output": "[{\"text\": \"debtors' prison\", \"type\": \"Facility\"}]", "tokens_evaluated": 167, "tokens_predicted": 20}
+{"i": 789, "output": "[{\"text\": \"liqueurs\", \"type\": \"Drink\"}]", "tokens_evaluated": 171, "tokens_predicted": 16}
+{"i": 790, "output": "[{\"text\": \"panhard\", \"type\": \"CarManufacturer\"}]", "tokens_evaluated": 170, "tokens_predicted": 17}
+{"i": 791, "output": "[{\"text\": \"hans christian andersen\", \"type\": \"Artist\"}, {\"text\": \"the snow queen\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 177, "tokens_predicted": 34}
+{"i": 792, "output": "[{\"text\": \"rash\", \"type\": \"Symptom\"}]", "tokens_evaluated": 179, "tokens_predicted": 17}
+{"i": 793, "output": "[{\"text\": \"five easy pieces\", \"type\": \"VisualWork\"}, {\"text\": \"karen black\", \"type\": \"Artist\"}]", "tokens_evaluated": 182, "tokens_predicted": 32}
+{"i": 794, "output": "[{\"text\": \"schizophrenia\", \"type\": \"Disease\"}, {\"text\": \"psychosis\", \"type\": \"Symptom\"}, {\"text\": \"parkinson 's disease\", \"type\": \"Disease\"}]", "tokens_evaluated": 182, "tokens_predicted": 49}
+{"i": 795, "output": "[{\"text\": \"neural networks\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 181, "tokens_predicted": 20}
+{"i": 796, "output": "[{\"text\": \"ku klux klan\", \"type\": \"ORG\"}]", "tokens_evaluated": 171, "tokens_predicted": 19}
+{"i": 797, "output": "[{\"text\": \"barry manilow\", \"type\": \"Artist\"}, {\"text\": \"copacabana\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 177, "tokens_predicted": 36}
+{"i": 798, "output": "[{\"text\": \"m. s. viswanathan\", \"type\": \"Artist\"}, {\"text\": \"poovachal khader\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 38}
+{"i": 799, "output": "[{\"text\": \"buick 6\", \"type\": \"Vehicle\"}, {\"text\": \"bob dylan\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 32}
+{"i": 800, "output": "[{\"text\": \"hull\", \"type\": \"HumanSettlement\"}, {\"text\": \"bbc philharmonic\", \"type\": \"MusicalGRP\"}]", "tokens_evaluated": 167, "tokens_predicted": 35}
+{"i": 801, "output": "[{\"text\": \"todd cooley\", \"type\": \"Athlete\"}]", "tokens_evaluated": 170, "tokens_predicted": 19}
+{"i": 802, "output": "[{\"text\": \"brand echh\", \"type\": \"OtherPROD\"}, {\"text\": \"stan lee\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 32}
+{"i": 803, "output": "[{\"text\": \"sweden\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 192, "tokens_predicted": 18}
+{"i": 804, "output": "[{\"text\": \"diamond fund permanent exposition\", \"type\": \"Facility\"}]", "tokens_evaluated": 175, "tokens_predicted": 19}
+{"i": 805, "output": "[{\"text\": \"vanderbilt university\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 169, "tokens_predicted": 19}
+{"i": 806, "output": "[{\"text\": \"pesticides\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 175, "tokens_predicted": 19}
+{"i": 807, "output": "[{\"text\": \"progressive conservative\", \"type\": \"ORG\"}, {\"text\": \"gilbert chartrand\", \"type\": \"Politician\"}]", "tokens_evaluated": 169, "tokens_predicted": 33}
+{"i": 808, "output": "[{\"text\": \"jon stewart\", \"type\": \"Artist\"}, {\"text\": \"the daily show\", \"type\": \"VisualWork\"}, {\"text\": \"moveon . org\", \"type\": \"ORG\"}]", "tokens_evaluated": 180, "tokens_predicted": 47}
+{"i": 809, "output": "[{\"text\": \"lukoil\", \"type\": \"ORG\"}, {\"text\": \"vagit alekperov\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 187, "tokens_predicted": 35}
+{"i": 810, "output": "[{\"text\": \"patrick nielsen\", \"type\": \"Artist\"}, {\"text\": \"hayden teresa nielsen\", \"type\": \"Artist\"}, {\"text\": \"hayden p. c. hodgell\", \"type\": \"Artist\"}, {\"text\": \"larry niven\", \"type\": \"Artist\"}, {\"text\": \"john sladek\", \"type\": \"Artist\"}]", "tokens_evaluated": 187, "tokens_predicted": 84}
+{"i": 811, "output": "[{\"text\": \"david cameron\", \"type\": \"Politician\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 812, "output": "[{\"text\": \"wilan\\u00f3w palace\", \"type\": \"Facility\"}]", "tokens_evaluated": 185, "tokens_predicted": 24}
+{"i": 813, "output": "[{\"text\": \"endoneurium\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 179, "tokens_predicted": 21}
+{"i": 814, "output": "[{\"text\": \"joe mcdonagh\", \"type\": \"Athlete\"}]", "tokens_evaluated": 168, "tokens_predicted": 21}
+{"i": 815, "output": "[{\"text\": \"dreamworks\", \"type\": \"ORG\"}, {\"text\": \"antz\", \"type\": \"VisualWork\"}, {\"text\": \"pixar\", \"type\": \"ORG\"}, {\"text\": \"a bug 's life\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 184, "tokens_predicted": 59}
+{"i": 816, "output": "[{\"text\": \"itunes\", \"type\": \"ORG\"}]", "tokens_evaluated": 169, "tokens_predicted": 15}
+{"i": 817, "output": "[{\"text\": \"decebalus\", \"type\": \"OtherPER\"}, {\"text\": \"dacia\", \"type\": \"HumanSettlement\"}, {\"text\": \"romans\", \"type\": \"ORG\"}]", "tokens_evaluated": 176, "tokens_predicted": 47}
+{"i": 818, "output": "[{\"text\": \"prince william , duke of cumberland\", \"type\": \"OtherPER\"}, {\"text\": \"cavendish square\", \"type\": \"Facility\"}, {\"text\": \"london\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 198, "tokens_predicted": 56}
+{"i": 819, "output": "[{\"text\": \"soundarya rajnikanth\", \"type\": \"Artist\"}, {\"text\": \"velaiilla pattadhari 2\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 189, "tokens_predicted": 39}
+{"i": 820, "output": "[{\"text\": \"alstom\", \"type\": \"ORG\"}]", "tokens_evaluated": 179, "tokens_predicted": 17}
+{"i": 821, "output": "[{\"text\": \"r\\u00f1zena maturov\\u00e1\", \"type\": \"Artist\"}]", "tokens_evaluated": 173, "tokens_predicted": 30}
+{"i": 822, "output": "[{\"text\": \"shinola\", \"type\": \"PrivateCorp\"}]", "tokens_evaluated": 175, "tokens_predicted": 18}
+{"i": 823, "output": "[{\"text\": \"wanamaker organ\", \"type\": \"MusicalWork\"}, {\"text\": \"philadelphia\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 183, "tokens_predicted": 35}
+{"i": 824, "output": "[{\"text\": \"felix iii\", \"type\": \"OtherPER\"}, {\"text\": \"gregory i\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 203, "tokens_predicted": 33}
+{"i": 825, "output": "[{\"text\": \"a. o. l. atkin\", \"type\": \"OtherPER\"}, {\"text\": \"noam elkies\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 176, "tokens_predicted": 39}
+{"i": 826, "output": "[{\"text\": \"sir thomas lestrange\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 176, "tokens_predicted": 22}
+{"i": 827, "output": "[{\"text\": \"chikuhei nakajima\", \"type\": \"OtherPER\"}, {\"text\": \"nakajima aircraft company\", \"type\": \"ORG\"}]", "tokens_evaluated": 181, "tokens_predicted": 37}
+{"i": 828, "output": "[{\"text\": \"san francisco\", \"type\": \"HumanSettlement\"}]", "tokens_evaluated": 176, "tokens_predicted": 19}
+{"i": 829, "output": "[{\"text\": \"bathers with a turtle\", \"type\": \"ArtWork\"}, {\"text\": \"henri matisse\", \"type\": \"Artist\"}]", "tokens_evaluated": 178, "tokens_predicted": 36}
+{"i": 830, "output": "[{\"text\": \"hope powell\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 178, "tokens_predicted": 18}
+{"i": 831, "output": "[{\"text\": \"herv\\u00e9 de toulgo\\u00ebt\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 177, "tokens_predicted": 31}
+{"i": 832, "output": "[{\"text\": \"coca-cola\", \"type\": \"Drink\"}, {\"text\": \"fanta\", \"type\": \"Drink\"}]", "tokens_evaluated": 175, "tokens_predicted": 31}
+{"i": 833, "output": "[{\"text\": \"epiphanius of salamis\", \"type\": \"Artist\"}, {\"text\": \"cyprus\", \"type\": \"HumanSettlement\"}, {\"text\": \"origen\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 50}
+{"i": 834, "output": "[{\"text\": \"thomas kuhn\", \"type\": \"Scientist\"}, {\"text\": \"paul feyerabend\", \"type\": \"Scientist\"}]", "tokens_evaluated": 194, "tokens_predicted": 37}
+{"i": 835, "output": "[{\"text\": \"ayahuasca\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 172, "tokens_predicted": 20}
+{"i": 836, "output": "[{\"text\": \"liniments\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 169, "tokens_predicted": 19}
+{"i": 837, "output": "[{\"text\": \"dime novels\", \"type\": \"WrittenWork\"}]", "tokens_evaluated": 166, "tokens_predicted": 18}
+{"i": 838, "output": "[{\"text\": \"mg xpower sv\", \"type\": \"Vehicle\"}]", "tokens_evaluated": 177, "tokens_predicted": 18}
+{"i": 839, "output": "[{\"text\": \"aitor hern\\u00e1ndez\", \"type\": \"Athlete\"}]", "tokens_evaluated": 185, "tokens_predicted": 25}
+{"i": 840, "output": "[{\"text\": \"london boulevard\", \"type\": \"VisualWork\"}, {\"text\": \"colin farrell\", \"type\": \"Artist\"}, {\"text\": \"ray winstone\", \"type\": \"Artist\"}, {\"text\": \"keira knightley\", \"type\": \"Artist\"}]", "tokens_evaluated": 187, "tokens_predicted": 63}
+{"i": 841, "output": "[{\"text\": \"lady jane grey\", \"type\": \"OtherPER\"}, {\"text\": \"paul delaroche\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 35}
+{"i": 842, "output": "[{\"text\": \"roxy music\", \"type\": \"MusicalGRP\"}, {\"text\": \"virginia plain\", \"type\": \"MusicalWork\"}, {\"text\": \"love is the drug\", \"type\": \"MusicalWork\"}, {\"text\": \"do the strand\", \"type\": \"MusicalWork\"}, {\"text\": \"jealous guy\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 183, "tokens_predicted": 85}
+{"i": 843, "output": "[{\"text\": \"little bad girl\", \"type\": \"MusicalWork\"}, {\"text\": \"sweat\", \"type\": \"MusicalWork\"}, {\"text\": \"where them girls at\", \"type\": \"MusicalWork\"}, {\"text\": \"who 's that chick ?\", \"type\": \"MusicalWork\"}, {\"text\": \"without you\", \"type\": \"MusicalWork\"}]", "tokens_evaluated": 173, "tokens_predicted": 85}
+{"i": 844, "output": "[{\"text\": \"billy corgan\", \"type\": \"Artist\"}, {\"text\": \"the seeds\", \"type\": \"MusicalGRP\"}, {\"text\": \"sky saxon\", \"type\": \"Artist\"}]", "tokens_evaluated": 185, "tokens_predicted": 47}
+{"i": 845, "output": "[{\"text\": \"anastasia myskina\", \"type\": \"Athlete\"}, {\"text\": \"elena likhovtseva\", \"type\": \"Athlete\"}, {\"text\": \"russian\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 191, "tokens_predicted": 55}
+{"i": 846, "output": "[{\"text\": \"new yorker\", \"type\": \"WrittenWork\"}, {\"text\": \"howard moss\", \"type\": \"Artist\"}]", "tokens_evaluated": 176, "tokens_predicted": 32}
+{"i": 847, "output": "[{\"text\": \"rossi\", \"type\": \"Athlete\"}, {\"text\": \"biaggi\", \"type\": \"Athlete\"}, {\"text\": \"sete\", \"type\": \"Athlete\"}, {\"text\": \"gibernau\", \"type\": \"Athlete\"}]", "tokens_evaluated": 185, "tokens_predicted": 60}
+{"i": 848, "output": "[{\"text\": \"apps\", \"type\": \"Software\"}]", "tokens_evaluated": 165, "tokens_predicted": 15}
+{"i": 849, "output": "[{\"text\": \"atari 8-bit family\", \"type\": \"OtherPROD\"}]", "tokens_evaluated": 187, "tokens_predicted": 22}
+{"i": 850, "output": "[{\"text\": \"child and adolescent mental health services\", \"type\": \"ORG\"}]", "tokens_evaluated": 189, "tokens_predicted": 20}
+{"i": 851, "output": "[{\"text\": \"s\\u00e9bastien ogier\", \"type\": \"Athlete\"}]", "tokens_evaluated": 179, "tokens_predicted": 25}
+{"i": 852, "output": "[{\"text\": \"athol fugard\", \"type\": \"Artist\"}]", "tokens_evaluated": 172, "tokens_predicted": 18}
+{"i": 853, "output": "[{\"text\": \"johan christian fabricius\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 173, "tokens_predicted": 20}
+{"i": 854, "output": "[{\"text\": \"samuel tudor\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 172, "tokens_predicted": 19}
+{"i": 855, "output": "[{\"text\": \"master and commander : the far side of the world\", \"type\": \"VisualWork\"}]", "tokens_evaluated": 174, "tokens_predicted": 25}
+{"i": 856, "output": "[{\"text\": \"national register of historic places\", \"type\": \"Facility\"}]", "tokens_evaluated": 183, "tokens_predicted": 20}
+{"i": 857, "output": "[{\"text\": \"rakim allen\", \"type\": \"Artist\"}]", "tokens_evaluated": 166, "tokens_predicted": 18}
+{"i": 858, "output": "[{\"text\": \"geoffrey\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 191, "tokens_predicted": 18}
+{"i": 859, "output": "[{\"text\": \"fresh seed\", \"type\": \"Food\"}]", "tokens_evaluated": 174, "tokens_predicted": 16}
+{"i": 860, "output": "[{\"text\": \"sheryl sandberg\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 179, "tokens_predicted": 19}
+{"i": 861, "output": "[{\"text\": \"tory lane\", \"type\": \"Artist\"}]", "tokens_evaluated": 181, "tokens_predicted": 17}
+{"i": 862, "output": "[{\"text\": \"sessile\", \"type\": \"AnatomicalStructure\"}, {\"text\": \"pungent\", \"type\": \"Symptom\"}]", "tokens_evaluated": 186, "tokens_predicted": 34}
+{"i": 863, "output": "[{\"text\": \"primo\\u017c rogli\\u0107\", \"type\": \"Athlete\"}, {\"text\": \"slovenia\", \"type\": \"SportsGRP\"}]", "tokens_evaluated": 172, "tokens_predicted": 45}
+{"i": 864, "output": "[{\"text\": \"fbi\", \"type\": \"ORG\"}]", "tokens_evaluated": 183, "tokens_predicted": 16}
+{"i": 865, "output": "[{\"text\": \"indian everest expedition\", \"type\": \"ORG\"}]", "tokens_evaluated": 184, "tokens_predicted": 19}
+{"i": 866, "output": "[{\"text\": \"hormone\", \"type\": \"Medication/Vaccine\"}]", "tokens_evaluated": 168, "tokens_predicted": 20}
+{"i": 867, "output": "[{\"text\": \"orbicularis oculi\", \"type\": \"AnatomicalStructure\"}]", "tokens_evaluated": 187, "tokens_predicted": 23}
+{"i": 868, "output": "[{\"text\": \"bari weiss\", \"type\": \"OtherPER\"}]", "tokens_evaluated": 173, "tokens_predicted": 19}
+{"i": 869, "output": "[{\"text\": \"emil staiger\", \"type\": \"Artist\"}, {\"text\": \"gaston bachelard\", \"type\": \"Artist\"}, {\"text\": \"j. hillis miller\", \"type\": \"Artist\"}]", "tokens_evaluated": 183, "tokens_predicted": 51}
+{"i": 870, "output": "[{\"text\": \"fitness\", \"type\": \"Food\"}]", "tokens_evaluated": 168, "tokens_predicted": 15}

@@ -1,0 +1,34 @@
+{
+ "f1": 0.602,
+ "metric": "exact_match",
+ "per_class": {
+  "exact_match": 0.602,
+  "em_reminder": 0.496,
+  "em_weather": 0.708,
+  "n_reminder": 500,
+  "n_weather": 500,
+  "em_pooled": 0.602,
+  "format_valid": 0.997
+ },
+ "format_valid": 0.997,
+ "ngl": 99,
+ "started": "17:21:08",
+ "finished": "00:30:23",
+ "run_seconds": 25739,
+ "prompt_tokens_max": 922,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "topv2",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-topv2-model-q8_0.gguf",
+ "n": 1000,
+ "sample": "full eval set",
+ "headline_metric": null
+}

@@ -1,0 +1,27 @@
+{
+ "f1": 0.8090614886731392,
+ "metric": "minority_f1",
+ "per_class": {
+  "ham": 0.9651094027202839,
+  "spam": 0.8090614886731392,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "started": "17:18:22",
+ "finished": "17:32:46",
+ "run_seconds": 864,
+ "backend": "cpu",
+ "max_new": 50,
+ "mnn_quant": "model-mnn-q4",
+ "winner": "Qwen/Qwen3-1.7B@Q4_K_M",
+ "manifest_gguf_score": 0.9609375,
+ "task": "sms_spam",
+ "cell": "cpu",
+ "engine": "MNN 3.6.1 (a8ec497, head)",
+ "mnn_ref": "head",
+ "n": 1000,
+ "n_prompts": 1000,
+ "gen_tokens_max": 2,
+ "hit_max_new": 0,
+ "headline_metric": null
+}
