@@ -1,0 +1,3697 @@
+{
+ "scenario": "m07",
+ "scenario_def": {
+  "title": "Fig. 9a / M07: BC5CDR NER on a OnePlus 8 Pro, 'Paper-alert abstract index' (overnight job)",
+  "profile": "oneplus8pro",
+  "run": "slm-ner-bc5cdr-m07-op8pro-l40s-42809109",
+  "model": "Qwen3.5-0.8B, LoRA-merged, MNN 4-bit HQQ block 32, 8-bit lm_head (span F1 0.811)",
+  "hf_repo": "evanlyhf/MobileAIFactory-BC5CDR-NER-Qwen3.5-0.8B-MNN-4bit-OnePlus8Pro",
+  "cluster_artifact": "artifacts/mnn/Qwen_Qwen3.5-0.8B/1d0d381b8a74/model-mnn-q4",
+  "device_name": "m07-qwen3.5-0.8b-mnn-q4",
+  "backend": "cpu",
+  "threads": 4,
+  "limits": {
+   "max_peak_memory_mb": 5800.0,
+   "min_prefill_tps": 2.96,
+   "min_decode_tps": 5.0,
+   "max_energy_j": 15.66
+  },
+  "latency": {
+   "max_ttft_s": 10.8,
+   "max_e2e_s": 21.6
+  },
+  "requirement_request": {
+   "prompt_tokens": 32,
+   "answer_tokens": 45,
+   "cached_prefix_tokens": 40
+  },
+  "profile_values": {
+   "peak_memory_mb": 550,
+   "prefill_tps": 167,
+   "decode_tps": 45.9,
+   "energy_j": 7.04,
+   "source": "SCENARIOS.md M07, Qwen3.5-0.8B Q4 MNN CPU row (MNN default 4-bit export, 256-token prompt + 256-token answer, energy for 32 + 45 tokens)"
+  }
+ },
+ "started": "2026-11-26T13:47:01.161040",
+ "device": {
+  "serial": "wireless-adb",
+  "manufacturer": "OnePlus",
+  "model": "IN2025",
+  "device": "OnePlus8Pro",
+  "soc": "SM8250",
+  "platform": "kona",
+  "android": "13",
+  "sdk": "33",
+  "build": "OnePlus/OnePlus8Pro/OnePlus8Pro:13/RKQ1.211119.001/Q.204faf2-2-7cfdc8:user/release-keys",
+  "mem_total_kb": 11789760,
+  "cpu_clusters": {
+   "policy0": {
+    "max_khz": 1804800,
+    "cpus": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   "policy4": {
+    "max_khz": 2419200,
+    "cpus": [
+     4,
+     5,
+     6
+    ]
+   },
+   "policy7": {
+    "max_khz": 2841600,
+    "cpus": [
+     7
+    ]
+   }
+  },
+  "ncpu": 8
+ },
+ "profile": {
+  "id": "oneplus8pro",
+  "label": "OnePlus 8 Pro",
+  "match": {
+   "model": "^IN2025"
+  },
+  "paper_column": null,
+  "proxy_column": "xiaomi14",
+  "max_temp_c": 28.0,
+  "energy_method": "bm:current_now",
+  "screen": "panel",
+  "_energy_note": "battery sysfs is hidden from the shell and Perfetto v25 rejects BATTERY_COUNTER_VOLTAGE, so energy comes from the battery service (tools/PbBattery.java); probe IN2025_20261020_021147: load CV 1.8%, agrees with the charge counter within 2%. Run with --screen panel: with the screen asleep OxygenOS caps policy4 at 1.48 of 2.42 GHz and the idle phone is ~50% busy cycling suspend; panel off keeps the system awake, uncapped and 2% busy.",
+  "_note": "Snapdragon 865 (SM8250), 1+3+4 cores, dotprod and fp16 but no i8mm: llama.cpp must be built with -march=armv8.2-a+dotprod+fp16, not the default armv8.7a. The paper's oldest phone (Xiaomi 14, SM8650) is four SoC generations newer, so it is only a loose proxy."
+ },
+ "params": {
+  "scenario": "m07",
+  "serial": "wireless-adb",
+  "prepare": false,
+  "summarize": null,
+  "model_dir": null,
+  "answer_length": "reference",
+  "n": 300,
+  "warmup": 3,
+  "repeats": 3,
+  "backend": "cpu",
+  "threads": 4,
+  "mnn_sha": "47ccf6c6bb5b6d357cd1f9b4370cbecb6188fd34",
+  "screen": null,
+  "max_temp": null,
+  "gate_plateau": null,
+  "gate_timeout": 1800,
+  "idle_seconds": 60,
+  "post_idle_seconds": 60,
+  "rest": 15,
+  "gap_ms": 0,
+  "timeout": 10800,
+  "min_battery": 50,
+  "allow_powered": false,
+  "any_phone": false,
+  "no_controls": false,
+  "no_perfetto": false,
+  "results_dir": null
+ },
+ "model_remote": "/data/local/tmp/paper_bench/fig9/models/m07-qwen3.5-0.8b-mnn-q4",
+ "requests_remote": "/data/local/tmp/paper_bench/fig9/requests/m07_reference_300.txt",
+ "request_meta": {
+  "scenario": "m07",
+  "run": "slm-ner-bc5cdr-m07-op8pro-l40s-42809109",
+  "task": "ner_bc5cdr",
+  "base_model": "Qwen/Qwen3.5-0.8B",
+  "eval_set": {
+   "path": "logs/runs/phone_in_the_loop/slm-ner-bc5cdr-m07-op8pro-l40s-42809109/artifacts/eval_set.json",
+   "sha256": "bcf861271dd7f0ad90635a6c861435402db2b4711cd80c9c35a3fa8c3c67ee7e",
+   "rows": 1000
+  },
+  "tokenizer": {
+   "path": "logs/runs/phone_in_the_loop/slm-ner-bc5cdr-m07-op8pro-l40s-42809109/artifacts/training/Qwen_Qwen3.5-0.8B__Q4_K_M/iter15-d2/final_checkpoint/tokenizer.json",
+   "sha256": "87a7830d63fcf43bf241c3c5242e96e62dd3fdc29224ca26fed8ea333db72de4",
+   "end_of_turn": "<|im_end|>",
+   "end_of_turn_id": 248046
+  },
+  "selection": "eval rows 0..299 in stored order (measured); rows 997..999 (warm-up)",
+  "prompt_format": "training.slm_helpers._serving_prompt_prefix(task.build_prompts(row)), use_template=false",
+  "answer": "task.build_training_turn target; answer_tokens excludes the end-of-turn token",
+  "eval_max_new_tokens": 512,
+  "measured": {
+   "prompt_tokens": {
+    "n": 300,
+    "min": 50,
+    "median": 72.0,
+    "mean": 74.3,
+    "p95": 104.0,
+    "max": 164,
+    "sum": 22299
+   },
+   "answer_tokens": {
+    "n": 300,
+    "min": 1,
+    "median": 19.5,
+    "mean": 27.8,
+    "p95": 67.0,
+    "max": 184,
+    "sum": 8336
+   }
+  },
+  "warmup_rows": 3,
+  "jsonl_sha256": "6df1d6c33a57505f13b112c190283165f2ebcdbbbddf2c5dbd303a55fe71342c"
+ },
+ "n_requests": 303,
+ "answer_length": "reference",
+ "requests": [
+  {
+   "seq": 300,
+   "eval_index": 999,
+   "warmup": true,
+   "prompt_tokens": 75,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 301,
+   "eval_index": 998,
+   "warmup": true,
+   "prompt_tokens": 82,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 302,
+   "eval_index": 997,
+   "warmup": true,
+   "prompt_tokens": 67,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 0,
+   "eval_index": 0,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 1,
+   "eval_index": 1,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 55,
+   "max_new": 55
+  },
+  {
+   "seq": 2,
+   "eval_index": 2,
+   "warmup": false,
+   "prompt_tokens": 108,
+   "answer_tokens": 64,
+   "max_new": 64
+  },
+  {
+   "seq": 3,
+   "eval_index": 3,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 52,
+   "max_new": 52
+  },
+  {
+   "seq": 4,
+   "eval_index": 4,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 5,
+   "eval_index": 5,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 6,
+   "eval_index": 6,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 7,
+   "eval_index": 7,
+   "warmup": false,
+   "prompt_tokens": 62,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 8,
+   "eval_index": 8,
+   "warmup": false,
+   "prompt_tokens": 99,
+   "answer_tokens": 65,
+   "max_new": 65
+  },
+  {
+   "seq": 9,
+   "eval_index": 9,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 10,
+   "eval_index": 10,
+   "warmup": false,
+   "prompt_tokens": 113,
+   "answer_tokens": 54,
+   "max_new": 54
+  },
+  {
+   "seq": 11,
+   "eval_index": 11,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 12,
+   "eval_index": 12,
+   "warmup": false,
+   "prompt_tokens": 65,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 13,
+   "eval_index": 13,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 14,
+   "eval_index": 14,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 15,
+   "eval_index": 15,
+   "warmup": false,
+   "prompt_tokens": 78,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 16,
+   "eval_index": 16,
+   "warmup": false,
+   "prompt_tokens": 83,
+   "answer_tokens": 65,
+   "max_new": 65
+  },
+  {
+   "seq": 17,
+   "eval_index": 17,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 18,
+   "eval_index": 18,
+   "warmup": false,
+   "prompt_tokens": 96,
+   "answer_tokens": 50,
+   "max_new": 50
+  },
+  {
+   "seq": 19,
+   "eval_index": 19,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 20,
+   "eval_index": 20,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 21,
+   "eval_index": 21,
+   "warmup": false,
+   "prompt_tokens": 104,
+   "answer_tokens": 97,
+   "max_new": 97
+  },
+  {
+   "seq": 22,
+   "eval_index": 22,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 23,
+   "eval_index": 23,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 24,
+   "eval_index": 24,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 25,
+   "eval_index": 25,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 26,
+   "eval_index": 26,
+   "warmup": false,
+   "prompt_tokens": 62,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 27,
+   "eval_index": 27,
+   "warmup": false,
+   "prompt_tokens": 62,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 28,
+   "eval_index": 28,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 29,
+   "eval_index": 29,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 30,
+   "eval_index": 30,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 31,
+   "eval_index": 31,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 32,
+   "eval_index": 32,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 33,
+   "eval_index": 33,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 34,
+   "eval_index": 34,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 35,
+   "eval_index": 35,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 36,
+   "eval_index": 36,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 37,
+   "eval_index": 37,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 38,
+   "eval_index": 38,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 39,
+   "eval_index": 39,
+   "warmup": false,
+   "prompt_tokens": 85,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 40,
+   "eval_index": 40,
+   "warmup": false,
+   "prompt_tokens": 97,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 41,
+   "eval_index": 41,
+   "warmup": false,
+   "prompt_tokens": 164,
+   "answer_tokens": 184,
+   "max_new": 184
+  },
+  {
+   "seq": 42,
+   "eval_index": 42,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 43,
+   "eval_index": 43,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 44,
+   "eval_index": 44,
+   "warmup": false,
+   "prompt_tokens": 93,
+   "answer_tokens": 20,
+   "max_new": 20
+  },
+  {
+   "seq": 45,
+   "eval_index": 45,
+   "warmup": false,
+   "prompt_tokens": 87,
+   "answer_tokens": 83,
+   "max_new": 83
+  },
+  {
+   "seq": 46,
+   "eval_index": 46,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 47,
+   "eval_index": 47,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 29,
+   "max_new": 29
+  },
+  {
+   "seq": 48,
+   "eval_index": 48,
+   "warmup": false,
+   "prompt_tokens": 78,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 49,
+   "eval_index": 49,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 50,
+   "eval_index": 50,
+   "warmup": false,
+   "prompt_tokens": 53,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 51,
+   "eval_index": 51,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 52,
+   "eval_index": 52,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 44,
+   "max_new": 44
+  },
+  {
+   "seq": 53,
+   "eval_index": 53,
+   "warmup": false,
+   "prompt_tokens": 99,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 54,
+   "eval_index": 54,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 55,
+   "eval_index": 55,
+   "warmup": false,
+   "prompt_tokens": 85,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 56,
+   "eval_index": 56,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 57,
+   "eval_index": 57,
+   "warmup": false,
+   "prompt_tokens": 84,
+   "answer_tokens": 48,
+   "max_new": 48
+  },
+  {
+   "seq": 58,
+   "eval_index": 58,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 59,
+   "eval_index": 59,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 15,
+   "max_new": 15
+  },
+  {
+   "seq": 60,
+   "eval_index": 60,
+   "warmup": false,
+   "prompt_tokens": 98,
+   "answer_tokens": 61,
+   "max_new": 61
+  },
+  {
+   "seq": 61,
+   "eval_index": 61,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 62,
+   "eval_index": 62,
+   "warmup": false,
+   "prompt_tokens": 102,
+   "answer_tokens": 110,
+   "max_new": 110
+  },
+  {
+   "seq": 63,
+   "eval_index": 63,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 64,
+   "eval_index": 64,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 36,
+   "max_new": 36
+  },
+  {
+   "seq": 65,
+   "eval_index": 65,
+   "warmup": false,
+   "prompt_tokens": 95,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 66,
+   "eval_index": 66,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 67,
+   "eval_index": 67,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 68,
+   "eval_index": 68,
+   "warmup": false,
+   "prompt_tokens": 53,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 69,
+   "eval_index": 69,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 70,
+   "eval_index": 70,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 44,
+   "max_new": 44
+  },
+  {
+   "seq": 71,
+   "eval_index": 71,
+   "warmup": false,
+   "prompt_tokens": 83,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 72,
+   "eval_index": 72,
+   "warmup": false,
+   "prompt_tokens": 91,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 73,
+   "eval_index": 73,
+   "warmup": false,
+   "prompt_tokens": 86,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 74,
+   "eval_index": 74,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 75,
+   "eval_index": 75,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 76,
+   "eval_index": 76,
+   "warmup": false,
+   "prompt_tokens": 100,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 77,
+   "eval_index": 77,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 46,
+   "max_new": 46
+  },
+  {
+   "seq": 78,
+   "eval_index": 78,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 79,
+   "eval_index": 79,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 80,
+   "eval_index": 80,
+   "warmup": false,
+   "prompt_tokens": 52,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 81,
+   "eval_index": 81,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 54,
+   "max_new": 54
+  },
+  {
+   "seq": 82,
+   "eval_index": 82,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 83,
+   "eval_index": 83,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 84,
+   "eval_index": 84,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 85,
+   "eval_index": 85,
+   "warmup": false,
+   "prompt_tokens": 82,
+   "answer_tokens": 65,
+   "max_new": 65
+  },
+  {
+   "seq": 86,
+   "eval_index": 86,
+   "warmup": false,
+   "prompt_tokens": 112,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 87,
+   "eval_index": 87,
+   "warmup": false,
+   "prompt_tokens": 96,
+   "answer_tokens": 49,
+   "max_new": 49
+  },
+  {
+   "seq": 88,
+   "eval_index": 88,
+   "warmup": false,
+   "prompt_tokens": 57,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 89,
+   "eval_index": 89,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 90,
+   "eval_index": 90,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 91,
+   "eval_index": 91,
+   "warmup": false,
+   "prompt_tokens": 69,
+   "answer_tokens": 46,
+   "max_new": 46
+  },
+  {
+   "seq": 92,
+   "eval_index": 92,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 93,
+   "eval_index": 93,
+   "warmup": false,
+   "prompt_tokens": 59,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 94,
+   "eval_index": 94,
+   "warmup": false,
+   "prompt_tokens": 57,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 95,
+   "eval_index": 95,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 96,
+   "eval_index": 96,
+   "warmup": false,
+   "prompt_tokens": 52,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 97,
+   "eval_index": 97,
+   "warmup": false,
+   "prompt_tokens": 105,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 98,
+   "eval_index": 98,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 99,
+   "eval_index": 99,
+   "warmup": false,
+   "prompt_tokens": 56,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 100,
+   "eval_index": 100,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 101,
+   "eval_index": 101,
+   "warmup": false,
+   "prompt_tokens": 56,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 102,
+   "eval_index": 102,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 103,
+   "eval_index": 103,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 30,
+   "max_new": 30
+  },
+  {
+   "seq": 104,
+   "eval_index": 104,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 105,
+   "eval_index": 105,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 106,
+   "eval_index": 106,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 48,
+   "max_new": 48
+  },
+  {
+   "seq": 107,
+   "eval_index": 107,
+   "warmup": false,
+   "prompt_tokens": 100,
+   "answer_tokens": 50,
+   "max_new": 50
+  },
+  {
+   "seq": 108,
+   "eval_index": 108,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 109,
+   "eval_index": 109,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 110,
+   "eval_index": 110,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 111,
+   "eval_index": 111,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 51,
+   "max_new": 51
+  },
+  {
+   "seq": 112,
+   "eval_index": 112,
+   "warmup": false,
+   "prompt_tokens": 101,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 113,
+   "eval_index": 113,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 114,
+   "eval_index": 114,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 115,
+   "eval_index": 115,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 116,
+   "eval_index": 116,
+   "warmup": false,
+   "prompt_tokens": 90,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 117,
+   "eval_index": 117,
+   "warmup": false,
+   "prompt_tokens": 87,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 118,
+   "eval_index": 118,
+   "warmup": false,
+   "prompt_tokens": 98,
+   "answer_tokens": 73,
+   "max_new": 73
+  },
+  {
+   "seq": 119,
+   "eval_index": 119,
+   "warmup": false,
+   "prompt_tokens": 87,
+   "answer_tokens": 54,
+   "max_new": 54
+  },
+  {
+   "seq": 120,
+   "eval_index": 120,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 121,
+   "eval_index": 121,
+   "warmup": false,
+   "prompt_tokens": 50,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 122,
+   "eval_index": 122,
+   "warmup": false,
+   "prompt_tokens": 118,
+   "answer_tokens": 77,
+   "max_new": 77
+  },
+  {
+   "seq": 123,
+   "eval_index": 123,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 124,
+   "eval_index": 124,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 48,
+   "max_new": 48
+  },
+  {
+   "seq": 125,
+   "eval_index": 125,
+   "warmup": false,
+   "prompt_tokens": 86,
+   "answer_tokens": 81,
+   "max_new": 81
+  },
+  {
+   "seq": 126,
+   "eval_index": 126,
+   "warmup": false,
+   "prompt_tokens": 88,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 127,
+   "eval_index": 127,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 128,
+   "eval_index": 128,
+   "warmup": false,
+   "prompt_tokens": 83,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 129,
+   "eval_index": 129,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 37,
+   "max_new": 37
+  },
+  {
+   "seq": 130,
+   "eval_index": 130,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 131,
+   "eval_index": 131,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 55,
+   "max_new": 55
+  },
+  {
+   "seq": 132,
+   "eval_index": 132,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 133,
+   "eval_index": 133,
+   "warmup": false,
+   "prompt_tokens": 110,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 134,
+   "eval_index": 134,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 135,
+   "eval_index": 135,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 50,
+   "max_new": 50
+  },
+  {
+   "seq": 136,
+   "eval_index": 136,
+   "warmup": false,
+   "prompt_tokens": 123,
+   "answer_tokens": 78,
+   "max_new": 78
+  },
+  {
+   "seq": 137,
+   "eval_index": 137,
+   "warmup": false,
+   "prompt_tokens": 82,
+   "answer_tokens": 49,
+   "max_new": 49
+  },
+  {
+   "seq": 138,
+   "eval_index": 138,
+   "warmup": false,
+   "prompt_tokens": 65,
+   "answer_tokens": 40,
+   "max_new": 40
+  },
+  {
+   "seq": 139,
+   "eval_index": 139,
+   "warmup": false,
+   "prompt_tokens": 87,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 140,
+   "eval_index": 140,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 141,
+   "eval_index": 141,
+   "warmup": false,
+   "prompt_tokens": 65,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 142,
+   "eval_index": 142,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 143,
+   "eval_index": 143,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 51,
+   "max_new": 51
+  },
+  {
+   "seq": 144,
+   "eval_index": 144,
+   "warmup": false,
+   "prompt_tokens": 101,
+   "answer_tokens": 64,
+   "max_new": 64
+  },
+  {
+   "seq": 145,
+   "eval_index": 145,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 146,
+   "eval_index": 146,
+   "warmup": false,
+   "prompt_tokens": 92,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 147,
+   "eval_index": 147,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 148,
+   "eval_index": 148,
+   "warmup": false,
+   "prompt_tokens": 126,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 149,
+   "eval_index": 149,
+   "warmup": false,
+   "prompt_tokens": 85,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 150,
+   "eval_index": 150,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 46,
+   "max_new": 46
+  },
+  {
+   "seq": 151,
+   "eval_index": 151,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 50,
+   "max_new": 50
+  },
+  {
+   "seq": 152,
+   "eval_index": 152,
+   "warmup": false,
+   "prompt_tokens": 142,
+   "answer_tokens": 37,
+   "max_new": 37
+  },
+  {
+   "seq": 153,
+   "eval_index": 153,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 154,
+   "eval_index": 154,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 155,
+   "eval_index": 155,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 156,
+   "eval_index": 156,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 157,
+   "eval_index": 157,
+   "warmup": false,
+   "prompt_tokens": 72,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 158,
+   "eval_index": 158,
+   "warmup": false,
+   "prompt_tokens": 107,
+   "answer_tokens": 92,
+   "max_new": 92
+  },
+  {
+   "seq": 159,
+   "eval_index": 159,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 160,
+   "eval_index": 160,
+   "warmup": false,
+   "prompt_tokens": 53,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 161,
+   "eval_index": 161,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 162,
+   "eval_index": 162,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 163,
+   "eval_index": 163,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 164,
+   "eval_index": 164,
+   "warmup": false,
+   "prompt_tokens": 75,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 165,
+   "eval_index": 165,
+   "warmup": false,
+   "prompt_tokens": 65,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 166,
+   "eval_index": 166,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 167,
+   "eval_index": 167,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 168,
+   "eval_index": 168,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 169,
+   "eval_index": 169,
+   "warmup": false,
+   "prompt_tokens": 89,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 170,
+   "eval_index": 170,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 171,
+   "eval_index": 171,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 172,
+   "eval_index": 172,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 173,
+   "eval_index": 173,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 174,
+   "eval_index": 174,
+   "warmup": false,
+   "prompt_tokens": 95,
+   "answer_tokens": 66,
+   "max_new": 66
+  },
+  {
+   "seq": 175,
+   "eval_index": 175,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 51,
+   "max_new": 51
+  },
+  {
+   "seq": 176,
+   "eval_index": 176,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 21,
+   "max_new": 21
+  },
+  {
+   "seq": 177,
+   "eval_index": 177,
+   "warmup": false,
+   "prompt_tokens": 57,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 178,
+   "eval_index": 178,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 46,
+   "max_new": 46
+  },
+  {
+   "seq": 179,
+   "eval_index": 179,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 180,
+   "eval_index": 180,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 15,
+   "max_new": 15
+  },
+  {
+   "seq": 181,
+   "eval_index": 181,
+   "warmup": false,
+   "prompt_tokens": 118,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 182,
+   "eval_index": 182,
+   "warmup": false,
+   "prompt_tokens": 57,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 183,
+   "eval_index": 183,
+   "warmup": false,
+   "prompt_tokens": 119,
+   "answer_tokens": 42,
+   "max_new": 42
+  },
+  {
+   "seq": 184,
+   "eval_index": 184,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 185,
+   "eval_index": 185,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 50,
+   "max_new": 50
+  },
+  {
+   "seq": 186,
+   "eval_index": 186,
+   "warmup": false,
+   "prompt_tokens": 59,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 187,
+   "eval_index": 187,
+   "warmup": false,
+   "prompt_tokens": 97,
+   "answer_tokens": 35,
+   "max_new": 35
+  },
+  {
+   "seq": 188,
+   "eval_index": 188,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 189,
+   "eval_index": 189,
+   "warmup": false,
+   "prompt_tokens": 57,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 190,
+   "eval_index": 190,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 191,
+   "eval_index": 191,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 192,
+   "eval_index": 192,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 193,
+   "eval_index": 193,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 38,
+   "max_new": 38
+  },
+  {
+   "seq": 194,
+   "eval_index": 194,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 37,
+   "max_new": 37
+  },
+  {
+   "seq": 195,
+   "eval_index": 195,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 46,
+   "max_new": 46
+  },
+  {
+   "seq": 196,
+   "eval_index": 196,
+   "warmup": false,
+   "prompt_tokens": 79,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 197,
+   "eval_index": 197,
+   "warmup": false,
+   "prompt_tokens": 85,
+   "answer_tokens": 77,
+   "max_new": 77
+  },
+  {
+   "seq": 198,
+   "eval_index": 198,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 60,
+   "max_new": 60
+  },
+  {
+   "seq": 199,
+   "eval_index": 199,
+   "warmup": false,
+   "prompt_tokens": 57,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 200,
+   "eval_index": 200,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 201,
+   "eval_index": 201,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 202,
+   "eval_index": 202,
+   "warmup": false,
+   "prompt_tokens": 75,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 203,
+   "eval_index": 203,
+   "warmup": false,
+   "prompt_tokens": 62,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 204,
+   "eval_index": 204,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 205,
+   "eval_index": 205,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 206,
+   "eval_index": 206,
+   "warmup": false,
+   "prompt_tokens": 101,
+   "answer_tokens": 48,
+   "max_new": 48
+  },
+  {
+   "seq": 207,
+   "eval_index": 207,
+   "warmup": false,
+   "prompt_tokens": 59,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 208,
+   "eval_index": 208,
+   "warmup": false,
+   "prompt_tokens": 51,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 209,
+   "eval_index": 209,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 210,
+   "eval_index": 210,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 211,
+   "eval_index": 211,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 212,
+   "eval_index": 212,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 213,
+   "eval_index": 213,
+   "warmup": false,
+   "prompt_tokens": 85,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 214,
+   "eval_index": 214,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 215,
+   "eval_index": 215,
+   "warmup": false,
+   "prompt_tokens": 84,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 216,
+   "eval_index": 216,
+   "warmup": false,
+   "prompt_tokens": 52,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 217,
+   "eval_index": 217,
+   "warmup": false,
+   "prompt_tokens": 85,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 218,
+   "eval_index": 218,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 219,
+   "eval_index": 219,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 220,
+   "eval_index": 220,
+   "warmup": false,
+   "prompt_tokens": 58,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 221,
+   "eval_index": 221,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 222,
+   "eval_index": 222,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 223,
+   "eval_index": 223,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 224,
+   "eval_index": 224,
+   "warmup": false,
+   "prompt_tokens": 68,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 225,
+   "eval_index": 225,
+   "warmup": false,
+   "prompt_tokens": 104,
+   "answer_tokens": 67,
+   "max_new": 67
+  },
+  {
+   "seq": 226,
+   "eval_index": 226,
+   "warmup": false,
+   "prompt_tokens": 59,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 227,
+   "eval_index": 227,
+   "warmup": false,
+   "prompt_tokens": 56,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 228,
+   "eval_index": 228,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 32,
+   "max_new": 32
+  },
+  {
+   "seq": 229,
+   "eval_index": 229,
+   "warmup": false,
+   "prompt_tokens": 90,
+   "answer_tokens": 49,
+   "max_new": 49
+  },
+  {
+   "seq": 230,
+   "eval_index": 230,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 231,
+   "eval_index": 231,
+   "warmup": false,
+   "prompt_tokens": 91,
+   "answer_tokens": 68,
+   "max_new": 68
+  },
+  {
+   "seq": 232,
+   "eval_index": 232,
+   "warmup": false,
+   "prompt_tokens": 84,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 233,
+   "eval_index": 233,
+   "warmup": false,
+   "prompt_tokens": 50,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 234,
+   "eval_index": 234,
+   "warmup": false,
+   "prompt_tokens": 59,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 235,
+   "eval_index": 235,
+   "warmup": false,
+   "prompt_tokens": 64,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 236,
+   "eval_index": 236,
+   "warmup": false,
+   "prompt_tokens": 89,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 237,
+   "eval_index": 237,
+   "warmup": false,
+   "prompt_tokens": 91,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 238,
+   "eval_index": 238,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 53,
+   "max_new": 53
+  },
+  {
+   "seq": 239,
+   "eval_index": 239,
+   "warmup": false,
+   "prompt_tokens": 66,
+   "answer_tokens": 44,
+   "max_new": 44
+  },
+  {
+   "seq": 240,
+   "eval_index": 240,
+   "warmup": false,
+   "prompt_tokens": 79,
+   "answer_tokens": 44,
+   "max_new": 44
+  },
+  {
+   "seq": 241,
+   "eval_index": 241,
+   "warmup": false,
+   "prompt_tokens": 82,
+   "answer_tokens": 82,
+   "max_new": 82
+  },
+  {
+   "seq": 242,
+   "eval_index": 242,
+   "warmup": false,
+   "prompt_tokens": 130,
+   "answer_tokens": 71,
+   "max_new": 71
+  },
+  {
+   "seq": 243,
+   "eval_index": 243,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 244,
+   "eval_index": 244,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 245,
+   "eval_index": 245,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 246,
+   "eval_index": 246,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 47,
+   "max_new": 47
+  },
+  {
+   "seq": 247,
+   "eval_index": 247,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 248,
+   "eval_index": 248,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 249,
+   "eval_index": 249,
+   "warmup": false,
+   "prompt_tokens": 83,
+   "answer_tokens": 30,
+   "max_new": 30
+  },
+  {
+   "seq": 250,
+   "eval_index": 250,
+   "warmup": false,
+   "prompt_tokens": 71,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 251,
+   "eval_index": 251,
+   "warmup": false,
+   "prompt_tokens": 86,
+   "answer_tokens": 39,
+   "max_new": 39
+  },
+  {
+   "seq": 252,
+   "eval_index": 252,
+   "warmup": false,
+   "prompt_tokens": 82,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 253,
+   "eval_index": 253,
+   "warmup": false,
+   "prompt_tokens": 69,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 254,
+   "eval_index": 254,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 255,
+   "eval_index": 255,
+   "warmup": false,
+   "prompt_tokens": 76,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 256,
+   "eval_index": 256,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 257,
+   "eval_index": 257,
+   "warmup": false,
+   "prompt_tokens": 101,
+   "answer_tokens": 65,
+   "max_new": 65
+  },
+  {
+   "seq": 258,
+   "eval_index": 258,
+   "warmup": false,
+   "prompt_tokens": 90,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 259,
+   "eval_index": 259,
+   "warmup": false,
+   "prompt_tokens": 89,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 260,
+   "eval_index": 260,
+   "warmup": false,
+   "prompt_tokens": 81,
+   "answer_tokens": 25,
+   "max_new": 25
+  },
+  {
+   "seq": 261,
+   "eval_index": 261,
+   "warmup": false,
+   "prompt_tokens": 58,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 262,
+   "eval_index": 262,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 51,
+   "max_new": 51
+  },
+  {
+   "seq": 263,
+   "eval_index": 263,
+   "warmup": false,
+   "prompt_tokens": 70,
+   "answer_tokens": 16,
+   "max_new": 16
+  },
+  {
+   "seq": 264,
+   "eval_index": 264,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 265,
+   "eval_index": 265,
+   "warmup": false,
+   "prompt_tokens": 62,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 266,
+   "eval_index": 266,
+   "warmup": false,
+   "prompt_tokens": 96,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 267,
+   "eval_index": 267,
+   "warmup": false,
+   "prompt_tokens": 73,
+   "answer_tokens": 45,
+   "max_new": 45
+  },
+  {
+   "seq": 268,
+   "eval_index": 268,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 269,
+   "eval_index": 269,
+   "warmup": false,
+   "prompt_tokens": 60,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 270,
+   "eval_index": 270,
+   "warmup": false,
+   "prompt_tokens": 74,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 271,
+   "eval_index": 271,
+   "warmup": false,
+   "prompt_tokens": 80,
+   "answer_tokens": 48,
+   "max_new": 48
+  },
+  {
+   "seq": 272,
+   "eval_index": 272,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 273,
+   "eval_index": 273,
+   "warmup": false,
+   "prompt_tokens": 50,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 274,
+   "eval_index": 274,
+   "warmup": false,
+   "prompt_tokens": 82,
+   "answer_tokens": 38,
+   "max_new": 38
+  },
+  {
+   "seq": 275,
+   "eval_index": 275,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 276,
+   "eval_index": 276,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 277,
+   "eval_index": 277,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 278,
+   "eval_index": 278,
+   "warmup": false,
+   "prompt_tokens": 80,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 279,
+   "eval_index": 279,
+   "warmup": false,
+   "prompt_tokens": 93,
+   "answer_tokens": 67,
+   "max_new": 67
+  },
+  {
+   "seq": 280,
+   "eval_index": 280,
+   "warmup": false,
+   "prompt_tokens": 79,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 281,
+   "eval_index": 281,
+   "warmup": false,
+   "prompt_tokens": 69,
+   "answer_tokens": 49,
+   "max_new": 49
+  },
+  {
+   "seq": 282,
+   "eval_index": 282,
+   "warmup": false,
+   "prompt_tokens": 65,
+   "answer_tokens": 30,
+   "max_new": 30
+  },
+  {
+   "seq": 283,
+   "eval_index": 283,
+   "warmup": false,
+   "prompt_tokens": 83,
+   "answer_tokens": 60,
+   "max_new": 60
+  },
+  {
+   "seq": 284,
+   "eval_index": 284,
+   "warmup": false,
+   "prompt_tokens": 61,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 285,
+   "eval_index": 285,
+   "warmup": false,
+   "prompt_tokens": 75,
+   "answer_tokens": 34,
+   "max_new": 34
+  },
+  {
+   "seq": 286,
+   "eval_index": 286,
+   "warmup": false,
+   "prompt_tokens": 58,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 287,
+   "eval_index": 287,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 17,
+   "max_new": 17
+  },
+  {
+   "seq": 288,
+   "eval_index": 288,
+   "warmup": false,
+   "prompt_tokens": 77,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 289,
+   "eval_index": 289,
+   "warmup": false,
+   "prompt_tokens": 63,
+   "answer_tokens": 33,
+   "max_new": 33
+  },
+  {
+   "seq": 290,
+   "eval_index": 290,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 18,
+   "max_new": 18
+  },
+  {
+   "seq": 291,
+   "eval_index": 291,
+   "warmup": false,
+   "prompt_tokens": 88,
+   "answer_tokens": 64,
+   "max_new": 64
+  },
+  {
+   "seq": 292,
+   "eval_index": 292,
+   "warmup": false,
+   "prompt_tokens": 54,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 293,
+   "eval_index": 293,
+   "warmup": false,
+   "prompt_tokens": 93,
+   "answer_tokens": 91,
+   "max_new": 91
+  },
+  {
+   "seq": 294,
+   "eval_index": 294,
+   "warmup": false,
+   "prompt_tokens": 53,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 295,
+   "eval_index": 295,
+   "warmup": false,
+   "prompt_tokens": 80,
+   "answer_tokens": 31,
+   "max_new": 31
+  },
+  {
+   "seq": 296,
+   "eval_index": 296,
+   "warmup": false,
+   "prompt_tokens": 82,
+   "answer_tokens": 64,
+   "max_new": 64
+  },
+  {
+   "seq": 297,
+   "eval_index": 297,
+   "warmup": false,
+   "prompt_tokens": 67,
+   "answer_tokens": 19,
+   "max_new": 19
+  },
+  {
+   "seq": 298,
+   "eval_index": 298,
+   "warmup": false,
+   "prompt_tokens": 50,
+   "answer_tokens": 1,
+   "max_new": 1
+  },
+  {
+   "seq": 299,
+   "eval_index": 299,
+   "warmup": false,
+   "prompt_tokens": 55,
+   "answer_tokens": 1,
+   "max_new": 1
+  }
+ ],
+ "runtime": {
+  "engine": "MNN",
+  "mnn_commit": "47ccf6c6bb5b6d357cd1f9b4370cbecb6188fd34",
+  "backend": "cpu",
+  "threads": 4,
+  "precision": "low",
+  "memory": "low",
+  "sampler": "greedy",
+  "use_template": false,
+  "reuse_kv": false,
+  "ignore_eos": true,
+  "build_info": {
+   "tool": "pb_requests",
+   "mnn_commit": "47ccf6c6bb5b6d357cd1f9b4370cbecb6188fd34",
+   "cmake_args": [
+    "-G",
+    "Ninja",
+    "-DCMAKE_MAKE_PROGRAM=<home>/Library/Android/sdk/cmake/4.1.2/bin/ninja",
+    "-DCMAKE_TOOLCHAIN_FILE=<home>/Library/Android/sdk/ndk/30.0.14904198/build/cmake/android.toolchain.cmake",
+    "-DANDROID_ABI=arm64-v8a",
+    "-DANDROID_PLATFORM=android-28",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DANDROID_STL=c++_static",
+    "-DMNN_USE_LOGCAT=false",
+    "-DMNN_BUILD_BENCHMARK=ON",
+    "-DMNN_USE_SSE=OFF",
+    "-DMNN_BUILD_TEST=ON",
+    "-DMNN_BUILD_FOR_ANDROID_COMMAND=true",
+    "-DNATIVE_LIBRARY_OUTPUT=.",
+    "-DNATIVE_INCLUDE_OUTPUT=.",
+    "-DMNN_BUILD_LLM=true",
+    "-DMNN_OPENCL=true",
+    "-DMNN_ARM82=ON"
+   ],
+   "libs": [
+    "libMNN.so",
+    "libMNN_CL.so",
+    "libMNN_Express.so",
+    "libllm.so"
+   ],
+   "built": "2026-11-25T23:15:11.839067"
+  }
+ },
+ "conditions": {
+  "screen": "panel",
+  "max_temp_c": 28.0,
+  "gate_plateau_s": 0,
+  "wireless_adb": true,
+  "state_at_start": {
+   "epoch_ms": 1795729616388,
+   "battery_temp_c": 22.1,
+   "battery_level": 100,
+   "battery_status": 4,
+   "externally_powered": false,
+   "power_sources": [],
+   "cpu_caps_khz": {
+    "policy0": 1804800,
+    "policy4": 2419200,
+    "policy7": 2841600
+   },
+   "cpu_hw_max_khz": {
+    "policy0": 1804800,
+    "policy4": 2419200,
+    "policy7": 2841600
+   },
+   "cpu_capped": false,
+   "screen": "Awake",
+   "thermal_status": 0
+  },
+  "radio_mode": "airplane mode already on (Wi-Fi kept on in it)",
+  "screen_on": true,
+  "panel_off": true,
+  "wake_lock": false
+ },
+ "energy_discovery": {
+  "root": {
+   "su_output": "/system/bin/sh: su: inaccessible or not found",
+   "rooted": false
+  },
+  "powercap": {
+   "zones": [],
+   "usable": false,
+   "needs_su": false
+  },
+  "powerstats": {
+   "services": [
+    "android.hardware.power.IPower/default",
+    "power",
+    "power_monitor",
+    "powerstats",
+    "vendor.oplus.hardware.power.powermonitor.IPowerMonitor/default"
+   ],
+   "service": null,
+   "dump_head": null
+  },
+  "battery_dir": null,
+  "battery_files": [],
+  "battery_service": {
+   "usable": true,
+   "sample": {
+    "bm:current_now": "1000",
+    "bm:current_avg": "NA",
+    "bm:charge_counter": "3942000",
+    "bm:voltage_now": "4082"
+   }
+  }
+ },
+ "batches": [
+  {
+   "tag": "rep1",
+   "exit": 0,
+   "seconds": 482.4,
+   "timeline": [
+    {
+     "boottime_s": 51278.88,
+     "battery_temp_c": 23.4,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 0,
+     "screen": "Awake",
+     "requests_done": 5
+    },
+    {
+     "boottime_s": 51310.02,
+     "battery_temp_c": 23.6,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 18
+    },
+    {
+     "boottime_s": 51340.95,
+     "battery_temp_c": 24.8,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 36
+    },
+    {
+     "boottime_s": 51372.11,
+     "battery_temp_c": 25.4,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 56
+    },
+    {
+     "boottime_s": 51402.98,
+     "battery_temp_c": 26.5,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 76
+    },
+    {
+     "boottime_s": 51434.25,
+     "battery_temp_c": 27.0,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 100
+    },
+    {
+     "boottime_s": 51465.25,
+     "battery_temp_c": 27.8,
+     "battery_level": 100,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 121
+    },
+    {
+     "boottime_s": 51496.72,
+     "battery_temp_c": 28.1,
+     "battery_level": 99,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 137
+    },
+    {
+     "boottime_s": 51527.77,
+     "battery_temp_c": 28.9,
+     "battery_level": 99,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Dozing",
+     "requests_done": 153
+    },
+    {
+     "boottime_s": 51559.18,
+     "battery_temp_c": 29.2,
+     "battery_level": 99,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 174
+    },
+    {
+     "boottime_s": 51590.31,
+     "battery_temp_c": 29.8,
+     "battery_level": 99,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 196
+    },
+    {
+     "boottime_s": 51621.49,
+     "battery_temp_c": 30.0,
+     "battery_level": 99,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 217
+    },
+    {
+     "boottime_s": 51652.48,
+     "battery_temp_c": 30.4,
+     "battery_level": 98,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 241
+    },
+    {
+     "boottime_s": 51683.91,
+     "battery_temp_c": 30.8,
+     "battery_level": 98,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 260
+    },
+    {
+     "boottime_s": 51714.98,
+     "battery_temp_c": 31.1,
+     "battery_level": 98,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 283
+    }
+   ],
+   "meminfo": [
+    {
+     "t": 1795729706.373174,
+     "total_pss_kb": 1141502,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795729768.1697311,
+     "total_pss_kb": 1145900,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795729830.252245,
+     "total_pss_kb": 1146686,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795729892.591897,
+     "total_pss_kb": 1141896,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795729955.086171,
+     "total_pss_kb": 1146305,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730017.509828,
+     "total_pss_kb": 1141883,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730079.787463,
+     "total_pss_kb": 1145938,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730142.2346728,
+     "total_pss_kb": 1146671,
+     "gl_mtrack_kb": null
+    }
+   ],
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 0.2,
+    "issues": null,
+    "battery_temp_c": 22.1
+   },
+   "idle_pre": [
+    51204.69,
+    51262.85
+   ],
+   "idle_post": [
+    51751.11,
+    51806.3
+   ],
+   "idle_cpu_busy": 0.37,
+   "state_before": {
+    "epoch_ms": 1795729690944,
+    "battery_temp_c": 23.1,
+    "battery_level": 100,
+    "battery_status": 4,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_capped": false,
+    "screen": "Awake",
+    "thermal_status": 0
+   },
+   "state_after": {
+    "epoch_ms": 1795730173813,
+    "battery_temp_c": 31.2,
+    "battery_level": 98,
+    "battery_status": 4,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_capped": false,
+    "screen": "Awake",
+    "thermal_status": 3
+   }
+  },
+  {
+   "tag": "rep2",
+   "exit": 0,
+   "seconds": 468.6,
+   "timeline": [
+    {
+     "boottime_s": 52042.33,
+     "battery_temp_c": 26.6,
+     "battery_level": 96,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 0,
+     "screen": "Awake",
+     "requests_done": 7
+    },
+    {
+     "boottime_s": 52073.73,
+     "battery_temp_c": 26.4,
+     "battery_level": 96,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 24
+    },
+    {
+     "boottime_s": 52104.74,
+     "battery_temp_c": 26.8,
+     "battery_level": 96,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 45
+    },
+    {
+     "boottime_s": 52136.01,
+     "battery_temp_c": 27.6,
+     "battery_level": 95,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 65
+    },
+    {
+     "boottime_s": 52167.18,
+     "battery_temp_c": 28.7,
+     "battery_level": 95,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 88
+    },
+    {
+     "boottime_s": 52198.62,
+     "battery_temp_c": 29.2,
+     "battery_level": 95,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 111
+    },
+    {
+     "boottime_s": 52229.6,
+     "battery_temp_c": 29.9,
+     "battery_level": 95,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 128
+    },
+    {
+     "boottime_s": 52261.09,
+     "battery_temp_c": 30.3,
+     "battery_level": 95,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 144
+    },
+    {
+     "boottime_s": 52292.18,
+     "battery_temp_c": 30.9,
+     "battery_level": 94,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 162
+    },
+    {
+     "boottime_s": 52323.51,
+     "battery_temp_c": 31.4,
+     "battery_level": 94,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 186
+    },
+    {
+     "boottime_s": 52354.46,
+     "battery_temp_c": 31.6,
+     "battery_level": 93,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 206
+    },
+    {
+     "boottime_s": 52385.73,
+     "battery_temp_c": 31.9,
+     "battery_level": 93,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 230
+    },
+    {
+     "boottime_s": 52416.79,
+     "battery_temp_c": 32.2,
+     "battery_level": 92,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 249
+    },
+    {
+     "boottime_s": 52448.17,
+     "battery_temp_c": 32.4,
+     "battery_level": 92,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 273
+    },
+    {
+     "boottime_s": 52479.32,
+     "battery_temp_c": 32.7,
+     "battery_level": 91,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 294
+    }
+   ],
+   "meminfo": [
+    {
+     "t": 1795730469.614859,
+     "total_pss_kb": 1144349,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730532.0436962,
+     "total_pss_kb": 1141721,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730594.332685,
+     "total_pss_kb": 1141938,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730656.81082,
+     "total_pss_kb": 1147273,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730719.3835552,
+     "total_pss_kb": 1144472,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730781.8375978,
+     "total_pss_kb": 1144348,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730843.980661,
+     "total_pss_kb": 1142104,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795730906.537361,
+     "total_pss_kb": 1142092,
+     "gl_mtrack_kb": null
+    }
+   ],
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 138.7,
+    "issues": null,
+    "battery_temp_c": 27.9
+   },
+   "idle_pre": [
+    51967.8,
+    52025.96
+   ],
+   "idle_post": [
+    52500.52,
+    52555.69
+   ],
+   "idle_cpu_busy": 0.074,
+   "state_before": {
+    "epoch_ms": 1795730454111,
+    "battery_temp_c": 26.6,
+    "battery_level": 96,
+    "battery_status": 4,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_capped": false,
+    "screen": "Awake",
+    "thermal_status": 0
+   },
+   "state_after": {
+    "epoch_ms": 1795730923250,
+    "battery_temp_c": 32.8,
+    "battery_level": 91,
+    "battery_status": 4,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_capped": false,
+    "screen": "Awake",
+    "thermal_status": 3
+   }
+  },
+  {
+   "tag": "rep3",
+   "exit": 0,
+   "seconds": 467.5,
+   "timeline": [
+    {
+     "boottime_s": 52791.91,
+     "battery_temp_c": 26.5,
+     "battery_level": 89,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 0,
+     "screen": "Awake",
+     "requests_done": 7
+    },
+    {
+     "boottime_s": 52823.33,
+     "battery_temp_c": 26.4,
+     "battery_level": 88,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 24
+    },
+    {
+     "boottime_s": 52854.51,
+     "battery_temp_c": 27.2,
+     "battery_level": 88,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 46
+    },
+    {
+     "boottime_s": 52885.63,
+     "battery_temp_c": 27.7,
+     "battery_level": 87,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 66
+    },
+    {
+     "boottime_s": 52916.81,
+     "battery_temp_c": 28.6,
+     "battery_level": 87,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 88
+    },
+    {
+     "boottime_s": 52947.91,
+     "battery_temp_c": 29.0,
+     "battery_level": 86,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 112
+    },
+    {
+     "boottime_s": 52978.67,
+     "battery_temp_c": 29.4,
+     "battery_level": 86,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 129
+    },
+    {
+     "boottime_s": 53010.04,
+     "battery_temp_c": 30.0,
+     "battery_level": 85,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 145
+    },
+    {
+     "boottime_s": 53040.98,
+     "battery_temp_c": 30.3,
+     "battery_level": 85,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 163
+    },
+    {
+     "boottime_s": 53072.33,
+     "battery_temp_c": 30.9,
+     "battery_level": 84,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 187
+    },
+    {
+     "boottime_s": 53103.34,
+     "battery_temp_c": 31.1,
+     "battery_level": 84,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 207
+    },
+    {
+     "boottime_s": 53134.66,
+     "battery_temp_c": 31.5,
+     "battery_level": 83,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 231
+    },
+    {
+     "boottime_s": 53165.53,
+     "battery_temp_c": 31.7,
+     "battery_level": 83,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 250
+    },
+    {
+     "boottime_s": 53196.84,
+     "battery_temp_c": 32.0,
+     "battery_level": 82,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 274
+    },
+    {
+     "boottime_s": 53227.86,
+     "battery_temp_c": 32.2,
+     "battery_level": 82,
+     "externally_powered": false,
+     "cpu_capped": false,
+     "cpu_caps_khz": {
+      "policy0": 1804800,
+      "policy4": 2419200,
+      "policy7": 2841600
+     },
+     "thermal_status": 3,
+     "screen": "Awake",
+     "requests_done": 294
+    }
+   ],
+   "meminfo": [
+    {
+     "t": 1795731219.269026,
+     "total_pss_kb": 1145056,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731281.761023,
+     "total_pss_kb": 1144829,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731344.018707,
+     "total_pss_kb": 1142238,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731406.0223308,
+     "total_pss_kb": 1142849,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731468.346553,
+     "total_pss_kb": 1141450,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731530.6015098,
+     "total_pss_kb": 1145425,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731592.872768,
+     "total_pss_kb": 1145674,
+     "gl_mtrack_kb": null
+    },
+    {
+     "t": 1795731655.0277288,
+     "total_pss_kb": 1142685,
+     "gl_mtrack_kb": null
+    }
+   ],
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 139.0,
+    "issues": null,
+    "battery_temp_c": 28.0
+   },
+   "idle_pre": [
+    52717.48,
+    52775.64
+   ],
+   "idle_post": [
+    53249.15,
+    53304.34
+   ],
+   "idle_cpu_busy": 0.057,
+   "state_before": {
+    "epoch_ms": 1795731203754,
+    "battery_temp_c": 27.2,
+    "battery_level": 89,
+    "battery_status": 4,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_capped": false,
+    "screen": "Awake",
+    "thermal_status": 0
+   },
+   "state_after": {
+    "epoch_ms": 1795731671868,
+    "battery_temp_c": 32.3,
+    "battery_level": 82,
+    "battery_status": 4,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 1804800,
+     "policy4": 2419200,
+     "policy7": 2841600
+    },
+    "cpu_capped": false,
+    "screen": "Awake",
+    "thermal_status": 3
+   }
+  }
+ ],
+ "finished": "2026-11-26T14:22:18.347485"
+}

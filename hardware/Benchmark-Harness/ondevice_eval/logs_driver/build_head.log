@@ -1,0 +1,1075 @@
+NDK <home>/Library/Android/sdk/ndk/30.0.14904198
+cmake <home>/Library/Android/sdk/cmake/4.1.2/bin/cmake
+ninja <home>/Library/Android/sdk/cmake/4.1.2/bin/ninja
+[RUN] git fetch -q --depth 1 origin master
+[RUN] git worktree add -f --detach <repo>/hardware/Benchmark-Harness/paper_table5/third_party/src/llama.cpp-e09a78a25dec e09a78a25dec3f42175ad59ecc540a54bed0b9b2
+Preparing worktree (detached HEAD e09a78a2)
+Updating files:  55% (2197/3945)
+Updating files:  56% (2210/3945)
+Updating files:  57% (2249/3945)
+Updating files:  58% (2289/3945)
+Updating files:  59% (2328/3945)
+Updating files:  60% (2367/3945)
+Updating files:  61% (2407/3945)
+Updating files:  62% (2446/3945)
+Updating files:  63% (2486/3945)
+Updating files:  64% (2525/3945)
+Updating files:  65% (2565/3945)
+Updating files:  66% (2604/3945)
+Updating files:  67% (2644/3945)
+Updating files:  68% (2683/3945)
+Updating files:  69% (2723/3945)
+Updating files:  70% (2762/3945)
+Updating files:  71% (2801/3945)
+Updating files:  72% (2841/3945)
+Updating files:  73% (2880/3945)
+Updating files:  74% (2920/3945)
+Updating files:  75% (2959/3945)
+Updating files:  76% (2999/3945)
+Updating files:  77% (3038/3945)
+Updating files:  78% (3078/3945)
+Updating files:  79% (3117/3945)
+Updating files:  80% (3156/3945)
+Updating files:  81% (3196/3945)
+Updating files:  82% (3235/3945)
+Updating files:  83% (3275/3945)
+Updating files:  84% (3314/3945)
+Updating files:  85% (3354/3945)
+Updating files:  86% (3393/3945)
+Updating files:  87% (3433/3945)
+Updating files:  88% (3472/3945)
+Updating files:  89% (3512/3945)
+Updating files:  90% (3551/3945)
+Updating files:  91% (3590/3945)
+Updating files:  92% (3630/3945)
+Updating files:  93% (3669/3945)
+Updating files:  94% (3709/3945)
+Updating files:  95% (3748/3945)
+Updating files:  96% (3788/3945)
+Updating files:  97% (3827/3945)
+Updating files:  98% (3867/3945)
+Updating files:  99% (3906/3945)
+Updating files: 100% (3945/3945)
+Updating files: 100% (3945/3945), done.
+HEAD is now at e09a78a2 tests: fix CI flakes in server cancel and sleep tests (#31330)
+[EDIT] llama-bench.cpp: pb_boottime_ns() {
+[EDIT] llama-bench.cpp: pb_t0 = pb_boottime_ns()
+[EDIT] llama-bench.cpp: PB_MARK llama
+[RUN] <home>/Library/Android/sdk/cmake/4.1.2/bin/cmake -S <repo>/hardware/Benchmark-Harness/paper_table5/third_party/src/llama.cpp-e09a78a25dec -B <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_cpu_server-e09a78a25dec-armv8.7a -G Ninja -DCMAKE_MAKE_PROGRAM=<home>/Library/Android/sdk/cmake/4.1.2/bin/ninja -DCMAKE_TOOLCHAIN_FILE=<home>/Library/Android/sdk/ndk/30.0.14904198/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-28 -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS=-march=armv8.7a -DCMAKE_CXX_FLAGS=-march=armv8.7a -DGGML_OPENMP=OFF -DGGML_LLAMAFILE=OFF -DBUILD_SHARED_LIBS=OFF -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_SERVER=ON
+-- The C compiler identification is Clang 21.0.0
+-- The CXX compiler identification is Clang 21.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: <home>/Library/Android/sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: <home>/Library/Android/sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- llama.cpp version: 0.8.0-dev
+CMAKE_BUILD_TYPE=Release
+-- Found Git: /usr/bin/git (found version "2.50.1 (Apple Git-155)")
+-- The ASM compiler identification is Clang with GNU-like command-line
+-- Found assembler: <home>/Library/Android/sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang
+-- Setting GGML_NATIVE_DEFAULT to OFF
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- GGML_SYSTEM_ARCH: ARM
+-- Including CPU backend
+-- ARM detected
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E - Failed
+-- Checking for ARM features using flags:
+-- Performing Test HAVE_DOTPROD
+-- Performing Test HAVE_DOTPROD - Success
+-- Performing Test HAVE_SVE
+-- Performing Test HAVE_SVE - Failed
+-- Performing Test HAVE_MATMUL_INT8
+-- Performing Test HAVE_MATMUL_INT8 - Success
+-- Performing Test HAVE_FMA
+-- Performing Test HAVE_FMA - Success
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC - Failed
+-- Performing Test HAVE_SME
+-- Performing Test HAVE_SME - Failed
+-- Adding CPU backend variant ggml-cpu:  
+-- ggml version: 0.28.0
+-- ggml commit:  e09a78a2
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Could NOT find OpenSSL, try to set the path to OpenSSL root folder in the system variable OPENSSL_ROOT_DIR (missing: OPENSSL_CRYPTO_LIBRARY OPENSSL_INCLUDE_DIR) 
+CMake Warning at vendor/cpp-httplib/CMakeLists.txt:154 (message):
+  OpenSSL not found, HTTPS support disabled
+
+
+-- Disabling MTMD_VIDEO because LLAMA_SUBPROCESS is OFF
+-- Generating embedded license file for target: llama-app
+-- Configuring done (2.8s)
+-- Generating done (0.1s)
+-- Build files have been written to: <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_cpu_server-e09a78a25dec-armv8.7a
+[RUN] <home>/Library/Android/sdk/cmake/4.1.2/bin/cmake --build <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_cpu_server-e09a78a25dec-armv8.7a -j 10 --target llama-server
+[1/225] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[2/225] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[3/225] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[4/225] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[5/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[6/225] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[7/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[8/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[9/225] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[10/225] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[11/225] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[12/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[13/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[14/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[15/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[16/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[17/225] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
+[18/225] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[19/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[20/225] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[21/225] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[22/225] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[23/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
+[24/225] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[25/225] Linking CXX static library ggml/src/libggml-base.a
+[26/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o
+[27/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[28/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[29/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o
+[30/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o
+[31/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o
+[32/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o
+[33/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o
+[34/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o
+[35/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o
+[36/225] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o
+[37/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o
+[38/225] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[39/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o
+[40/225] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[41/225] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[42/225] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[43/225] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o
+[44/225] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[45/225] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[46/225] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o
+[47/225] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[48/225] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[49/225] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[50/225] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[51/225] Linking CXX static library ggml/src/libggml-cpu.a
+[52/225] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o
+[53/225] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[54/225] Linking CXX static library ggml/src/libggml.a
+[55/225] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[56/225] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[57/225] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[58/225] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o
+[59/225] Building CXX object src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o
+[60/225] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[61/225] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[62/225] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[63/225] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[64/225] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o
+[65/225] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[66/225] Building CXX object vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o
+[67/225] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[68/225] Building CXX object vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o
+[69/225] Building C object vendor/hash/CMakeFiles/vendor-hash.dir/sha256/sha256.c.o
+[70/225] Building C object vendor/hash/CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o
+[71/225] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[72/225] Linking CXX static library vendor/hash/libvendor-hash.a
+[73/225] Building CXX object common/CMakeFiles/llama-common-base.dir/build-info.cpp.o
+[74/225] Linking CXX static library common/libllama-common-base.a
+[75/225] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[76/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/parsers.cpp.o
+[77/225] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[78/225] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[79/225] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[80/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/cohere2moe.cpp.o
+[81/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/functionary-v3-2.cpp.o
+[82/225] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o
+[83/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gemma4.cpp.o
+[84/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gigachat-v3.cpp.o
+[85/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/deepseek.cpp.o
+[86/225] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[87/225] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o
+[88/225] Linking CXX static library src/libllama.a
+[89/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gpt-oss.cpp.o
+[90/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/harmony-xml.cpp.o
+[91/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k2.cpp.o
+[92/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/k2-horizon.cpp.o
+[93/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/lfm2.cpp.o
+[94/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k3.cpp.o
+[95/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ling3.cpp.o
+[96/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/llm-jp-harmony.cpp.o
+[97/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minicpm5.cpp.o
+[98/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ministral3.cpp.o
+[99/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minimax-m3.cpp.o
+[100/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-glimmer.cpp.o
+[101/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/translate-gemma.cpp.o
+[102/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-spark.cpp.o
+[103/225] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-helpers.cpp.o
+[104/225] Building CXX object common/CMakeFiles/llama-common.dir/parsers/qwen3-coder.cpp.o
+[105/225] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-generator.cpp.o
+[106/225] Building CXX object common/CMakeFiles/llama-common.dir/console.cpp.o
+[107/225] Building CXX object common/CMakeFiles/llama-common.dir/file-lock.cpp.o
+[108/225] Building CXX object common/CMakeFiles/llama-common.dir/debug.cpp.o
+[109/225] Building CXX object common/CMakeFiles/llama-common.dir/fit.cpp.o
+[110/225] Building CXX object common/CMakeFiles/llama-common.dir/chat-peg-parser.cpp.o
+[111/225] Building CXX object common/CMakeFiles/llama-common.dir/imatrix-loader.cpp.o
+[112/225] Building CXX object common/CMakeFiles/llama-common.dir/common.cpp.o
+[113/225] Building CXX object common/CMakeFiles/llama-common.dir/hf-cache.cpp.o
+[114/225] Building CXX object common/CMakeFiles/llama-common.dir/llguidance.cpp.o
+[115/225] Building CXX object common/CMakeFiles/llama-common.dir/json-schema.cpp.o
+[116/225] Building CXX object common/CMakeFiles/llama-common.dir/log.cpp.o
+[117/225] Building CXX object common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.o
+[118/225] Building CXX object common/CMakeFiles/llama-common.dir/download.cpp.o
+[119/225] Building CXX object common/CMakeFiles/llama-common.dir/chat.cpp.o
+[120/225] Building CXX object common/CMakeFiles/llama-common.dir/ngram-mod.cpp.o
+[121/225] Building CXX object common/CMakeFiles/llama-common.dir/ngram-cache.cpp.o
+[122/225] Building CXX object common/CMakeFiles/llama-common.dir/ngram-map.cpp.o
+[123/225] Building CXX object common/CMakeFiles/llama-common.dir/subproc.cpp.o
+[124/225] Building CXX object common/CMakeFiles/llama-common.dir/reasoning-budget.cpp.o
+[125/225] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o
+[126/225] Linking CXX static library vendor/cpp-httplib/libcpp-httplib.a
+[127/225] Building CXX object common/CMakeFiles/llama-common.dir/unicode.cpp.o
+[128/225] Building CXX object common/CMakeFiles/llama-common.dir/trie.cpp.o
+[129/225] Building CXX object common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.o
+[130/225] Building CXX object common/CMakeFiles/llama-common.dir/sampling.cpp.o
+[131/225] Building CXX object common/CMakeFiles/llama-common.dir/jinja/lexer.cpp.o
+[132/225] Building CXX object common/CMakeFiles/llama-common.dir/json.cpp.o
+[133/225] Building CXX object common/CMakeFiles/llama-common.dir/jinja/string.cpp.o
+[134/225] Building CXX object common/CMakeFiles/llama-common.dir/jinja/parser.cpp.o
+[135/225] Building CXX object common/CMakeFiles/llama-common.dir/preset.cpp.o
+[136/225] Building CXX object common/CMakeFiles/llama-common.dir/speculative.cpp.o
+[137/225] Building CXX object common/CMakeFiles/llama-common.dir/peg-parser.cpp.o
+[138/225] Building CXX object common/CMakeFiles/llama-common.dir/arg.cpp.o
+[139/225] Building CXX object common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o
+[140/225] Building CXX object common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o
+[141/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-audio.cpp.o
+[142/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/cogvlm.cpp.o
+[143/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-image.cpp.o
+[144/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/conformer.cpp.o
+[145/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseek4v.cpp.o
+[146/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper-gen.cpp.o
+[147/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd.cpp.o
+[148/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/dots3note.cpp.o
+[149/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/dotsocr.cpp.o
+[150/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/exaone4_5.cpp.o
+[151/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4a.cpp.o
+[152/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4v.cpp.o
+[153/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4ua.cpp.o
+[154/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4uv.cpp.o
+[155/225] Provisioning UI assets
+-- UI: downloading from b1: https://huggingface.co/buckets/ggml-org/llama-ui/resolve/b1/dist.tar.gz
+-- UI: download dist.tar.gz.sha256 from b1 failed: "HTTP response code said error"
+-- UI: downloading from latest: https://huggingface.co/buckets/ggml-org/llama-ui/resolve/latest/dist.tar.gz
+-- UI: archive verified and extracted
+-- UI: HF download succeeded, stamp updated (ggml-org/llama-ui|b1, resolved: latest)
+-- UI: gzip compression applied (<repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_cpu_server-e09a78a25dec-armv8.7a/tools/ui/ui-gzip/_gzip)
+-- UI: embedded 70 assets
+[156/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/glm4v.cpp.o
+[157/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/granite-speech.cpp.o
+[158/225] Building CXX object common/CMakeFiles/llama-common.dir/jinja/value.cpp.o
+[159/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/granite4-vision.cpp.o
+[160/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/hunyuanvl.cpp.o
+[161/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/internvl.cpp.o
+[162/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/kimivl.cpp.o
+[163/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/kimik25.cpp.o
+[164/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/nemotron-v2-vl.cpp.o
+[165/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/nemotron-omni.cpp.o
+[166/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/muse-spark-audio.cpp.o
+[167/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/muse-glimmer.cpp.o
+[168/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/llama4.cpp.o
+[169/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/llava.cpp.o
+[170/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/minicpmv.cpp.o
+[171/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/paddleocr.cpp.o
+[172/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pixtral.cpp.o
+[173/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen2vl.cpp.o
+[174/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/sensenova-u1.cpp.o
+[175/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3vl.cpp.o
+[176/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/minimax-m3.cpp.o
+[177/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/lfm3vl.cpp.o
+[178/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/lfm3a.cpp.o
+[179/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/lfm3a-gen.cpp.o
+[180/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/ling3vl.cpp.o
+[181/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mimovl.cpp.o
+[182/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper.cpp.o
+[183/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3a.cpp.o
+[184/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3tts-spkenc.cpp.o
+[185/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mimo-audio.cpp.o
+[186/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-spkenc.cpp.o
+[187/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-seanet.cpp.o
+[188/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3tts-gen.cpp.o
+[189/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/clip.cpp.o
+[190/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/soprano.cpp.o
+[191/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/step3vl.cpp.o
+[192/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/siglip.cpp.o
+[193/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-gen.cpp.o
+[194/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/whisper-enc.cpp.o
+[195/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/voxtral-rt.cpp.o
+[196/225] Linking CXX static library common/libllama-common.a
+[197/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/youtuvl.cpp.o
+[198/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseekocr2.cpp.o
+[199/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseekocr.cpp.o
+[200/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mobilenetv5.cpp.o
+[201/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/yasa2.cpp.o
+[202/225] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/parakeet.cpp.o
+[203/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-chat.cpp.o
+[204/225] Building CXX object tools/ui/CMakeFiles/llama-ui.dir/ui.cpp.o
+[205/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-stream.cpp.o
+[206/225] Linking CXX static library tools/mtmd/libmtmd.a
+[207/225] Linking CXX static library tools/ui/libllama-ui.a
+[208/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-queue.cpp.o
+[209/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-common.cpp.o
+[210/225] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-connect.cpp.o
+[211/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-decision.cpp.o
+[212/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-task.cpp.o
+[213/225] Building CXX object tools/server/CMakeFiles/llama-server.dir/main.cpp.o
+[214/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-realtime.cpp.o
+[215/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-mcp.cpp.o
+[216/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-schema.cpp.o
+[217/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-tools.cpp.o
+[218/225] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server.cpp.o
+[219/225] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-models-sched.cpp.o
+[220/225] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-http.cpp.o
+[221/225] Building CXX object tools/server/CMakeFiles/server-context.dir/server-context.cpp.o
+[222/225] Linking CXX static library tools/server/libserver-context.a
+[223/225] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-models.cpp.o
+[224/225] Linking CXX static library tools/server/libllama-server-impl.a
+[225/225] Linking CXX executable bin/llama-server
+[DONE] cpu: llama.cpp e09a78a25dec -> <repo>/hardware/Benchmark-Harness/paper_table5/third_party/out/head/llama_cpu_server
+[RUN] git fetch -q --depth 1 origin master
+[RUN] git fetch -q --depth 1 origin v2024.10.24
+[RUN] git fetch -q --depth 1 origin v2024.10.24
+[RUN] <home>/Library/Android/sdk/cmake/4.1.2/bin/cmake -S <repo>/hardware/Benchmark-Harness/paper_table5/third_party/src/llama.cpp-e09a78a25dec -B <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a -G Ninja -DCMAKE_MAKE_PROGRAM=<home>/Library/Android/sdk/cmake/4.1.2/bin/ninja -DCMAKE_TOOLCHAIN_FILE=<home>/Library/Android/sdk/ndk/30.0.14904198/build/cmake/android.toolchain.cmake -DANDROID_ABI=arm64-v8a -DANDROID_PLATFORM=android-28 -DCMAKE_BUILD_TYPE=Release -DCMAKE_C_FLAGS=-march=armv8.7a -DCMAKE_CXX_FLAGS=-march=armv8.7a -DGGML_OPENMP=OFF -DGGML_LLAMAFILE=OFF -DBUILD_SHARED_LIBS=OFF -DLLAMA_CURL=OFF -DLLAMA_BUILD_TESTS=OFF -DLLAMA_BUILD_EXAMPLES=OFF -DLLAMA_BUILD_SERVER=ON -DGGML_OPENCL=ON -DGGML_OPENCL_USE_ADRENO_KERNELS=ON -DGGML_OPENCL_EMBED_KERNELS=ON -DOpenCL_INCLUDE_DIR=<repo>/hardware/Benchmark-Harness/paper_table5/third_party/src/OpenCL-Headers-886dc9b7ff48 -DOpenCL_LIBRARY=<repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/opencl-icd-loader/libOpenCL.so
+-- The C compiler identification is Clang 21.0.0
+-- The CXX compiler identification is Clang 21.0.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: <home>/Library/Android/sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: <home>/Library/Android/sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- llama.cpp version: 0.8.0-dev
+CMAKE_BUILD_TYPE=Release
+-- Found Git: /usr/bin/git (found version "2.50.1 (Apple Git-155)")
+-- The ASM compiler identification is Clang with GNU-like command-line
+-- Found assembler: <home>/Library/Android/sdk/ndk/30.0.14904198/toolchains/llvm/prebuilt/darwin-x86_64/bin/clang
+-- Setting GGML_NATIVE_DEFAULT to OFF
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Failed
+-- Check if compiler accepts -pthread
+-- Check if compiler accepts -pthread - yes
+-- Found Threads: TRUE
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- GGML_SYSTEM_ARCH: ARM
+-- Including CPU backend
+-- ARM detected
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E
+-- Performing Test GGML_COMPILER_SUPPORTS_FP16_FORMAT_I3E - Failed
+-- Checking for ARM features using flags:
+-- Performing Test HAVE_DOTPROD
+-- Performing Test HAVE_DOTPROD - Success
+-- Performing Test HAVE_SVE
+-- Performing Test HAVE_SVE - Failed
+-- Performing Test HAVE_MATMUL_INT8
+-- Performing Test HAVE_MATMUL_INT8 - Success
+-- Performing Test HAVE_FMA
+-- Performing Test HAVE_FMA - Success
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC
+-- Performing Test HAVE_FP16_VECTOR_ARITHMETIC - Failed
+-- Performing Test HAVE_SME
+-- Performing Test HAVE_SME - Failed
+-- Adding CPU backend variant ggml-cpu:  
+-- Looking for CL_VERSION_3_0
+-- Looking for CL_VERSION_3_0 - found
+-- Found OpenCL: <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/opencl-icd-loader/libOpenCL.so (found version "3.0")
+-- Found Python3: /opt/homebrew/Frameworks/Python.framework/Versions/3.14/bin/python3.14 (found version "3.14.4") found components: Interpreter
+-- OpenCL will use matmul kernels optimized for Adreno
+-- opencl: embedding kernel add
+-- opencl: embedding kernel add_id
+-- opencl: embedding kernel moe_add_id_glu
+-- opencl: embedding kernel argmax
+-- opencl: embedding kernel argsort
+-- opencl: embedding kernel top_k
+-- opencl: embedding kernel lightning_indexer
+-- opencl: embedding kernel tri
+-- opencl: embedding kernel fill
+-- opencl: embedding kernel clamp
+-- opencl: embedding kernel cpy
+-- opencl: embedding kernel cvt
+-- opencl: embedding kernel diag_mask_inf
+-- opencl: embedding kernel diag
+-- opencl: embedding kernel div
+-- opencl: embedding kernel gelu
+-- opencl: embedding kernel get_rows
+-- opencl: embedding kernel glu
+-- opencl: embedding kernel group_norm
+-- opencl: embedding kernel solve_tri
+-- opencl: embedding kernel im2col_f32
+-- opencl: embedding kernel im2col_f16
+-- opencl: embedding kernel im2col_3d_f32
+-- opencl: embedding kernel im2col_3d_f16
+-- opencl: embedding kernel mean
+-- opencl: embedding kernel mul_mv_f16_f16
+-- opencl: embedding kernel mul_mv_f16_f32_1row
+-- opencl: embedding kernel mul_mv_f16_f32_l4
+-- opencl: embedding kernel mul_mv_f16_f32
+-- opencl: embedding kernel mul_mv_f16_f32_mrow
+-- opencl: embedding kernel mul_mv_f32_f32
+-- opencl: embedding kernel mul_mv_q1_0_f32
+-- opencl: embedding kernel mul_mv_q1_0_f32_flat
+-- opencl: embedding kernel mul_mv_q4_0_f32
+-- opencl: embedding kernel mul_mv_q4_0_f32_v
+-- opencl: embedding kernel mul_mv_q4_0_f32_8x_flat
+-- opencl: embedding kernel mul_mv_q4_0_f32_1d_8x_flat
+-- opencl: embedding kernel mul_mv_q4_0_f32_1d_16x_flat
+-- opencl: embedding kernel mul_mv_q4_1_f32
+-- opencl: embedding kernel mul_mv_q4_1_f32_flat
+-- opencl: embedding kernel gemm_noshuffle_q2_k_q8_1_dp4a
+-- opencl: embedding kernel gemv_noshuffle_q2_k_f32
+-- opencl: embedding kernel gemm_noshuffle_q2_k_f32
+-- opencl: embedding kernel gemm_noshuffle_q3_k_f32
+-- opencl: embedding kernel gemm_noshuffle_q3_k_q8_1_dp4a
+-- opencl: embedding kernel gemv_noshuffle_q3_k_f32
+-- opencl: embedding kernel mul_mv_q2_k_f32
+-- opencl: embedding kernel mul_mv_q3_k_f32
+-- opencl: embedding kernel mul_mv_q3_k_f32_flat
+-- opencl: embedding kernel mul_mm_q3_k_f32_l4_lm
+-- opencl: embedding kernel mul_mv_q2_k_f32_flat
+-- opencl: embedding kernel mul_mm_q2_k_f32_l4_lm
+-- opencl: embedding kernel mul_mv_q4_k_f32
+-- opencl: embedding kernel mul_mv_q4_k_f32_flat
+-- opencl: embedding kernel mul_mv_q5_0_f32
+-- opencl: embedding kernel mul_mv_q5_0_f32_flat
+-- opencl: embedding kernel mul_mv_q5_1_f32
+-- opencl: embedding kernel mul_mv_q5_1_f32_flat
+-- opencl: embedding kernel mul_mv_q5_k_f32
+-- opencl: embedding kernel mul_mv_q5_k_f32_flat
+-- opencl: embedding kernel mul_mv_q6_k_f32
+-- opencl: embedding kernel mul_mv_q6_k_f32_flat
+-- opencl: embedding kernel mul_mv_q8_0_f32
+-- opencl: embedding kernel mul_mv_q8_0_f32_flat
+-- opencl: embedding kernel mul_mv_iq4_nl_f32
+-- opencl: embedding kernel mul_mv_iq4_nl_f32_flat
+-- opencl: embedding kernel mul_mv_mxfp4_f32
+-- opencl: embedding kernel mul_mv_mxfp4_f32_flat
+-- opencl: embedding kernel mul_mv_id_q4_0_f32_8x_flat
+-- opencl: embedding kernel mul_mv_id_q8_0_f32
+-- opencl: embedding kernel mul_mv_id_q8_0_f32_flat
+-- opencl: embedding kernel mul_mv_id_mxfp4_f32
+-- opencl: embedding kernel mul_mv_id_mxfp4_f32_flat
+-- opencl: embedding kernel mul_mat_id_utils
+-- opencl: embedding kernel gemm_moe_q4_0_f32_ns
+-- opencl: embedding kernel gemm_moe_q4_0_q8_1_dp4a
+-- opencl: embedding kernel gemv_moe_q4_0_f32_ns
+-- opencl: embedding kernel gemm_moe_q8_0_f32_ns
+-- opencl: embedding kernel gemm_moe_q4_1_f32_ns
+-- opencl: embedding kernel gemv_moe_q4_1_f32_ns
+-- opencl: embedding kernel gemm_moe_q5_0_f32_ns
+-- opencl: embedding kernel gemv_moe_q5_0_f32_ns
+-- opencl: embedding kernel gemm_moe_q5_1_f32_ns
+-- opencl: embedding kernel gemv_moe_q5_1_f32_ns
+-- opencl: embedding kernel gemm_moe_q4_k_f32_ns
+-- opencl: embedding kernel gemm_moe_q4_k_q8_1_dp4a
+-- opencl: embedding kernel gemm_moe_q6_k_q8_1_dp4a
+-- opencl: embedding kernel gemm_moe_q8_1_dp4a
+-- opencl: embedding kernel moe_reorder_quant_a_q8_1
+-- opencl: embedding kernel transpose_activation_q8
+-- opencl: embedding kernel gemm_noshuffle_q4_k_q8_1_dp4a
+-- opencl: embedding kernel gemm_noshuffle_q5_k_q8_1_dp4a
+-- opencl: embedding kernel gemm_noshuffle_q6_k_q8_1_dp4a
+-- opencl: embedding kernel gemm_noshuffle_q8_0_q8_1_dp4a
+-- opencl: embedding kernel gemm_noshuffle_q5_0_q8_1_dp4a
+-- opencl: embedding kernel gemm_noshuffle_iq4_nl_q8_1_dp4a
+-- opencl: embedding kernel gemm_noshuffle_q4_0_q8_1_dp4a
+-- opencl: embedding kernel gemm_coopk_q4_0_q8_1_dp4a
+-- opencl: embedding kernel gemm_coopk_q4_k_q8_1_dp4a
+-- opencl: embedding kernel gemm_coopk_q6_k_q8_1_dp4a
+-- opencl: embedding kernel quant_a_q8_1
+-- opencl: embedding kernel gemv_moe_q4_k_f32_ns
+-- opencl: embedding kernel gemm_moe_q5_k_f32_ns
+-- opencl: embedding kernel gemv_moe_q5_k_f32_ns
+-- opencl: embedding kernel gemm_moe_q6_k_f32_ns
+-- opencl: embedding kernel gemv_moe_q6_k_f32_ns
+-- opencl: embedding kernel gemm_moe_mxfp4_f32
+-- opencl: embedding kernel gemv_moe_mxfp4_f32
+-- opencl: embedding kernel gemm_moe_mxfp4_f32_ns
+-- opencl: embedding kernel gemm_moe_mxfp4_q8_1_dp4a
+-- opencl: embedding kernel gemv_moe_mxfp4_f32_ns
+-- opencl: embedding kernel moe_reorder_b
+-- opencl: embedding kernel moe_combine
+-- opencl: embedding kernel moe_sort_by_expert
+-- opencl: embedding kernel mul_mm_f32_f32_l4_lm
+-- opencl: embedding kernel mul_mm_f16_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q1_0_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q4_0_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q4_1_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q5_0_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q5_1_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q8_0_f32_l4_lm
+-- opencl: embedding kernel mul_mm_iq4_nl_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q4_k_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q5_k_f32_l4_lm
+-- opencl: embedding kernel mul_mm_q6_k_f32_l4_lm
+-- opencl: embedding kernel gemv_noshuffle_q1_0_f32
+-- opencl: embedding kernel gemm_noshuffle_q1_0_f32
+-- opencl: embedding kernel gemv_noshuffle_q4_0_f32
+-- opencl: embedding kernel gemv_noshuffle_q4_0_f32_spec
+-- opencl: embedding kernel gemm_noshuffle_q4_0_f32
+-- opencl: embedding kernel gemv_noshuffle_q4_0_f32_32b_trans
+-- opencl: embedding kernel gemv_noshuffle_q4_1_f32
+-- opencl: embedding kernel gemm_noshuffle_q4_1_f32
+-- opencl: embedding kernel gemv_noshuffle_q5_0_f32
+-- opencl: embedding kernel gemm_noshuffle_q5_0_f32
+-- opencl: embedding kernel gemv_noshuffle_q5_1_f32
+-- opencl: embedding kernel gemm_noshuffle_q5_1_f32
+-- opencl: embedding kernel gemv_noshuffle_iq4_nl_f32
+-- opencl: embedding kernel gemm_noshuffle_iq4_nl_f32
+-- opencl: embedding kernel gemv_noshuffle_q8_0_f32
+-- opencl: embedding kernel gemm_noshuffle_q8_0_f32
+-- opencl: embedding kernel gemv_noshuffle_q4_k_f32
+-- opencl: embedding kernel gemv_noshuffle_q4_k_f32_o4
+-- opencl: embedding kernel gemv_noshuffle_q4_k_f32_tiled
+-- opencl: embedding kernel gemm_noshuffle_q4_K_f32_tiled_dp4a
+-- opencl: embedding kernel gemm_noshuffle_q4_k_f32
+-- opencl: embedding kernel gemv_noshuffle_q4_k_f32_32b_trans
+-- opencl: embedding kernel gemv_noshuffle_q6_k_f32
+-- opencl: embedding kernel gemv_noshuffle_q6_k_f32_o4
+-- opencl: embedding kernel gemv_noshuffle_q6_k_f32_tiled
+-- opencl: embedding kernel gemm_noshuffle_q6_k_f32
+-- opencl: embedding kernel gemm_noshuffle_q6_k_f32_tiled
+-- opencl: embedding kernel gemv_noshuffle_q6_k_f32_32b_trans
+-- opencl: embedding kernel gemv_noshuffle_q5_k_f32
+-- opencl: embedding kernel gemm_noshuffle_q5_k_f32
+-- opencl: embedding kernel gemv_noshuffle_q5_k_f32_32b_trans
+-- opencl: embedding kernel mul
+-- opencl: embedding kernel neg
+-- opencl: embedding kernel norm
+-- opencl: embedding kernel relu
+-- opencl: embedding kernel l2_norm
+-- opencl: embedding kernel rms_norm
+-- opencl: embedding kernel rope
+-- opencl: embedding kernel scale
+-- opencl: embedding kernel set_rows
+-- opencl: embedding kernel sigmoid
+-- opencl: embedding kernel silu
+-- opencl: embedding kernel softmax_4_f32
+-- opencl: embedding kernel softmax_4_f16
+-- opencl: embedding kernel softmax_f32
+-- opencl: embedding kernel softmax_f16
+-- opencl: embedding kernel sqr
+-- opencl: embedding kernel sqrt
+-- opencl: embedding kernel ssm_conv
+-- opencl: embedding kernel ssm_scan
+-- opencl: embedding kernel gated_delta_net
+-- opencl: embedding kernel sub
+-- opencl: embedding kernel sum_rows
+-- opencl: embedding kernel cumsum
+-- opencl: embedding kernel transpose
+-- opencl: embedding kernel concat
+-- opencl: embedding kernel tsembd
+-- opencl: embedding kernel upscale
+-- opencl: embedding kernel tanh
+-- opencl: embedding kernel exp
+-- opencl: embedding kernel expm1
+-- opencl: embedding kernel abs
+-- opencl: embedding kernel unary_ext
+-- opencl: embedding kernel softplus
+-- opencl: embedding kernel pad
+-- opencl: embedding kernel repeat
+-- opencl: embedding kernel mul_mat_f16_f32
+-- opencl: embedding kernel mul_mm_f16_f32_kq_kqv
+-- opencl: embedding kernel conv2d
+-- opencl: embedding kernel conv2d_f16_f32
+-- opencl: embedding kernel conv2_dw
+-- opencl: embedding kernel flash_attn_repack
+-- opencl: embedding kernel flash_attn_pre_f16
+-- opencl: embedding kernel flash_attn_f32_f16
+-- opencl: embedding kernel flash_attn_f32_q8_0
+-- opencl: embedding kernel flash_attn_f32_q4_0
+-- opencl: embedding kernel flash_attn_f16
+-- opencl: embedding kernel flash_attn_f32
+-- opencl: embedding kernel gemm_xmem_f16_f32_os8
+-- opencl: embedding kernel sdpa_xmem_f32_f16_os8
+-- Including OpenCL backend
+-- ggml version: 0.28.0
+-- ggml commit:  e09a78a2
+-- Looking for pthread_create in pthreads
+-- Looking for pthread_create in pthreads - not found
+-- Looking for pthread_create in pthread
+-- Looking for pthread_create in pthread - not found
+-- Could NOT find OpenSSL, try to set the path to OpenSSL root folder in the system variable OPENSSL_ROOT_DIR (missing: OPENSSL_CRYPTO_LIBRARY OPENSSL_INCLUDE_DIR) 
+CMake Warning at vendor/cpp-httplib/CMakeLists.txt:154 (message):
+  OpenSSL not found, HTTPS support disabled
+
+
+-- Disabling MTMD_VIDEO because LLAMA_SUBPROCESS is OFF
+-- Generating embedded license file for target: llama-app
+-- Configuring done (2.4s)
+-- Generating done (0.1s)
+-- Build files have been written to: <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a
+[RUN] <home>/Library/Android/sdk/cmake/4.1.2/bin/cmake --build <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a -j 10 --target llama-server
+[1/434] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-threading.cpp.o
+[2/434] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-alloc.c.o
+[3/434] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml.cpp.o
+[4/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/hbm.cpp.o
+[5/434] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.c.o
+[6/434] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-opt.cpp.o
+[7/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ggml-cpu.cpp.o
+[8/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/traits.cpp.o
+[9/434] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend.cpp.o
+[10/434] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml.c.o
+[11/434] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/quants.c.o
+[12/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/amx.cpp.o
+[13/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/amx/mmq.cpp.o
+[14/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled-kernel.cpp.o
+[15/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/tiled/tiled.cpp.o
+[16/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/vec.cpp.o
+[17/434] Building C object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/quants.c.o
+[18/434] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/ggml-backend-meta.cpp.o
+[19/434] Building CXX object vendor/hash/CMakeFiles/vendor-hash.dir/hash.cpp.o
+[20/434] Building CXX object vendor/hash/CMakeFiles/vendor-hash.dir/sha1/sha1.c.o
+[21/434] Building C object vendor/hash/CMakeFiles/vendor-hash.dir/sha256/sha256.c.o
+[22/434] Building CXX object ggml/src/CMakeFiles/ggml-base.dir/gguf.cpp.o
+[23/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/binary-ops.cpp.o
+[24/434] Building CXX object common/CMakeFiles/llama-common-base.dir/build-info.cpp.o
+[25/434] Linking CXX static library common/libllama-common-base.a
+[26/434] Building C object vendor/hash/CMakeFiles/vendor-hash.dir/xxhash/xxhash.c.o
+[27/434] Linking CXX static library vendor/hash/libvendor-hash.a
+[28/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/arch/arm/repack.cpp.o
+[29/434] Building C object ggml/src/CMakeFiles/ggml-base.dir/ggml-quants.c.o
+[30/434] Linking CXX static library ggml/src/libggml-base.a
+[31/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/add.cl.h
+[32/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/argmax.cl.h
+[33/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/moe_add_id_glu.cl.h
+[34/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/argsort.cl.h
+[35/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/add_id.cl.h
+[36/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/top_k.cl.h
+[37/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/tri.cl.h
+[38/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/lightning_indexer.cl.h
+[39/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/clamp.cl.h
+[40/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/fill.cl.h
+[41/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/cvt.cl.h
+[42/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/cpy.cl.h
+[43/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/diag_mask_inf.cl.h
+[44/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/div.cl.h
+[45/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/diag.cl.h
+[46/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/get_rows.cl.h
+[47/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gelu.cl.h
+[48/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/solve_tri.cl.h
+[49/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/glu.cl.h
+[50/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/group_norm.cl.h
+[51/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/im2col_f32.cl.h
+[52/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/im2col_f16.cl.h
+[53/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/im2col_3d_f32.cl.h
+[54/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mean.cl.h
+[55/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/im2col_3d_f16.cl.h
+[56/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_f16_f32_1row.cl.h
+[57/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_f16_f16.cl.h
+[58/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_f16_f32_l4.cl.h
+[59/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_f16_f32.cl.h
+[60/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_f16_f32_mrow.cl.h
+[61/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q1_0_f32.cl.h
+[62/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_f32_f32.cl.h
+[63/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/unary-ops.cpp.o
+[64/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_0_f32.cl.h
+[65/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q1_0_f32_flat.cl.h
+[66/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_0_f32_v.cl.h
+[67/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_0_f32_8x_flat.cl.h
+[68/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_0_f32_1d_8x_flat.cl.h
+[69/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_1_f32.cl.h
+[70/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_1_f32_flat.cl.h
+[71/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_0_f32_1d_16x_flat.cl.h
+[72/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q2_k_q8_1_dp4a.cl.h
+[73/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q2_k_f32.cl.h
+[74/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q2_k_f32.cl.h
+[75/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q3_k_f32.cl.h
+[76/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q3_k_q8_1_dp4a.cl.h
+[77/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q3_k_f32.cl.h
+[78/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q2_k_f32.cl.h
+[79/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q3_k_f32.cl.h
+[80/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q3_k_f32_flat.cl.h
+[81/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q3_k_f32_l4_lm.cl.h
+[82/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q2_k_f32_flat.cl.h
+[83/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q2_k_f32_l4_lm.cl.h
+[84/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_k_f32.cl.h
+[85/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q5_0_f32.cl.h
+[86/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q4_k_f32_flat.cl.h
+[87/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q5_0_f32_flat.cl.h
+[88/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q5_1_f32_flat.cl.h
+[89/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q5_1_f32.cl.h
+[90/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q5_k_f32.cl.h
+[91/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/repack.cpp.o
+[92/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q5_k_f32_flat.cl.h
+[93/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q6_k_f32.cl.h
+[94/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_iq4_nl_f32.cl.h
+[95/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q6_k_f32_flat.cl.h
+[96/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q8_0_f32_flat.cl.h
+[97/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_q8_0_f32.cl.h
+[98/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_iq4_nl_f32_flat.cl.h
+[99/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_mxfp4_f32.cl.h
+[100/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_mxfp4_f32_flat.cl.h
+[101/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_id_q4_0_f32_8x_flat.cl.h
+[102/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_id_q8_0_f32.cl.h
+[103/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_id_q8_0_f32_flat.cl.h
+[104/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_id_mxfp4_f32.cl.h
+[105/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mv_id_mxfp4_f32_flat.cl.h
+[106/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q4_0_f32_ns.cl.h
+[107/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mat_id_utils.cl.h
+[108/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q4_0_q8_1_dp4a.cl.h
+[109/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q8_0_f32_ns.cl.h
+[110/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q4_0_f32_ns.cl.h
+[111/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q4_1_f32_ns.cl.h
+[112/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q4_1_f32_ns.cl.h
+[113/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q5_1_f32_ns.cl.h
+[114/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q5_0_f32_ns.cl.h
+[115/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q5_0_f32_ns.cl.h
+[116/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q5_1_f32_ns.cl.h
+[117/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q4_k_f32_ns.cl.h
+[118/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q6_k_q8_1_dp4a.cl.h
+[119/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q4_k_q8_1_dp4a.cl.h
+[120/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q4_k_q8_1_dp4a.cl.h
+[121/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/transpose_activation_q8.cl.h
+[122/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/moe_reorder_quant_a_q8_1.cl.h
+[123/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q8_1_dp4a.cl.h
+[124/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q6_k_q8_1_dp4a.cl.h
+[125/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q8_0_q8_1_dp4a.cl.h
+[126/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q5_k_q8_1_dp4a.cl.h
+[127/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_iq4_nl_q8_1_dp4a.cl.h
+[128/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q5_0_q8_1_dp4a.cl.h
+[129/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q4_0_q8_1_dp4a.cl.h
+[130/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_coopk_q4_0_q8_1_dp4a.cl.h
+[131/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_coopk_q6_k_q8_1_dp4a.cl.h
+[132/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/quant_a_q8_1.cl.h
+[133/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_coopk_q4_k_q8_1_dp4a.cl.h
+[134/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q5_k_f32_ns.cl.h
+[135/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q4_k_f32_ns.cl.h
+[136/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q5_k_f32_ns.cl.h
+[137/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_q6_k_f32_ns.cl.h
+[138/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_q6_k_f32_ns.cl.h
+[139/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_mxfp4_f32.cl.h
+[140/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_mxfp4_f32.cl.h
+[141/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_mxfp4_f32_ns.cl.h
+[142/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_moe_mxfp4_q8_1_dp4a.cl.h
+[143/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/moe_reorder_b.cl.h
+[144/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_moe_mxfp4_f32_ns.cl.h
+[145/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/moe_combine.cl.h
+[146/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/moe_sort_by_expert.cl.h
+[147/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_f32_f32_l4_lm.cl.h
+[148/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_f16_f32_l4_lm.cl.h
+[149/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q4_0_f32_l4_lm.cl.h
+[150/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q1_0_f32_l4_lm.cl.h
+[151/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q4_1_f32_l4_lm.cl.h
+[152/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q5_0_f32_l4_lm.cl.h
+[153/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q5_1_f32_l4_lm.cl.h
+[154/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q8_0_f32_l4_lm.cl.h
+[155/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q4_k_f32_l4_lm.cl.h
+[156/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_iq4_nl_f32_l4_lm.cl.h
+[157/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q5_k_f32_l4_lm.cl.h
+[158/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_q6_k_f32_l4_lm.cl.h
+[159/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q1_0_f32.cl.h
+[160/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q1_0_f32.cl.h
+[161/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_0_f32.cl.h
+[162/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_0_f32_spec.cl.h
+[163/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q4_0_f32.cl.h
+[164/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_0_f32_32b_trans.cl.h
+[165/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_1_f32.cl.h
+[166/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q4_1_f32.cl.h
+[167/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q5_0_f32.cl.h
+[168/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q5_0_f32.cl.h
+[169/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q5_1_f32.cl.h
+[170/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q5_1_f32.cl.h
+[171/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_iq4_nl_f32.cl.h
+[172/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_iq4_nl_f32.cl.h
+[173/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q8_0_f32.cl.h
+[174/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q8_0_f32.cl.h
+[175/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_k_f32_o4.cl.h
+[176/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_k_f32.cl.h
+[177/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_k_f32_tiled.cl.h
+[178/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q4_K_f32_tiled_dp4a.cl.h
+[179/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q4_k_f32.cl.h
+[180/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q6_k_f32_o4.cl.h
+[181/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q4_k_f32_32b_trans.cl.h
+[182/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q6_k_f32.cl.h
+[183/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q6_k_f32_tiled.cl.h
+[184/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q6_k_f32.cl.h
+[185/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q6_k_f32_tiled.cl.h
+[186/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q6_k_f32_32b_trans.cl.h
+[187/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_noshuffle_q5_k_f32.cl.h
+[188/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q5_k_f32_32b_trans.cl.h
+[189/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemv_noshuffle_q5_k_f32.cl.h
+[190/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/neg.cl.h
+[191/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul.cl.h
+[192/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/norm.cl.h
+[193/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/relu.cl.h
+[194/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/rms_norm.cl.h
+[195/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/l2_norm.cl.h
+[196/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/rope.cl.h
+[197/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/scale.cl.h
+[198/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/set_rows.cl.h
+[199/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/sigmoid.cl.h
+[200/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/silu.cl.h
+[201/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/softmax_f32.cl.h
+[202/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/softmax_4_f32.cl.h
+[203/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/softmax_4_f16.cl.h
+[204/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/softmax_f16.cl.h
+[205/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/sqr.cl.h
+[206/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/sqrt.cl.h
+[207/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/ssm_conv.cl.h
+[208/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/ssm_scan.cl.h
+[209/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gated_delta_net.cl.h
+[210/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/sub.cl.h
+[211/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/sum_rows.cl.h
+[212/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/cumsum.cl.h
+[213/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/transpose.cl.h
+[214/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/concat.cl.h
+[215/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/tsembd.cl.h
+[216/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/upscale.cl.h
+[217/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/tanh.cl.h
+[218/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/exp.cl.h
+[219/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/expm1.cl.h
+[220/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/abs.cl.h
+[221/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/unary_ext.cl.h
+[222/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/softplus.cl.h
+[223/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/repeat.cl.h
+[224/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/pad.cl.h
+[225/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mat_f16_f32.cl.h
+[226/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/mul_mm_f16_f32_kq_kqv.cl.h
+[227/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/conv2d.cl.h
+[228/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/conv2_dw.cl.h
+[229/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/conv2d_f16_f32.cl.h
+[230/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_repack.cl.h
+[231/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_f32_f16.cl.h
+[232/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_pre_f16.cl.h
+[233/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_f32_q8_0.cl.h
+[234/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_f16.cl.h
+[235/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_f32_q4_0.cl.h
+[236/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/gemm_xmem_f16_f32_os8.cl.h
+[237/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/flash_attn_f32.cl.h
+[238/434] Generate <repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/ggml/src/ggml-opencl/autogenerated/sdpa_xmem_f32_f16_os8.cl.h
+[239/434] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-dl.cpp.o
+[240/434] Building CXX object ggml/src/ggml-opencl/CMakeFiles/ggml-opencl.dir/cl-program-cache.cpp.o
+[241/434] Building CXX object ggml/src/CMakeFiles/ggml.dir/ggml-backend-reg.cpp.o
+[242/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_10_cxx.cxx.o
+[243/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_8_cxx.cxx.o
+[244/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_7_cxx.cxx.o
+[245/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_9_cxx.cxx.o
+[246/434] Building CXX object ggml/src/CMakeFiles/ggml-cpu.dir/ggml-cpu/ops.cpp.o
+[247/434] Linking CXX static library ggml/src/libggml-cpu.a
+[248/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_4_cxx.cxx.o
+[249/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_6_cxx.cxx.o
+[250/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_5_cxx.cxx.o
+[251/434] Provisioning UI assets
+-- UI: downloading from b1: https://huggingface.co/buckets/ggml-org/llama-ui/resolve/b1/dist.tar.gz
+-- UI: download dist.tar.gz.sha256 from b1 failed: "HTTP response code said error"
+-- UI: downloading from latest: https://huggingface.co/buckets/ggml-org/llama-ui/resolve/latest/dist.tar.gz
+-- UI: archive verified and extracted
+-- UI: HF download succeeded, stamp updated (ggml-org/llama-ui|b1, resolved: latest)
+-- UI: gzip compression applied (<repo>/hardware/Benchmark-Harness/paper_table5/third_party/build/llama_gpu_server-e09a78a25dec-armv8.7a/tools/ui/ui-gzip/_gzip)
+-- UI: embedded 70 assets
+[252/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_2_cxx.cxx.o
+[253/434] Building CXX object src/CMakeFiles/llama.dir/llama-arch.cpp.o
+[254/434] Building CXX object src/CMakeFiles/llama.dir/llama.cpp.o
+[255/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_3_cxx.cxx.o
+[256/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_0_cxx.cxx.o
+[257/434] Building CXX object src/CMakeFiles/llama.dir/llama-adapter.cpp.o
+[258/434] Building CXX object src/CMakeFiles/llama.dir/llama-cparams.cpp.o
+[259/434] Building CXX object src/CMakeFiles/llama.dir/llama-chat.cpp.o
+[260/434] Building CXX object src/CMakeFiles/llama.dir/llama-hparams.cpp.o
+[261/434] Building CXX object src/CMakeFiles/llama.dir/Unity/unity_1_cxx.cxx.o
+[262/434] Building CXX object src/CMakeFiles/llama.dir/llama-impl.cpp.o
+[263/434] Building CXX object src/CMakeFiles/llama.dir/llama-io.cpp.o
+[264/434] Building CXX object src/CMakeFiles/llama.dir/llama-batch.cpp.o
+[265/434] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa.cpp.o
+[266/434] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-iswa.cpp.o
+[267/434] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsa-iswa.cpp.o
+[268/434] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-msa.cpp.o
+[269/434] Building CXX object src/CMakeFiles/llama.dir/llama-memory.cpp.o
+[270/434] Building CXX object src/CMakeFiles/llama.dir/llama-graph.cpp.o
+[271/434] Building CXX object src/CMakeFiles/llama.dir/llama-context.cpp.o
+[272/434] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid.cpp.o
+[273/434] Building CXX object src/CMakeFiles/llama.dir/llama-moe-cache.cpp.o
+[274/434] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-iswa.cpp.o
+[275/434] Building CXX object src/CMakeFiles/llama.dir/llama-grammar.cpp.o
+[276/434] Building CXX object src/CMakeFiles/llama.dir/llama-mmap.cpp.o
+[277/434] Building CXX object src/CMakeFiles/llama.dir/llama-memory-recurrent.cpp.o
+[278/434] Building CXX object src/CMakeFiles/llama.dir/llama-memory-hybrid-idx.cpp.o
+[279/434] Building CXX object src/CMakeFiles/llama.dir/llama-model-saver.cpp.o
+[280/434] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache-dsv4.cpp.o
+[281/434] Building CXX object src/CMakeFiles/llama.dir/llama-kv-cache.cpp.o
+[282/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/parsers.cpp.o
+[283/434] Building CXX object vendor/cpp-httplib/CMakeFiles/cpp-httplib.dir/httplib.cpp.o
+[284/434] Building CXX object src/CMakeFiles/llama.dir/llama-model-loader.cpp.o
+[285/434] Linking CXX static library vendor/cpp-httplib/libcpp-httplib.a
+[286/434] Building CXX object src/CMakeFiles/llama.dir/llama-quant.cpp.o
+[287/434] Building CXX object src/CMakeFiles/llama.dir/llama-sampler.cpp.o
+[288/434] Building CXX object src/CMakeFiles/llama.dir/llama-vocab.cpp.o
+[289/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/cohere2moe.cpp.o
+[290/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/functionary-v3-2.cpp.o
+[291/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gemma4.cpp.o
+[292/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/deepseek.cpp.o
+[293/434] Building CXX object src/CMakeFiles/llama.dir/unicode.cpp.o
+[294/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gigachat-v3.cpp.o
+[295/434] Building CXX object src/CMakeFiles/llama.dir/llama-model.cpp.o
+[296/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/gpt-oss.cpp.o
+[297/434] Building CXX object ggml/src/ggml-opencl/CMakeFiles/ggml-opencl.dir/ggml-opencl.cpp.o
+<repo>/hardware/Benchmark-Harness/paper_table5/third_party/src/llama.cpp-e09a78a25dec/ggml/src/ggml-opencl/ggml-opencl.cpp:9896:9: warning: TODO: implement BF16, Q4_0, Q4_1, Q5_0, Q5_1, Q8_0, IQ4_NL support (https://github.com/ggml-org/llama.cpp/pull/14661) [-W#pragma-messages]
+ 9896 | #pragma message("TODO: implement BF16, Q4_0, Q4_1, Q5_0, Q5_1, Q8_0, IQ4_NL support (https://github.com/ggml-org/llama.cpp/pull/14661)")
+      |         ^
+1 warning generated.
+[298/434] Linking CXX static library ggml/src/ggml-opencl/libggml-opencl.a
+[299/434] Building CXX object src/CMakeFiles/llama.dir/unicode-data.cpp.o
+[300/434] Linking CXX static library ggml/src/libggml.a
+[301/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/harmony-xml.cpp.o
+[302/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/k2-horizon.cpp.o
+[303/434] Linking CXX static library src/libllama.a
+[304/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k2.cpp.o
+[305/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/lfm2.cpp.o
+[306/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/kimi-k3.cpp.o
+[307/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/llm-jp-harmony.cpp.o
+[308/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ling3.cpp.o
+[309/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minicpm5.cpp.o
+[310/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/ministral3.cpp.o
+[311/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/minimax-m3.cpp.o
+[312/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-glimmer.cpp.o
+[313/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/muse-spark.cpp.o
+[314/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/translate-gemma.cpp.o
+[315/434] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-helpers.cpp.o
+[316/434] Building CXX object common/CMakeFiles/llama-common.dir/parsers/qwen3-coder.cpp.o
+[317/434] Building CXX object common/CMakeFiles/llama-common.dir/console.cpp.o
+[318/434] Building CXX object common/CMakeFiles/llama-common.dir/chat-auto-parser-generator.cpp.o
+[319/434] Building CXX object common/CMakeFiles/llama-common.dir/file-lock.cpp.o
+[320/434] Building CXX object common/CMakeFiles/llama-common.dir/debug.cpp.o
+[321/434] Building CXX object common/CMakeFiles/llama-common.dir/fit.cpp.o
+[322/434] Building CXX object common/CMakeFiles/llama-common.dir/imatrix-loader.cpp.o
+[323/434] Building CXX object common/CMakeFiles/llama-common.dir/chat-peg-parser.cpp.o
+[324/434] Building CXX object common/CMakeFiles/llama-common.dir/hf-cache.cpp.o
+[325/434] Building CXX object common/CMakeFiles/llama-common.dir/llguidance.cpp.o
+[326/434] Building CXX object common/CMakeFiles/llama-common.dir/common.cpp.o
+[327/434] Building CXX object common/CMakeFiles/llama-common.dir/json-schema.cpp.o
+[328/434] Building CXX object common/CMakeFiles/llama-common.dir/log.cpp.o
+[329/434] Building CXX object common/CMakeFiles/llama-common.dir/ngram-mod.cpp.o
+[330/434] Building CXX object common/CMakeFiles/llama-common.dir/ngram-map.cpp.o
+[331/434] Building CXX object common/CMakeFiles/llama-common.dir/ngram-cache.cpp.o
+[332/434] Building CXX object common/CMakeFiles/llama-common.dir/chat.cpp.o
+[333/434] Building CXX object common/CMakeFiles/llama-common.dir/download.cpp.o
+[334/434] Building CXX object common/CMakeFiles/llama-common.dir/chat-diff-analyzer.cpp.o
+[335/434] Building CXX object common/CMakeFiles/llama-common.dir/subproc.cpp.o
+[336/434] Building CXX object common/CMakeFiles/llama-common.dir/unicode.cpp.o
+[337/434] Building CXX object common/CMakeFiles/llama-common.dir/reasoning-budget.cpp.o
+[338/434] Building CXX object common/CMakeFiles/llama-common.dir/trie.cpp.o
+[339/434] Building CXX object common/CMakeFiles/llama-common.dir/json-schema-to-grammar.cpp.o
+[340/434] Building CXX object common/CMakeFiles/llama-common.dir/sampling.cpp.o
+[341/434] Building CXX object common/CMakeFiles/llama-common.dir/jinja/lexer.cpp.o
+[342/434] Building CXX object common/CMakeFiles/llama-common.dir/json.cpp.o
+[343/434] Building CXX object common/CMakeFiles/llama-common.dir/jinja/string.cpp.o
+[344/434] Building CXX object common/CMakeFiles/llama-common.dir/jinja/parser.cpp.o
+[345/434] Building CXX object common/CMakeFiles/llama-common.dir/preset.cpp.o
+[346/434] Building CXX object common/CMakeFiles/llama-common.dir/peg-parser.cpp.o
+[347/434] Building CXX object common/CMakeFiles/llama-common.dir/speculative.cpp.o
+[348/434] Building CXX object common/CMakeFiles/llama-common.dir/jinja/runtime.cpp.o
+[349/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-audio.cpp.o
+[350/434] Building CXX object common/CMakeFiles/llama-common.dir/jinja/caps.cpp.o
+[351/434] Building CXX object common/CMakeFiles/llama-common.dir/arg.cpp.o
+[352/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/cogvlm.cpp.o
+[353/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-image.cpp.o
+[354/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/conformer.cpp.o
+[355/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd.cpp.o
+[356/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseek4v.cpp.o
+[357/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/dots3note.cpp.o
+[358/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper-gen.cpp.o
+[359/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/exaone4_5.cpp.o
+[360/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/dotsocr.cpp.o
+[361/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4v.cpp.o
+[362/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4a.cpp.o
+[363/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4ua.cpp.o
+[364/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/gemma4uv.cpp.o
+[365/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/glm4v.cpp.o
+[366/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/granite-speech.cpp.o
+[367/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/granite4-vision.cpp.o
+[368/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/internvl.cpp.o
+[369/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/hunyuanvl.cpp.o
+[370/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/kimivl.cpp.o
+[371/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/kimik25.cpp.o
+[372/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/nemotron-v2-vl.cpp.o
+[373/434] Building CXX object common/CMakeFiles/llama-common.dir/jinja/value.cpp.o
+[374/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/nemotron-omni.cpp.o
+[375/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/muse-glimmer.cpp.o
+[376/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/muse-spark-audio.cpp.o
+[377/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/llama4.cpp.o
+[378/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/llava.cpp.o
+[379/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/minicpmv.cpp.o
+[380/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/paddleocr.cpp.o
+[381/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pixtral.cpp.o
+[382/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen2vl.cpp.o
+[383/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/sensenova-u1.cpp.o
+[384/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/minimax-m3.cpp.o
+[385/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3vl.cpp.o
+[386/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/lfm3vl.cpp.o
+[387/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/ling3vl.cpp.o
+[388/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/lfm3a.cpp.o
+[389/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mimovl.cpp.o
+[390/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/lfm3a-gen.cpp.o
+[391/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3a.cpp.o
+[392/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3tts-spkenc.cpp.o
+[393/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mimo-audio.cpp.o
+[394/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/mtmd-helper.cpp.o
+[395/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-seanet.cpp.o
+[396/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-spkenc.cpp.o
+[397/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/qwen3tts-gen.cpp.o
+[398/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/step3vl.cpp.o
+[399/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/clip.cpp.o
+[400/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/soprano.cpp.o
+[401/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/pockettts-gen.cpp.o
+[402/434] Linking CXX static library common/libllama-common.a
+[403/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/siglip.cpp.o
+[404/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/voxtral-rt.cpp.o
+[405/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/whisper-enc.cpp.o
+[406/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseekocr2.cpp.o
+[407/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/deepseekocr.cpp.o
+[408/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/youtuvl.cpp.o
+[409/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/yasa2.cpp.o
+[410/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/parakeet.cpp.o
+[411/434] Building CXX object tools/mtmd/CMakeFiles/mtmd.dir/models/mobilenetv5.cpp.o
+[412/434] Building CXX object tools/ui/CMakeFiles/llama-ui.dir/ui.cpp.o
+[413/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-stream.cpp.o
+[414/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-chat.cpp.o
+[415/434] Linking CXX static library tools/mtmd/libmtmd.a
+[416/434] Linking CXX static library tools/ui/libllama-ui.a
+[417/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-queue.cpp.o
+[418/434] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-connect.cpp.o
+[419/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-common.cpp.o
+[420/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-decision.cpp.o
+[421/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-realtime.cpp.o
+[422/434] Building CXX object tools/server/CMakeFiles/llama-server.dir/main.cpp.o
+[423/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-task.cpp.o
+[424/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-mcp.cpp.o
+[425/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-schema.cpp.o
+[426/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-tools.cpp.o
+[427/434] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server.cpp.o
+[428/434] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-models-sched.cpp.o
+[429/434] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-http.cpp.o
+[430/434] Building CXX object tools/server/CMakeFiles/server-context.dir/server-context.cpp.o
+[431/434] Linking CXX static library tools/server/libserver-context.a
+[432/434] Building CXX object tools/server/CMakeFiles/llama-server-impl.dir/server-models.cpp.o
+[433/434] Linking CXX static library tools/server/libllama-server-impl.a
+[434/434] Linking CXX executable bin/llama-server
+[DONE] gpu: llama.cpp e09a78a25dec -> <repo>/hardware/Benchmark-Harness/paper_table5/third_party/out/head/llama_gpu_server

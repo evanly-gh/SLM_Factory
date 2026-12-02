@@ -1,0 +1,385 @@
+{
+ "scenario": "m07",
+ "title": "Fig. 9a / M07: BC5CDR NER on a OnePlus 8 Pro, 'Paper-alert abstract index' (overnight job)",
+ "model": "Qwen3.5-0.8B, LoRA-merged, MNN 4-bit HQQ block 32, 8-bit lm_head (span F1 0.811)",
+ "hf_repo": "evanlyhf/MobileAIFactory-BC5CDR-NER-Qwen3.5-0.8B-MNN-4bit-OnePlus8Pro",
+ "phone": {
+  "manufacturer": "OnePlus",
+  "model": "IN2025",
+  "soc": "SM8250",
+  "android": "13",
+  "build": "OnePlus/OnePlus8Pro/OnePlus8Pro:13/RKQ1.211119.001/Q.204faf2-2-7cfdc8:user/release-keys"
+ },
+ "runtime": {
+  "engine": "MNN",
+  "mnn_commit": "47ccf6c6bb5b6d357cd1f9b4370cbecb6188fd34",
+  "backend": "cpu",
+  "threads": 4,
+  "precision": "low",
+  "memory": "low",
+  "sampler": "greedy",
+  "use_template": false,
+  "reuse_kv": false,
+  "ignore_eos": false
+ },
+ "conditions": {
+  "screen": "panel",
+  "max_temp_c": 28.0,
+  "gate_plateau_s": 0,
+  "wireless_adb": true,
+  "state_at_start": {
+   "epoch_ms": 1795738832673,
+   "battery_temp_c": 22.9,
+   "battery_level": 100,
+   "battery_status": 4,
+   "externally_powered": false,
+   "power_sources": [],
+   "cpu_caps_khz": {
+    "policy0": 1804800,
+    "policy4": 2419200,
+    "policy7": 2841600
+   },
+   "cpu_hw_max_khz": {
+    "policy0": 1804800,
+    "policy4": 2419200,
+    "policy7": 2841600
+   },
+   "cpu_capped": false,
+   "screen": "Awake",
+   "thermal_status": 0
+  },
+  "radio_mode": "airplane mode already on (Wi-Fi kept on in it)",
+  "screen_on": true,
+  "panel_off": true,
+  "wake_lock": false
+ },
+ "answer_length": "eos",
+ "request_set": {
+  "measured": 300,
+  "batches": 1,
+  "prompt_tokens": {
+   "n": 300,
+   "min": 50,
+   "p05": 54.0,
+   "median": 72.0,
+   "mean": 74.33,
+   "p95": 104.0,
+   "max": 164
+  },
+  "answer_tokens_reference": {
+   "n": 300,
+   "min": 1,
+   "p05": 1.0,
+   "median": 19.5,
+   "mean": 27.787,
+   "p95": 67.0,
+   "max": 184
+  },
+  "decode_forwards": {
+   "n": 300,
+   "min": 1,
+   "p05": 1.0,
+   "median": 19.0,
+   "mean": 30.267,
+   "p95": 75.0,
+   "max": 512
+  },
+  "stopped_at_eos": 298,
+  "requirement_request_shape": {
+   "prompt_tokens": 32,
+   "answer_tokens": 45,
+   "cached_prefix_tokens": 40
+  }
+ },
+ "results": {
+  "prefill_tps": {
+   "n": 300,
+   "min": 54.42,
+   "p05": 61.722,
+   "median": 82.425,
+   "mean": 80.681,
+   "p95": 92.631,
+   "max": 95.14
+  },
+  "decode_tps": {
+   "n": 300,
+   "min": 11.79,
+   "p05": 14.668,
+   "median": 15.49,
+   "mean": 15.392,
+   "p95": 15.79,
+   "max": 16.16
+  },
+  "ttft_s": {
+   "n": 300,
+   "min": 0.576,
+   "p05": 0.793,
+   "median": 0.863,
+   "mean": 0.923,
+   "p95": 1.252,
+   "max": 1.958
+  },
+  "e2e_s": {
+   "n": 300,
+   "min": 0.64,
+   "p05": 0.866,
+   "median": 2.158,
+   "mean": 2.884,
+   "p95": 6.046,
+   "max": 35.167
+  },
+  "prefill_tps_mnn_internal": {
+   "n": 300,
+   "min": 54.46,
+   "p05": 61.772,
+   "median": 82.505,
+   "mean": 80.753,
+   "p95": 92.721,
+   "max": 95.23
+  },
+  "decode_tps_mnn_internal": {
+   "n": 300,
+   "min": 11.82,
+   "p05": 14.68,
+   "median": 15.515,
+   "mean": 15.418,
+   "p95": 15.83,
+   "max": 16.21
+  },
+  "peak_memory_mb": {
+   "pss": 1177.3,
+   "vmhwm": 1233.1
+  },
+  "energy_j_per_request": {
+   "headline_method": "bm:current_now",
+   "net_pre_idle": 11.774,
+   "net_post_idle": 11.746,
+   "net_both_idle": 11.76,
+   "valid": true,
+   "per_request_indicative": {
+    "n": 300,
+    "min": 2.174,
+    "p05": 3.288,
+    "median": 8.427,
+    "mean": 11.659,
+    "p95": 24.896,
+    "max": 151.78
+   },
+   "phase_split_indicative": {
+    "prefill_mj_per_token": 49.422,
+    "decode_mj_per_token": 263.843
+   },
+   "gauge_updates_per_request": {
+    "n": 300,
+    "min": 0.0,
+    "p05": 1.0,
+    "median": 2.0,
+    "mean": 2.797,
+    "p95": 6.0,
+    "max": 35.0
+   }
+  }
+ },
+ "limits": {
+  "max_peak_memory_mb": 5800.0,
+  "min_prefill_tps": 2.96,
+  "min_decode_tps": 5.0,
+  "max_energy_j": 15.66
+ },
+ "latency_limits": {
+  "max_ttft_s": 10.8,
+  "max_e2e_s": 21.6
+ },
+ "profile_values": {
+  "peak_memory_mb": 550,
+  "prefill_tps": 167,
+  "decode_tps": 45.9,
+  "energy_j": 7.04,
+  "source": "SCENARIOS.md M07, Qwen3.5-0.8B Q4 MNN CPU row (MNN default 4-bit export, 256-token prompt + 256-token answer, energy for 32 + 45 tokens)"
+ },
+ "verdict": [
+  {
+   "metric": "peak memory (MB)",
+   "statistic": "max Pss over the run (dumpsys/smaps; PSS + GPU as in the profile)",
+   "measured": 1177.3,
+   "requirement": "<= 5800",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "peak memory (MB)",
+   "statistic": "max VmHWM (resident high-water mark; conservative)",
+   "measured": 1233.1,
+   "requirement": "<= 5800",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "prefill (tokens/s)",
+   "statistic": "median",
+   "measured": 82.425,
+   "requirement": ">= 2.96",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "prefill (tokens/s)",
+   "statistic": "p95 (slow tail: 95% of requests at least this fast = 5th percentile)",
+   "measured": 61.722,
+   "requirement": ">= 2.96",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "decode (tokens/s)",
+   "statistic": "median",
+   "measured": 15.49,
+   "requirement": ">= 5",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "decode (tokens/s)",
+   "statistic": "p95 (slow tail: 95% of requests at least this fast = 5th percentile)",
+   "measured": 14.668,
+   "requirement": ">= 5",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "energy (J per request)",
+   "statistic": "average over the batch, bm:current_now, net of pre-batch idle",
+   "measured": 11.774,
+   "requirement": "<= 15.66",
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "secondary_latency_checks": [
+  {
+   "metric": "time to first token (s)",
+   "statistic": "median",
+   "measured": 0.863,
+   "requirement": "<= 10.8",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "time to first token (s)",
+   "statistic": "p95",
+   "measured": 1.252,
+   "requirement": "<= 10.8",
+   "pass": true,
+   "note": ""
+  },
+  {
+   "metric": "whole answer (s)",
+   "statistic": "p95",
+   "measured": 6.046,
+   "requirement": "<= 21.6",
+   "pass": true,
+   "note": ""
+  }
+ ],
+ "all_pass": true,
+ "batches": [
+  {
+   "tag": "rep1",
+   "exit": 0,
+   "requests": 300,
+   "warmup": 3,
+   "load_s": 1.35,
+   "batch_s": 873.6,
+   "gate": {
+    "passed": true,
+    "passed_by": "limit",
+    "waited_s": 0.3,
+    "issues": null,
+    "battery_temp_c": 22.9
+   },
+   "externally_powered": false,
+   "battery_temp_c": {
+    "start": 22.6,
+    "end": 28.6,
+    "max": 28.6
+   },
+   "battery_level": {
+    "start": 100,
+    "end": 95
+   },
+   "cpu_capped_samples": 0,
+   "timeline_samples": 28,
+   "max_thermal_status": 0,
+   "peak_dumpsys_total_pss_mb": 1174.3,
+   "hwm_at_end_mb": 1233.1,
+   "pss_after_load_mb": 600.5,
+   "energy": {
+    "bm:current_now": {
+     "pre_idle": {
+      "j_per_request": 11.774,
+      "gross_j_per_request": 12.753,
+      "avg_power_mw": 4379.6,
+      "idle_power_mw": 336.4,
+      "batch_seconds": 873.57,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 11.746,
+      "gross_j_per_request": 12.753,
+      "avg_power_mw": 4379.6,
+      "idle_power_mw": 345.8,
+      "batch_seconds": 873.57,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 11.76,
+      "gross_j_per_request": 12.753,
+      "avg_power_mw": 4379.6,
+      "idle_power_mw": 341.0,
+      "batch_seconds": 873.57,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    },
+    "bm:charge_counter": {
+     "pre_idle": {
+      "j_per_request": 13.294,
+      "gross_j_per_request": 14.073,
+      "avg_power_mw": 4832.9,
+      "idle_power_mw": 267.5,
+      "batch_seconds": 873.57,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "post_idle": {
+      "j_per_request": 13.277,
+      "gross_j_per_request": 14.073,
+      "avg_power_mw": 4832.9,
+      "idle_power_mw": 273.4,
+      "batch_seconds": 873.57,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     },
+     "both_idle": {
+      "j_per_request": 13.286,
+      "gross_j_per_request": 14.073,
+      "avg_power_mw": 4832.9,
+      "idle_power_mw": 270.4,
+      "batch_seconds": 873.57,
+      "valid": true,
+      "reason": null,
+      "kind": "whole device (net of idle)"
+     }
+    }
+   },
+   "suspended_requests": 0
+  }
+ ]
+}

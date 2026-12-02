@@ -1,0 +1,33 @@
+{
+ "f1": 0.47213616102436934,
+ "metric": "rouge_l",
+ "per_class": {
+  "rouge_1": 0.5565525098179266,
+  "rouge_2": 0.2998290102434044,
+  "rouge_l": 0.47213616102436934,
+  "human_ceiling_rouge_1": 0.5335,
+  "human_ceiling_rouge_2": 0.2672,
+  "human_ceiling_rouge_l": 0.5084000000000001,
+  "references_per_row": 3.0,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "started": "18:44:57",
+ "finished": "19:34:31",
+ "run_seconds": 2974,
+ "backend": "cpu",
+ "max_new": 512,
+ "mnn_quant": "model-mnn-q8",
+ "winner": "Qwen/Qwen3-4B-Instruct-2507@Q8_0",
+ "manifest_gguf_score": 0.4816659547154788,
+ "rescored": "19:34:37",
+ "task": "dialogsum",
+ "cell": "cpu",
+ "engine": "MNN 3.6.1 (a8ec497, head)",
+ "mnn_ref": "head",
+ "n": 500,
+ "n_prompts": 500,
+ "gen_tokens_max": 82,
+ "hit_max_new": 0,
+ "headline_metric": null
+}

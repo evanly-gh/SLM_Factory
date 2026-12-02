@@ -1,0 +1,1495 @@
+driver restart 18:58:20
+
+===== clinc150  model=ft-clinc150-model-q8_0.gguf  llama.cpp=pinned  start 18:58:20 =====
+--- clinc150 cpu start 18:58:20
+server up after 6 s
+special-token check ok; prompt tokens min/max 1045/1074; over budget 0
+[ 1/50] running 1.000  gen=3tok  out='pin_change'  16.8s
+[ 2/50] running 1.000  gen=3tok  out='pto_balance'  14.5s
+[ 3/50] running 1.000  gen=8tok  out='rollover_401k'  15.3s
+[ 4/50] running 1.000  gen=3tok  out='update_playlist'  14.4s
+[ 5/50] running 1.000  gen=2tok  out='yes'  14.4s
+[ 6/50] running 1.000  gen=2tok  out='definition'  14.5s
+[ 7/50] running 1.000  gen=3tok  out='goodbye'  14.6s
+[ 8/50] running 1.000  gen=5tok  out='how_old_are_you'  14.9s
+[ 9/50] running 1.000  gen=4tok  out='ingredient_substitution'  14.6s
+[10/50] running 0.900  gen=2tok  out='translate'  14.5s
+[11/50] running 0.818  gen=3tok  out='w2'  14.6s
+[12/50] running 0.833  gen=4tok  out='report_fraud'  14.9s
+[13/50] running 0.846  gen=4tok  out='schedule_meeting'  14.5s
+[14/50] running 0.857  gen=4tok  out='spending_history'  14.9s
+[15/50] running 0.867  gen=4tok  out='tire_pressure'  14.5s
+[16/50] running 0.875  gen=4tok  out='travel_suggestion'  14.8s
+[17/50] running 0.882  gen=4tok  out='vaccines'  14.8s
+[18/50] running 0.833  gen=4tok  out='damaged_card'  15.4s
+[19/50] running 0.833  gen=4tok  out='ingredient_substitution'  14.9s
+[20/50] running 0.842  gen=3tok  out='measurement_conversion'  15.0s
+[21/50] running 0.850  gen=3tok  out='restaurant_reviews'  14.9s
+[22/50] running 0.857  gen=2tok  out='transfer'  14.9s
+[23/50] running 0.848  gen=2tok  out='translate'  14.9s
+[24/50] running 0.855  gen=6tok  out='who_do_you_work_for'  16.0s
+[25/50] running 0.861  gen=4tok  out='accept_reservations'  15.4s
+[26/50] running 0.867  gen=3tok  out='cancel_reservation'  15.8s
+[27/50] running 0.893  gen=4tok  out='card_declined'  15.2s
+[28/50] running 0.897  gen=3tok  out='interest_rate'  15.8s
+[29/50] running 0.901  gen=3tok  out='make_call'  15.4s
+[30/50] running 0.905  gen=3tok  out='order_checks'  15.8s
+[31/50] running 0.908  gen=2tok  out='recipe'  15.6s
+[32/50] running 0.911  gen=5tok  out='where_are_you_from'  16.0s
+[33/50] running 0.882  gen=3tok  out='application_status'  15.8s
+[34/50] running 0.885  gen=3tok  out='meeting_schedule'  15.9s
+[35/50] running 0.889  gen=2tok  out='repeat'  15.8s
+[36/50] running 0.892  gen=4tok  out='rewards_balance'  16.1s
+[37/50] running 0.895  gen=2tok  out='routing'  15.6s
+[38/50] running 0.898  gen=3tok  out='travel_notification'  16.4s
+[39/50] running 0.901  gen=3tok  out='directions'  15.7s
+[40/50] running 0.904  gen=3tok  out='freeze_account'  15.8s
+[41/50] running 0.904  gen=4tok  out='vaccines'  15.8s
+[42/50] running 0.906  gen=6tok  out='what_can_i_ask_you'  16.1s
+[43/50] running 0.906  gen=2tok  out='yes'  15.6s
+[44/50] running 0.906  gen=3tok  out='cancel_reservation'  15.9s
+[45/50] running 0.908  gen=4tok  out='credit_limit_change'  15.9s
+[46/50] running 0.911  gen=3tok  out='current_location'  15.8s
+[47/50] running 0.913  gen=3tok  out='direct_deposit'  16.0s
+[48/50] running 0.915  gen=3tok  out='ingredients_list'  15.8s
+[49/50] running 0.915  gen=3tok  out='meeting_schedule'  15.7s
+[50/50] running 0.917  gen=3tok  out='play_music'  15.8s
+{
+ "f1": 0.9166666666666667,
+ "metric": "macro_f1",
+ "format_valid": 0.94,
+ "ngl": 0,
+ "started": "18:58:21",
+ "finished": "19:11:17",
+ "run_seconds": 775,
+ "prompt_tokens_max": 1074,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "clinc150",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-clinc150-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- clinc150 cpu finish 19:11:17 rc=0
+--- clinc150 gpu start 19:11:17
+server up after 24 s
+special-token check ok; prompt tokens min/max 1045/1074; over budget 0
+[ 1/50] running 1.000  gen=3tok  out='pin_change'  27.0s
+[ 2/50] running 1.000  gen=3tok  out='pto_balance'  27.4s
+[ 3/50] running 1.000  gen=8tok  out='rollover_401k'  28.0s
+[ 4/50] running 1.000  gen=3tok  out='update_playlist'  27.3s
+[ 5/50] running 1.000  gen=2tok  out='yes'  27.1s
+[ 6/50] running 1.000  gen=2tok  out='definition'  27.1s
+[ 7/50] running 1.000  gen=3tok  out='goodbye'  27.3s
+[ 8/50] running 1.000  gen=5tok  out='how_old_are_you'  27.5s
+[ 9/50] running 1.000  gen=4tok  out='ingredient_substitution'  27.4s
+[10/50] running 0.900  gen=2tok  out='translate'  27.3s
+[11/50] running 0.818  gen=3tok  out='w2'  27.5s
+[12/50] running 0.833  gen=4tok  out='report_fraud'  27.7s
+[13/50] running 0.846  gen=4tok  out='schedule_meeting'  27.7s
+[14/50] running 0.857  gen=4tok  out='spending_history'  27.4s
+[15/50] running 0.867  gen=4tok  out='tire_pressure'  27.4s
+[16/50] running 0.875  gen=4tok  out='travel_suggestion'  27.6s
+[17/50] running 0.882  gen=4tok  out='vaccines'  27.8s
+[18/50] running 0.833  gen=4tok  out='damaged_card'  27.6s
+[19/50] running 0.833  gen=4tok  out='ingredient_substitution'  27.4s
+[20/50] running 0.842  gen=3tok  out='measurement_conversion'  27.4s
+[21/50] running 0.850  gen=3tok  out='restaurant_reviews'  27.4s
+[22/50] running 0.857  gen=2tok  out='transfer'  27.5s
+[23/50] running 0.848  gen=2tok  out='translate'  27.3s
+[24/50] running 0.855  gen=6tok  out='who_do_you_work_for'  27.8s
+[25/50] running 0.861  gen=4tok  out='accept_reservations'  27.1s
+[26/50] running 0.867  gen=3tok  out='cancel_reservation'  27.6s
+[27/50] running 0.893  gen=4tok  out='card_declined'  27.5s
+[28/50] running 0.897  gen=3tok  out='interest_rate'  27.5s
+[29/50] running 0.901  gen=3tok  out='make_call'  27.2s
+[30/50] running 0.905  gen=3tok  out='order_checks'  27.5s
+[31/50] running 0.908  gen=2tok  out='recipe'  27.1s
+[32/50] running 0.911  gen=5tok  out='where_are_you_from'  27.5s
+[33/50] running 0.882  gen=3tok  out='application_status'  27.5s
+[34/50] running 0.885  gen=3tok  out='meeting_schedule'  27.6s
+[35/50] running 0.889  gen=2tok  out='repeat'  27.1s
+[36/50] running 0.892  gen=4tok  out='rewards_balance'  27.7s
+[37/50] running 0.895  gen=2tok  out='routing'  27.1s
+[38/50] running 0.898  gen=3tok  out='travel_notification'  27.7s
+[39/50] running 0.901  gen=3tok  out='directions'  27.3s
+[40/50] running 0.904  gen=3tok  out='freeze_account'  27.5s
+[41/50] running 0.904  gen=4tok  out='vaccines'  27.5s
+[42/50] running 0.906  gen=6tok  out='what_can_i_ask_you'  27.8s
+[43/50] running 0.906  gen=2tok  out='yes'  27.0s
+[44/50] running 0.906  gen=3tok  out='cancel_reservation'  27.7s
+[45/50] running 0.908  gen=4tok  out='credit_limit_change'  27.5s
+[46/50] running 0.911  gen=3tok  out='current_location'  27.2s
+[47/50] running 0.913  gen=3tok  out='direct_deposit'  27.5s
+[48/50] running 0.915  gen=3tok  out='ingredients_list'  27.4s
+[49/50] running 0.915  gen=3tok  out='meeting_schedule'  27.3s
+[50/50] running 0.917  gen=3tok  out='play_music'  27.3s
+{
+ "f1": 0.9166666666666667,
+ "metric": "macro_f1",
+ "format_valid": 0.94,
+ "ngl": 99,
+ "started": "19:11:17",
+ "finished": "19:34:34",
+ "run_seconds": 1397,
+ "prompt_tokens_max": 1074,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "clinc150",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-clinc150-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- clinc150 gpu finish 19:34:34 rc=0
+===== clinc150 done 19:34:35 =====
+
+===== goemotions  model=ft-goemotions-model-q8_0.gguf  llama.cpp=pinned  start 19:34:35 =====
+[19:34:38] fetching Qwen_Qwen3-4B-Instruct-2507/49e25682b820/model-q8_0.gguf (4280403232 B)
+--- goemotions cpu start 19:36:13
+pushing model (4280403232 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 131/161; over budget 0
+[ 1/50] running 1.000  gen=3tok  out='gratitude'  1.6s
+[ 2/50] running 0.667  gen=2tok  out='neutral'  1.5s
+[ 3/50] running 0.667  gen=2tok  out='neutral'  1.5s
+[ 4/50] running 0.417  gen=3tok  out='caring'  1.6s
+[ 5/50] running 0.325  gen=2tok  out='neutral'  1.5s
+[ 6/50] running 0.492  gen=3tok  out='curiosity'  1.1s
+[ 7/50] running 0.433  gen=3tok  out='amusement'  1.5s
+[ 8/50] running 0.393  gen=2tok  out='neutral'  1.4s
+[ 9/50] running 0.548  gen=5tok  out='admiration, sadness'  1.8s
+[10/50] running 0.567  gen=2tok  out='neutral'  1.5s
+[11/50] running 0.593  gen=3tok  out='curiosity'  1.7s
+[12/50] running 0.613  gen=3tok  out='gratitude'  1.3s
+[13/50] running 0.589  gen=2tok  out='neutral'  1.4s
+[14/50] running 0.603  gen=3tok  out='admiration'  1.3s
+[15/50] running 0.613  gen=3tok  out='amusement'  1.3s
+[16/50] running 0.747  gen=5tok  out='sadness, fear'  1.9s
+[17/50] running 0.755  gen=3tok  out='gratitude'  1.6s
+[18/50] running 0.761  gen=2tok  out='approval'  1.5s
+[19/50] running 0.742  gen=3tok  out='admiration'  1.4s
+[20/50] running 0.742  gen=3tok  out='disappointment'  1.4s
+[21/50] running 0.707  gen=3tok  out='curiosity'  1.4s
+[22/50] running 0.721  gen=2tok  out='neutral'  1.3s
+[23/50] running 0.713  gen=4tok  out='annoyance'  1.6s
+[24/50] running 0.719  gen=3tok  out='gratitude'  1.5s
+[25/50] running 0.710  gen=4tok  out='annoyance'  1.7s
+[26/50] running 0.714  gen=2tok  out='love'  1.5s
+[27/50] running 0.723  gen=2tok  out='neutral'  1.2s
+[28/50] running 0.730  gen=2tok  out='neutral'  1.4s
+[29/50] running 0.752  gen=4tok  out='annoyance'  1.5s
+[30/50] running 0.758  gen=2tok  out='neutral'  1.4s
+[31/50] running 0.748  gen=3tok  out='admiration'  1.4s
+[32/50] running 0.739  gen=2tok  out='neutral'  1.2s
+[33/50] running 0.743  gen=5tok  out='admiration, love'  1.6s
+[34/50] running 0.719  gen=3tok  out='crying'  1.4s
+[35/50] running 0.728  gen=4tok  out='annoyance'  1.5s
+[36/50] running 0.734  gen=4tok  out='annoyance'  1.7s
+[37/50] running 0.739  gen=2tok  out='neutral'  1.3s
+[38/50] running 0.739  gen=2tok  out='neutral'  1.3s
+[39/50] running 0.745  gen=3tok  out='sadness'  1.6s
+[40/50] running 0.748  gen=2tok  out='neutral'  1.4s
+[41/50] running 0.752  gen=3tok  out='disapproval'  1.5s
+[42/50] running 0.755  gen=2tok  out='neutral'  1.3s
+[43/50] running 0.757  gen=2tok  out='anger'  1.6s
+[44/50] running 0.771  gen=3tok  out='curiosity'  1.3s
+[45/50] running 0.764  gen=2tok  out='neutral'  1.4s
+[46/50] running 0.757  gen=2tok  out='neutral'  1.4s
+[47/50] running 0.760  gen=3tok  out='gratitude'  1.5s
+[48/50] running 0.762  gen=4tok  out='annoyance'  1.9s
+[49/50] running 0.765  gen=2tok  out='neutral'  1.5s
+[50/50] running 0.763  gen=4tok  out='annoyance'  1.7s
+{
+ "f1": 0.7632508558979146,
+ "metric": "ekman_macro_f1",
+ "format_valid": 0.98,
+ "ngl": 0,
+ "started": "19:36:13",
+ "finished": "19:37:45",
+ "run_seconds": 77,
+ "prompt_tokens_max": 161,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": null
+ },
+ "task": "goemotions",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-goemotions-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- goemotions cpu finish 19:37:45 rc=0
+--- goemotions gpu start 19:37:45
+server up after 18 s
+special-token check ok; prompt tokens min/max 131/161; over budget 0
+[ 1/50] running 1.000  gen=3tok  out='gratitude'  3.5s
+[ 2/50] running 0.667  gen=2tok  out='neutral'  3.5s
+[ 3/50] running 0.667  gen=2tok  out='neutral'  3.4s
+[ 4/50] running 0.417  gen=3tok  out='caring'  3.5s
+[ 5/50] running 0.325  gen=2tok  out='neutral'  3.5s
+[ 6/50] running 0.492  gen=3tok  out='curiosity'  3.5s
+[ 7/50] running 0.433  gen=3tok  out='amusement'  3.5s
+[ 8/50] running 0.393  gen=2tok  out='neutral'  3.5s
+[ 9/50] running 0.548  gen=5tok  out='admiration, sadness'  3.7s
+[10/50] running 0.567  gen=2tok  out='neutral'  3.4s
+[11/50] running 0.593  gen=3tok  out='curiosity'  3.6s
+[12/50] running 0.613  gen=3tok  out='gratitude'  3.5s
+[13/50] running 0.589  gen=2tok  out='neutral'  3.4s
+[14/50] running 0.603  gen=3tok  out='admiration'  3.5s
+[15/50] running 0.613  gen=3tok  out='amusement'  3.5s
+[16/50] running 0.747  gen=5tok  out='sadness, fear'  3.7s
+[17/50] running 0.755  gen=3tok  out='gratitude'  3.6s
+[18/50] running 0.761  gen=2tok  out='approval'  3.5s
+[19/50] running 0.742  gen=3tok  out='admiration'  3.5s
+[20/50] running 0.742  gen=3tok  out='disappointment'  3.5s
+[21/50] running 0.707  gen=3tok  out='curiosity'  3.5s
+[22/50] running 0.721  gen=2tok  out='neutral'  3.5s
+[23/50] running 0.713  gen=4tok  out='annoyance'  3.6s
+[24/50] running 0.719  gen=3tok  out='gratitude'  3.5s
+[25/50] running 0.710  gen=3tok  out='disapproval'  3.5s
+[26/50] running 0.714  gen=2tok  out='love'  3.5s
+[27/50] running 0.723  gen=2tok  out='neutral'  3.4s
+[28/50] running 0.730  gen=2tok  out='neutral'  3.5s
+[29/50] running 0.752  gen=4tok  out='annoyance'  3.6s
+[30/50] running 0.758  gen=2tok  out='neutral'  3.5s
+[31/50] running 0.748  gen=3tok  out='admiration'  3.5s
+[32/50] running 0.739  gen=2tok  out='neutral'  3.4s
+[33/50] running 0.743  gen=5tok  out='admiration, love'  3.7s
+[34/50] running 0.719  gen=3tok  out='crying'  3.5s
+[35/50] running 0.728  gen=4tok  out='annoyance'  3.6s
+[36/50] running 0.734  gen=4tok  out='annoyance'  3.6s
+[37/50] running 0.739  gen=2tok  out='neutral'  3.4s
+[38/50] running 0.739  gen=2tok  out='neutral'  3.4s
+[39/50] running 0.745  gen=3tok  out='sadness'  3.5s
+[40/50] running 0.748  gen=2tok  out='neutral'  3.5s
+[41/50] running 0.752  gen=3tok  out='disapproval'  3.6s
+[42/50] running 0.755  gen=2tok  out='neutral'  3.5s
+[43/50] running 0.757  gen=2tok  out='anger'  3.6s
+[44/50] running 0.771  gen=3tok  out='curiosity'  3.5s
+[45/50] running 0.764  gen=2tok  out='neutral'  3.5s
+[46/50] running 0.757  gen=2tok  out='neutral'  3.5s
+[47/50] running 0.760  gen=3tok  out='gratitude'  3.5s
+[48/50] running 0.762  gen=4tok  out='annoyance'  3.6s
+[49/50] running 0.765  gen=2tok  out='neutral'  3.5s
+[50/50] running 0.763  gen=2tok  out='anger'  3.4s
+{
+ "f1": 0.7632508558979146,
+ "metric": "ekman_macro_f1",
+ "format_valid": 0.98,
+ "ngl": 99,
+ "started": "19:37:46",
+ "finished": "19:41:00",
+ "run_seconds": 194,
+ "prompt_tokens_max": 161,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "goemotions",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-goemotions-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- goemotions gpu finish 19:41:00 rc=0
+===== goemotions done 19:41:02 =====
+
+===== multiconer  model=ft-multiconer-model-q8_0.gguf  llama.cpp=pinned  start 19:41:02 =====
+[19:41:07] fetching Qwen_Qwen3-4B-Instruct-2507/0d31c43dce1b/model-q8_0.gguf (4280403232 B)
+--- multiconer cpu start 19:42:44
+pushing model (4280403232 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 165/189; over budget 0
+[ 1/50] running 1.000  gen=53tok  out='[{"text": "the shadow of your smile", "type": "MusicalWork"}'  7.7s
+[ 2/50] running 1.000  gen=32tok  out='[{"text": "adele", "type": "Artist"}, {"text": "someone like'  5.3s
+[ 3/50] running 1.000  gen=18tok  out='[{"text": "deal hudson", "type": "OtherPER"}]'  4.0s
+[ 4/50] running 0.857  gen=17tok  out='[{"text": "madventures", "type": "ORG"}]'  4.3s
+[ 5/50] running 0.875  gen=21tok  out='[{"text": "48th highlanders of canada", "type": "ORG"}]'  4.3s
+[ 6/50] running 0.900  gen=34tok  out='[{"text": "hungary", "type": "HumanSettlement"}, {"text": "h'  5.7s
+[ 7/50] running 0.800  gen=35tok  out='[{"text": "pinky no way out", "type": "VisualWork"}, {"text"'  6.4s
+[ 8/50] running 0.815  gen=18tok  out='[{"text": "changi prison", "type": "Facility"}]'  3.4s
+[ 9/50] running 0.759  gen=17tok  out='[{"text": "infant formula", "type": "Food"}]'  4.1s
+[10/50] running 0.774  gen=21tok  out='[{"text": "bodmin parkway railway station", "type": "Station'  4.2s
+[11/50] running 0.727  gen=22tok  out='[{"text": "delfont mackintosh theatres", "type": "ORG"}]'  4.6s
+[12/50] running 0.743  gen=20tok  out='[{"text": "lomnica monastery", "type": "Facility"}]'  4.4s
+[13/50] running 0.757  gen=20tok  out='[{"text": "seattle seahawks", "type": "SportsGRP"}]'  4.7s
+[14/50] running 0.769  gen=17tok  out='[{"text": "national team", "type": "SportsGRP"}]'  4.0s
+[15/50] running 0.780  gen=18tok  out='[{"text": "bryan talbot", "type": "Artist"}]'  3.7s
+[16/50] running 0.791  gen=19tok  out='[{"text": "marc wilson", "type": "Athlete"}]'  4.3s
+[17/50] running 0.750  gen=57tok  out='[{"text": "sebastian kneipp", "type": "OtherPER"}, {"text": '  9.2s
+[18/50] running 0.720  gen=20tok  out='[{"text": "zodiac aerospace", "type": "AerospaceManufacturer'  4.2s
+[19/50] running 0.692  gen=15tok  out='[{"text": "dog", "type": "Animal"}]'  3.4s
+[20/50] running 0.667  gen=20tok  out='[{"text": "caesarean section", "type": "MedicalProcedure"}]'  4.2s
+[21/50] running 0.633  gen=47tok  out='[{"text": "upton sinclair", "type": "Artist"}, {"text": "ste'  8.1s
+[22/50] running 0.656  gen=34tok  out='[{"text": "john musto", "type": "Artist"}, {"text": "paquito'  6.0s
+[23/50] running 0.667  gen=17tok  out='[{"text": "mosques", "type": "Facility"}]'  3.5s
+[24/50] running 0.676  gen=51tok  out='[{"text": "i see love", "type": "MusicalWork"}, {"text": "th'  8.1s
+[25/50] running 0.693  gen=35tok  out='[{"text": "charles neville", "type": "Artist"}, {"text": "th'  6.1s
+[26/50] running 0.684  gen=35tok  out='[{"text": "fuchun mountains", "type": "OtherLOC"}, {"text": '  5.6s
+[27/50] running 0.675  gen=32tok  out='[{"text": "steve sabol", "type": "Artist"}, {"text": "nfl fi'  5.1s
+[28/50] running 0.682  gen=24tok  out='[{"text": "prince albert , saskatchewan", "type": "HumanSett'  4.7s
+[29/50] running 0.690  gen=20tok  out='[{"text": "requiem canticles", "type": "MusicalWork"}]'  4.0s
+[30/50] running 0.697  gen=15tok  out='[{"text": "ham", "type": "Food"}]'  3.7s
+[31/50] running 0.674  gen=20tok  out='[{"text": "adhesions", "type": "AnatomicalStructure"}]'  4.0s
+[32/50] running 0.674  gen=37tok  out='[{"text": "amnesty of 1859", "type": "ORG"}, {"text": "paris'  7.0s
+[33/50] running 0.660  gen=16tok  out='[{"text": "akon", "type": "Artist"}]'  3.6s
+[34/50] running 0.667  gen=18tok  out='[{"text": "planescape : torment", "type": "Software"}]'  3.8s
+[35/50] running 0.686  gen=52tok  out='[{"text": "chorzele", "type": "HumanSettlement"}, {"text": "'  8.7s
+[36/50] running 0.685  gen=31tok  out='[{"text": "portland", "type": "HumanSettlement"}, {"text": "'  5.4s
+[37/50] running 0.691  gen=19tok  out='[{"text": "fischer-z", "type": "MusicalGRP"}]'  3.6s
+[38/50] running 0.684  gen=39tok  out='[{"text": "sir henry cromwell", "type": "OtherPER"}, {"text"'  6.8s
+[39/50] running 0.683  gen=47tok  out='[{"text": "bent", "type": "VisualWork"}, {"text": "clive owe'  8.1s
+[40/50] running 0.694  gen=35tok  out='[{"text": "when i paint my masterpiece", "type": "MusicalWor'  5.7s
+[41/50] running 0.703  gen=33tok  out='[{"text": "pitch perfect 2", "type": "VisualWork"}, {"text":'  6.3s
+[42/50] running 0.708  gen=19tok  out='[{"text": "bark", "type": "AnatomicalStructure"}]'  3.7s
+[43/50] running 0.697  gen=22tok  out='[{"text": "filtering facepiece respirator", "type": "OtherPR'  5.0s
+[44/50] running 0.648  gen=74tok  out='[{"text": "chevron corporation", "type": "ORG"}, {"text": "e'  11.1s
+[45/50] running 0.630  gen=35tok  out='[{"text": "thales leites", "type": "Athlete"}, {"text": "jes'  5.6s
+[46/50] running 0.622  gen=20tok  out='[{"text": "edoardo sanguineti", "type": "Artist"}]'  4.0s
+[47/50] running 0.627  gen=17tok  out='[{"text": "angina", "type": "Symptom"}]'  3.8s
+[48/50] running 0.636  gen=34tok  out='[{"text": "hans christian andersen", "type": "Artist"}, {"te'  6.0s
+[49/50] running 0.646  gen=35tok  out='[{"text": "hull", "type": "HumanSettlement"}, {"text": "bbc '  5.5s
+[50/50] running 0.637  gen=23tok  out='[{"text": "orbicularis oculi", "type": "AnatomicalStructure"'  4.4s
+{
+ "f1": 0.6375,
+ "metric": "micro_f1",
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "19:42:44",
+ "finished": "19:47:26",
+ "run_seconds": 267,
+ "prompt_tokens_max": 189,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "multiconer",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-multiconer-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- multiconer cpu finish 19:47:26 rc=0
+--- multiconer gpu start 19:47:26
+server up after 18 s
+special-token check ok; prompt tokens min/max 165/189; over budget 0
+[ 1/50] running 1.000  gen=53tok  out='[{"text": "the shadow of your smile", "type": "MusicalWork"}'  7.9s
+[ 2/50] running 1.000  gen=32tok  out='[{"text": "adele", "type": "Artist"}, {"text": "someone like'  6.0s
+[ 3/50] running 1.000  gen=18tok  out='[{"text": "deal hudson", "type": "OtherPER"}]'  4.9s
+[ 4/50] running 0.857  gen=17tok  out='[{"text": "madventures", "type": "ORG"}]'  4.8s
+[ 5/50] running 0.875  gen=21tok  out='[{"text": "48th highlanders of canada", "type": "ORG"}]'  5.1s
+[ 6/50] running 0.900  gen=34tok  out='[{"text": "hungary", "type": "HumanSettlement"}, {"text": "h'  6.2s
+[ 7/50] running 0.800  gen=35tok  out='[{"text": "pinky no way out", "type": "VisualWork"}, {"text"'  6.3s
+[ 8/50] running 0.815  gen=18tok  out='[{"text": "changi prison", "type": "Facility"}]'  4.9s
+[ 9/50] running 0.759  gen=17tok  out='[{"text": "infant formula", "type": "Food"}]'  4.8s
+[10/50] running 0.774  gen=21tok  out='[{"text": "bodmin parkway railway station", "type": "Station'  5.1s
+[11/50] running 0.727  gen=22tok  out='[{"text": "delfont mackintosh theatres", "type": "ORG"}]'  5.2s
+[12/50] running 0.743  gen=20tok  out='[{"text": "lomnica monastery", "type": "Facility"}]'  5.0s
+[13/50] running 0.757  gen=20tok  out='[{"text": "seattle seahawks", "type": "SportsGRP"}]'  5.1s
+[14/50] running 0.769  gen=17tok  out='[{"text": "national team", "type": "SportsGRP"}]'  4.8s
+[15/50] running 0.780  gen=18tok  out='[{"text": "bryan talbot", "type": "Artist"}]'  4.9s
+[16/50] running 0.791  gen=19tok  out='[{"text": "marc wilson", "type": "Athlete"}]'  5.0s
+[17/50] running 0.750  gen=57tok  out='[{"text": "sebastian kneipp", "type": "OtherPER"}, {"text": '  8.1s
+[18/50] running 0.720  gen=20tok  out='[{"text": "zodiac aerospace", "type": "AerospaceManufacturer'  5.0s
+[19/50] running 0.692  gen=15tok  out='[{"text": "dog", "type": "Animal"}]'  4.7s
+[20/50] running 0.667  gen=20tok  out='[{"text": "caesarean section", "type": "MedicalProcedure"}]'  5.1s
+[21/50] running 0.633  gen=47tok  out='[{"text": "upton sinclair", "type": "Artist"}, {"text": "ste'  7.3s
+[22/50] running 0.656  gen=34tok  out='[{"text": "john musto", "type": "Artist"}, {"text": "paquito'  6.2s
+[23/50] running 0.667  gen=17tok  out='[{"text": "mosques", "type": "Facility"}]'  4.8s
+[24/50] running 0.676  gen=51tok  out='[{"text": "i see love", "type": "MusicalWork"}, {"text": "th'  7.6s
+[25/50] running 0.693  gen=35tok  out='[{"text": "charles neville", "type": "Artist"}, {"text": "th'  6.3s
+[26/50] running 0.684  gen=35tok  out='[{"text": "fuchun mountains", "type": "OtherLOC"}, {"text": '  6.3s
+[27/50] running 0.675  gen=32tok  out='[{"text": "steve sabol", "type": "Artist"}, {"text": "nfl fi'  6.0s
+[28/50] running 0.682  gen=24tok  out='[{"text": "prince albert , saskatchewan", "type": "HumanSett'  5.4s
+[29/50] running 0.690  gen=20tok  out='[{"text": "requiem canticles", "type": "MusicalWork"}]'  5.1s
+[30/50] running 0.697  gen=15tok  out='[{"text": "ham", "type": "Food"}]'  4.6s
+[31/50] running 0.674  gen=20tok  out='[{"text": "adhesions", "type": "AnatomicalStructure"}]'  5.1s
+[32/50] running 0.674  gen=37tok  out='[{"text": "amnesty of 1859", "type": "ORG"}, {"text": "paris'  6.5s
+[33/50] running 0.660  gen=16tok  out='[{"text": "akon", "type": "Artist"}]'  4.7s
+[34/50] running 0.667  gen=18tok  out='[{"text": "planescape : torment", "type": "Software"}]'  4.9s
+[35/50] running 0.686  gen=52tok  out='[{"text": "chorzele", "type": "HumanSettlement"}, {"text": "'  7.7s
+[36/50] running 0.685  gen=31tok  out='[{"text": "portland", "type": "HumanSettlement"}, {"text": "'  6.0s
+[37/50] running 0.691  gen=19tok  out='[{"text": "fischer-z", "type": "MusicalGRP"}]'  4.9s
+[38/50] running 0.684  gen=39tok  out='[{"text": "sir henry cromwell", "type": "OtherPER"}, {"text"'  6.6s
+[39/50] running 0.683  gen=47tok  out='[{"text": "bent", "type": "VisualWork"}, {"text": "clive owe'  7.3s
+[40/50] running 0.694  gen=35tok  out='[{"text": "when i paint my masterpiece", "type": "MusicalWor'  6.3s
+[41/50] running 0.703  gen=33tok  out='[{"text": "pitch perfect 2", "type": "VisualWork"}, {"text":'  6.1s
+[42/50] running 0.708  gen=19tok  out='[{"text": "bark", "type": "AnatomicalStructure"}]'  5.0s
+[43/50] running 0.697  gen=22tok  out='[{"text": "filtering facepiece respirator", "type": "OtherPR'  5.2s
+[44/50] running 0.648  gen=74tok  out='[{"text": "chevron corporation", "type": "ORG"}, {"text": "e'  9.5s
+[45/50] running 0.630  gen=35tok  out='[{"text": "thales leites", "type": "Athlete"}, {"text": "jes'  6.3s
+[46/50] running 0.622  gen=20tok  out='[{"text": "edoardo sanguineti", "type": "Artist"}]'  5.0s
+[47/50] running 0.627  gen=17tok  out='[{"text": "angina", "type": "Symptom"}]'  4.8s
+[48/50] running 0.636  gen=34tok  out='[{"text": "hans christian andersen", "type": "Artist"}, {"te'  6.2s
+[49/50] running 0.646  gen=35tok  out='[{"text": "hull", "type": "HumanSettlement"}, {"text": "bbc '  6.3s
+[50/50] running 0.637  gen=23tok  out='[{"text": "orbicularis oculi", "type": "AnatomicalStructure"'  5.3s
+{
+ "f1": 0.6375,
+ "metric": "micro_f1",
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "19:47:26",
+ "finished": "19:52:34",
+ "run_seconds": 307,
+ "prompt_tokens_max": 189,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "multiconer",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-multiconer-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- multiconer gpu finish 19:52:34 rc=0
+===== multiconer done 19:52:35 =====
+
+===== topv2  model=ft-topv2-model-q8_0.gguf  llama.cpp=pinned  start 19:52:35 =====
+[19:52:37] fetching Qwen_Qwen3-4B-Instruct-2507/b910f63e168f/model-q8_0.gguf (4280403232 B)
+--- topv2 cpu start 19:54:32
+pushing model (4280403232 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 885/911; over budget 0
+[ 1/50] running 0.000  gen=26tok  out='[IN:GET_WEATHER [SL:WEATHER_ATTRIBUTE High ] temperature [SL'  14.6s
+[ 2/50] running 0.500  gen=22tok  out='[IN:DELETE_REMINDER Delete reminder to [SL:TODO mail payment'  14.4s
+[ 3/50] running 0.500  gen=32tok  out='[IN:GET_WEATHER how many [SL:MEASUREMENT_UNIT inches ] of [S'  15.7s
+[ 4/50] running 0.500  gen=59tok  out='[IN:DELETE_REMINDER Cancel [SL:PERSON_REMINDED my ] [SL:RECU'  20.0s
+[ 5/50] running 0.500  gen=32tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  16.0s
+[ 6/50] running 0.500  gen=20tok  out='[IN:UNSUPPORTED_WEATHER has the temperature been warm enough'  13.9s
+[ 7/50] running 0.625  gen=27tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  14.8s
+[ 8/50] running 0.600  gen=29tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE this hot ] '  15.2s
+[ 9/50] running 0.583  gen=20tok  out='[IN:GET_WEATHER when will the [SL:WEATHER_ATTRIBUTE clouds ]'  14.3s
+[10/50] running 0.458  gen=56tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO watch the '  19.1s
+[11/50] running 0.483  gen=38tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  17.0s
+[12/50] running 0.500  gen=45tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:TODO Madison H'  18.7s
+[13/50] running 0.488  gen=26tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE cold ] out [SL:D'  15.2s
+[14/50] running 0.542  gen=20tok  out='[IN:GET_WEATHER Are we due for [SL:WEATHER_ATTRIBUTE rain ] '  14.3s
+[15/50] running 0.554  gen=78tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  22.8s
+[16/50] running 0.595  gen=21tok  out='[IN:GET_WEATHER Will I need a [SL:WEATHER_ATTRIBUTE coat ] ?'  13.5s
+[17/50] running 0.629  gen=23tok  out='[IN:GET_WEATHER What is the temperature going to be [SL:DATE'  14.0s
+[18/50] running 0.637  gen=34tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  15.9s
+[19/50] running 0.644  gen=29tok  out='[IN:CREATE_REMINDER Set a reminder [SL:DATE_TIME for Friday '  15.3s
+[20/50] running 0.650  gen=36tok  out='[IN:DELETE_REMINDER Remove an alert to [SL:TODO walk the dog'  16.9s
+[21/50] running 0.655  gen=50tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  17.4s
+[22/50] running 0.636  gen=29tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE wind ] spe'  15.8s
+[23/50] running 0.663  gen=22tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for next '  14.9s
+[24/50] running 0.685  gen=27tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE humidity ]'  15.3s
+[25/50] running 0.647  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Mom ] and [SL'  18.8s
+[26/50] running 0.654  gen=24tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO schedule a'  15.2s
+[27/50] running 0.659  gen=45tok  out='[IN:DELETE_REMINDER Delete the reminder for [SL:PERSON_REMIN'  18.3s
+[28/50] running 0.631  gen=46tok  out='[IN:CREATE_REMINDER set reminder to [SL:TODO check account ]'  18.2s
+[29/50] running 0.650  gen=22tok  out='[IN:GET_WEATHER When is it going to [SL:WEATHER_ATTRIBUTE ra'  14.9s
+[30/50] running 0.667  gen=27tok  out='[IN:GET_WEATHER is [SL:WEATHER_ATTRIBUTE rain ] [SL:DATE_TIM'  15.6s
+[31/50] running 0.642  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  18.9s
+[32/50] running 0.620  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.8s
+[33/50] running 0.603  gen=25tok  out='[IN:GET_WEATHER when is the [SL:WEATHER_ATTRIBUTE blizzard ]'  15.3s
+[34/50] running 0.618  gen=36tok  out='[IN:GET_WEATHER What will the weather be for [SL:LOCATION Fl'  17.0s
+[35/50] running 0.631  gen=28tok  out='[IN:GET_WEATHER WILL IT BE [SL:WEATHER_ATTRIBUTE COLD ] [SL:'  15.7s
+[36/50] running 0.639  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.6s
+[37/50] running 0.651  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  15.8s
+[38/50] running 0.658  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  21.6s
+[39/50] running 0.664  gen=20tok  out='[IN:DELETE_REMINDER delete the reminder about [SL:TODO buyin'  14.9s
+[40/50] running 0.647  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  17.7s
+[41/50] running 0.657  gen=36tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE hot '  16.9s
+[42/50] running 0.664  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  21.8s
+[43/50] running 0.649  gen=31tok  out='[IN:UNSUPPORTED_WEATHER Will it stop [SL:WEATHER_ATTRIBUTE s'  16.0s
+[44/50] running 0.659  gen=30tok  out='[IN:GET_WEATHER Is there [SL:WEATHER_ATTRIBUTE rain ] in the'  16.0s
+[45/50] running 0.668  gen=23tok  out='[IN:GET_WEATHER what time is is suppose to [SL:WEATHER_ATTRI'  14.9s
+[46/50] running 0.674  gen=47tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.7s
+[47/50] running 0.679  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  18.0s
+[48/50] running 0.684  gen=53tok  out='[IN:CREATE_REMINDER will you set up a [SL:RECURRING_DATE_TIM'  19.2s
+[49/50] running 0.670  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  19.0s
+[50/50] running 0.656  gen=66tok  out="[IN:CREATE_REMINDER It 's supposed to [SL:WEATHER_ATTRIBUTE "  21.0s
+{
+ "f1": 0.6561996779388084,
+ "metric": "exact_match",
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "19:54:32",
+ "finished": "20:08:51",
+ "run_seconds": 844,
+ "prompt_tokens_max": 911,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "topv2",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-topv2-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- topv2 cpu finish 20:08:51 rc=0
+--- topv2 gpu start 20:08:51
+server up after 24 s
+special-token check ok; prompt tokens min/max 885/911; over budget 0
+[ 1/50] running 0.000  gen=26tok  out='[IN:GET_WEATHER [SL:WEATHER_ATTRIBUTE High ] temperature [SL'  24.2s
+[ 2/50] running 0.500  gen=22tok  out='[IN:DELETE_REMINDER Delete reminder to [SL:TODO mail payment'  23.8s
+[ 3/50] running 0.500  gen=32tok  out='[IN:GET_WEATHER how many [SL:MEASUREMENT_UNIT inches ] of [S'  24.9s
+[ 4/50] running 0.500  gen=59tok  out='[IN:DELETE_REMINDER Cancel [SL:PERSON_REMINDED my ] [SL:RECU'  27.7s
+[ 5/50] running 0.500  gen=32tok  out='[IN:GET_REMINDER What reminders do [SL:PERSON_REMINDED I ] h'  24.9s
+[ 6/50] running 0.500  gen=20tok  out='[IN:UNSUPPORTED_WEATHER has the temperature been warm enough'  23.5s
+[ 7/50] running 0.625  gen=27tok  out='[IN:GET_WEATHER Will it [SL:WEATHER_ATTRIBUTE rain ] [SL:DAT'  24.3s
+[ 8/50] running 0.600  gen=29tok  out='[IN:GET_WEATHER will it be [SL:WEATHER_ATTRIBUTE this hot ] '  24.5s
+[ 9/50] running 0.583  gen=20tok  out='[IN:GET_WEATHER when will the [SL:WEATHER_ATTRIBUTE clouds ]'  23.6s
+[10/50] running 0.458  gen=56tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO watch the '  28.7s
+[11/50] running 0.483  gen=38tok  out='[IN:DELETE_REMINDER Delete [SL:PERSON_REMINDED my ] reminder'  25.5s
+[12/50] running 0.500  gen=45tok  out='[IN:CREATE_REMINDER Set up a reminder for [SL:TODO Madison H'  27.5s
+[13/50] running 0.488  gen=26tok  out='[IN:GET_WEATHER is it [SL:WEATHER_ATTRIBUTE cold ] out [SL:D'  24.2s
+[14/50] running 0.542  gen=20tok  out='[IN:GET_WEATHER Are we due for [SL:WEATHER_ATTRIBUTE rain ] '  23.6s
+[15/50] running 0.554  gen=78tok  out='[IN:CREATE_REMINDER Set up a [SL:RECURRING_DATE_TIME [IN:GET'  31.1s
+[16/50] running 0.595  gen=21tok  out='[IN:GET_WEATHER Will I need a [SL:WEATHER_ATTRIBUTE coat ] ?'  23.7s
+[17/50] running 0.629  gen=23tok  out='[IN:GET_WEATHER What is the temperature going to be [SL:DATE'  23.9s
+[18/50] running 0.637  gen=34tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  25.0s
+[19/50] running 0.644  gen=29tok  out='[IN:CREATE_REMINDER Set a reminder [SL:DATE_TIME for Friday '  24.5s
+[20/50] running 0.650  gen=36tok  out='[IN:DELETE_REMINDER Remove an alert to [SL:TODO walk the dog'  25.3s
+[21/50] running 0.655  gen=50tok  out='[IN:CREATE_REMINDER remind [SL:PERSON_REMINDED me ] to [SL:T'  26.8s
+[22/50] running 0.636  gen=29tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE wind ] spe'  24.5s
+[23/50] running 0.663  gen=22tok  out='[IN:GET_WEATHER What is the forecast [SL:DATE_TIME for next '  23.7s
+[24/50] running 0.685  gen=27tok  out='[IN:GET_WEATHER What is the [SL:WEATHER_ATTRIBUTE humidity ]'  24.3s
+[25/50] running 0.647  gen=50tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED Mom ] and [SL'  26.8s
+[26/50] running 0.654  gen=24tok  out='[IN:CREATE_REMINDER Set up a reminder to [SL:TODO schedule a'  24.0s
+[27/50] running 0.659  gen=45tok  out='[IN:DELETE_REMINDER Delete the reminder for [SL:PERSON_REMIN'  27.5s
+[28/50] running 0.631  gen=46tok  out='[IN:CREATE_REMINDER set reminder to [SL:TODO check account ]'  26.4s
+[29/50] running 0.650  gen=22tok  out='[IN:GET_WEATHER When is it going to [SL:WEATHER_ATTRIBUTE ra'  23.8s
+[30/50] running 0.667  gen=27tok  out='[IN:GET_WEATHER is [SL:WEATHER_ATTRIBUTE rain ] [SL:DATE_TIM'  24.3s
+[31/50] running 0.642  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] that [SL'  28.2s
+[32/50] running 0.620  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  25.9s
+[33/50] running 0.603  gen=25tok  out='[IN:GET_WEATHER when is the [SL:WEATHER_ATTRIBUTE blizzard ]'  24.1s
+[34/50] running 0.618  gen=36tok  out='[IN:GET_WEATHER What will the weather be for [SL:LOCATION Fl'  26.5s
+[35/50] running 0.631  gen=28tok  out='[IN:GET_WEATHER WILL IT BE [SL:WEATHER_ATTRIBUTE COLD ] [SL:'  24.4s
+[36/50] running 0.639  gen=42tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  25.9s
+[37/50] running 0.651  gen=28tok  out='[IN:GET_WEATHER Is it going to [SL:WEATHER_ATTRIBUTE snow ] '  24.4s
+[38/50] running 0.658  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] [SL:DATE'  30.4s
+[39/50] running 0.664  gen=20tok  out='[IN:DELETE_REMINDER delete the reminder about [SL:TODO buyin'  23.5s
+[40/50] running 0.647  gen=46tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  26.4s
+[41/50] running 0.657  gen=36tok  out='[IN:GET_WEATHER Is it going to be [SL:WEATHER_ATTRIBUTE hot '  25.3s
+[42/50] running 0.664  gen=72tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  30.4s
+[43/50] running 0.649  gen=31tok  out='[IN:UNSUPPORTED_WEATHER Will it stop [SL:WEATHER_ATTRIBUTE s'  24.8s
+[44/50] running 0.659  gen=30tok  out='[IN:GET_WEATHER Is there [SL:WEATHER_ATTRIBUTE rain ] in the'  24.6s
+[45/50] running 0.668  gen=23tok  out='[IN:GET_WEATHER what time is is suppose to [SL:WEATHER_ATTRI'  23.9s
+[46/50] running 0.674  gen=47tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  27.7s
+[47/50] running 0.679  gen=43tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] to [SL:T'  26.0s
+[48/50] running 0.684  gen=53tok  out='[IN:CREATE_REMINDER will you set up a [SL:RECURRING_DATE_TIM'  27.1s
+[49/50] running 0.670  gen=51tok  out='[IN:CREATE_REMINDER Remind [SL:PERSON_REMINDED me ] about [S'  26.9s
+[50/50] running 0.656  gen=66tok  out="[IN:CREATE_REMINDER It 's supposed to [SL:WEATHER_ATTRIBUTE "  29.8s
+{
+ "f1": 0.6561996779388084,
+ "metric": "exact_match",
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "20:08:52",
+ "finished": "20:30:40",
+ "run_seconds": 1308,
+ "prompt_tokens_max": 911,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "topv2",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-topv2-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- topv2 gpu finish 20:30:40 rc=0
+===== topv2 done 20:30:41 =====
+
+===== xlam_bfcl  model=ft-xlam-bfcl-model-q8_0.gguf  llama.cpp=pinned  start 20:30:41 =====
+[20:30:42] fetching Qwen_Qwen3-4B-Instruct-2507/d9ff84dfc0cf/model-q8_0.gguf (4280403232 B)
+--- xlam_bfcl cpu start 20:31:36
+pushing model (4280403232 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 203/1723; over budget 0
+[ 1/50] running 1.000  gen=174tok  out='[{"arguments": {"hotel_name": "Hotel Le Bristol Paris", "loc'  35.8s
+[ 2/50] running 1.000  gen=34tok  out='[{"arguments": {"a": 2, "b": 6, "c": 5}, "name": "solve_quad'  6.1s
+[ 3/50] running 0.667  gen=95tok  out='[{"arguments": {"ego_info": {"position": {"lateral": 10.5, "'  31.6s
+[ 4/50] running 0.750  gen=27tok  out='[{"arguments": {"base": 10, "height": 5}, "name": "calculate'  5.1s
+[ 5/50] running 0.800  gen=45tok  out='[{"arguments": {"dataset_A": [12, 24, 36], "dataset_B": [15,'  8.5s
+[ 6/50] running 0.833  gen=35tok  out='[{"arguments": {"museum_name": "Museum of Modern Art, New Yo'  6.9s
+[ 7/50] running 0.857  gen=42tok  out='[{"arguments": {"start": "New York", "end": "Los Angeles", "'  10.3s
+[ 8/50] running 0.875  gen=66tok  out='[{"arguments": {"nickname": "PrimaryDB", "host": "db.example'  19.9s
+[ 9/50] running 0.889  gen=136tok  out='[{"arguments": {"initial_investment": 5000, "rate_of_return"'  28.1s
+[10/50] running 0.900  gen=107tok  out='[{"arguments": {"weight": 75, "height": 180}, "name": "calcu'  16.2s
+[11/50] running 0.909  gen=119tok  out='[{"arguments": {"current_population": 500, "growth_rate": 0.'  17.9s
+[12/50] running 0.917  gen=31tok  out='[{"arguments": {"location": "Mariposa, CA", "unit": "celsius'  6.2s
+[13/50] running 0.923  gen=79tok  out='[{"arguments": {"room": "Living room", "period": "Monthly"},'  16.4s
+[14/50] running 0.929  gen=99tok  out='[{"arguments": {"location": "New York", "days": 5}, "name": '  18.4s
+[15/50] running 0.933  gen=69tok  out='[{"arguments": {"restaurant": "肯德基", "items": ["麦辣鸡腿堡", "可口可'  12.3s
+[16/50] running 0.938  gen=68tok  out='[{"arguments": {"museum_name": "Louvre Museum"}, "name": "mu'  12.8s
+[17/50] running 0.941  gen=27tok  out='[{"arguments": {"mainIngredient": "apple", "ingredientLimit"'  6.7s
+[18/50] running 0.944  gen=38tok  out='[{"arguments": {"species": "Homo Sapiens", "years": 50, "mod'  7.2s
+[19/50] running 0.947  gen=21tok  out='[{"arguments": {"command": "docker ps"}, "name": "cmd_contro'  4.9s
+[20/50] running 0.950  gen=98tok  out='[{"arguments": {"start_range": 0, "end_range": 10, "frequenc'  16.8s
+[21/50] running 0.952  gen=87tok  out='[{"arguments": {"location": "Berkeley", "proximity": 10, "am'  15.0s
+[22/50] running 0.955  gen=29tok  out='[{"arguments": {"nickname": "SQL01", "timeout": 60}, "name":'  33.2s
+[23/50] running 0.957  gen=123tok  out='[{"arguments": {"key": "D Minor", "tempo": 120}, "name": "mu'  22.7s
+[24/50] running 0.958  gen=47tok  out='[{"arguments": {"principle": 1000, "rate": 0.05, "time": 10,'  10.9s
+[25/50] running 0.960  gen=83tok  out='[{"arguments": {"x": 3, "y": 4}, "name": "math.hypot"}, {"ar'  13.7s
+[26/50] running 0.923  gen=69tok  out='[{"arguments": {"body": {"airConJobMode": "COOL", "targetTem'  17.6s
+[27/50] running 0.889  gen=48tok  out='[{"arguments": {"loc": "123 Đường Đại học, Berkeley, CA 9470'  9.3s
+[28/50] running 0.893  gen=20tok  out='[{"arguments": {"city": "Mumbai"}, "name": "get_movies"}]'  6.3s
+[29/50] running 0.897  gen=30tok  out='[{"arguments": {"origin": "New York City", "destination": "L'  8.7s
+[30/50] running 0.900  gen=26tok  out='[{"arguments": {"event": "signing of the Treaty of Lisbon"},'  7.3s
+[31/50] running 0.903  gen=32tok  out='[{"arguments": {"a": 2, "b": 5, "c": 3}, "name": "solve_quad'  6.4s
+[32/50] running 0.875  gen=58tok  out='[{"arguments": {"table": "user", "conditions": [{"field": "a'  9.2s
+[33/50] running 0.879  gen=111tok  out='[{"arguments": {"game": "Call of Duty", "platform": "Playsta'  20.4s
+[34/50] running 0.882  gen=49tok  out='[{"arguments": {"host": "example.org", "port": 5432, "databa'  21.6s
+[35/50] running 0.886  gen=79tok  out='[{"arguments": {"league": "NBA"}, "name": "sports_data.baske'  16.0s
+[36/50] running 0.861  gen=102tok  out='[{"arguments": {"Title": "Breakthrough in Artificial Intelli'  18.7s
+[37/50] running 0.865  gen=53tok  out='[{"arguments": {"company": "XYZ", "years": 3}, "name": "sale'  10.2s
+[38/50] running 0.868  gen=69tok  out='[{"arguments": {"start_loc": "New York", "end_loc": "Washing'  10.8s
+[39/50] running 0.872  gen=28tok  out='[{"arguments": {"url": "https://example.com/device-connector'  5.4s
+[40/50] running 0.875  gen=41tok  out='[{"arguments": {"initial_investment": 1000, "interest_rate":'  7.5s
+[41/50] running 0.878  gen=60tok  out='[{"arguments": {"nickname": "PG1", "host": "localhost", "por'  41.0s
+[42/50] running 0.881  gen=66tok  out='[{"arguments": {"items": ["Blue square", "Red square", "Gree'  11.2s
+[43/50] running 0.884  gen=38tok  out='[{"arguments": {"location": "Boston, MA", "features": ["Camp'  8.2s
+[44/50] running 0.886  gen=23tok  out='[{"arguments": {"distance_in_light_years": 4}, "name": "ligh'  12.1s
+[45/50] running 0.889  gen=28tok  out='[{"arguments": {"frequency": 440, "duration": 5}, "name": "g'  7.6s
+[46/50] running 0.891  gen=61tok  out='[{"arguments": {"number1": 45, "number2": 60}, "name": "numb'  9.2s
+[47/50] running 0.894  gen=39tok  out='[{"arguments": {"mass": 100, "phase_transition": "vaporizati'  7.3s
+[48/50] running 0.896  gen=107tok  out='[{"arguments": {"distance": 500, "time": 25, "to_unit": "km/'  16.2s
+[49/50] running 0.878  gen=37tok  out='[{"arguments": {"purchase_amount": 59.99, "state": "CA", "ci'  8.9s
+[50/50] running 0.880  gen=47tok  out='[{"arguments": {"charge1": 1e-9, "charge2": 2e-9, "distance"'  8.5s
+{
+ "f1": 0.88,
+ "metric": "ast_arg_match",
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "20:31:36",
+ "finished": "20:43:24",
+ "run_seconds": 693,
+ "prompt_tokens_max": 1723,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "xlam_bfcl",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-xlam-bfcl-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- xlam_bfcl cpu finish 20:43:24 rc=0
+--- xlam_bfcl gpu start 20:43:24
+server up after 24 s
+special-token check ok; prompt tokens min/max 203/1723; over budget 0
+[ 1/50] running 1.000  gen=174tok  out='[{"arguments": {"hotel_name": "Hotel Le Bristol Paris", "loc'  42.0s
+[ 2/50] running 1.000  gen=34tok  out='[{"arguments": {"a": 2, "b": 6, "c": 5}, "name": "solve_quad'  7.5s
+[ 3/50] running 0.667  gen=91tok  out='[{"arguments": {"ego_info": {"position": {"lateral": 10.5, "'  41.5s
+[ 4/50] running 0.750  gen=27tok  out='[{"arguments": {"base": 10, "height": 5}, "name": "calculate'  6.9s
+[ 5/50] running 0.800  gen=45tok  out='[{"arguments": {"dataset_A": [12, 24, 36], "dataset_B": [15,'  10.7s
+[ 6/50] running 0.833  gen=35tok  out='[{"arguments": {"museum_name": "Museum of Modern Art, New Yo'  10.0s
+[ 7/50] running 0.857  gen=42tok  out='[{"arguments": {"start": "New York", "end": "Los Angeles", "'  14.9s
+[ 8/50] running 0.875  gen=66tok  out='[{"arguments": {"nickname": "PrimaryDB", "host": "db.example'  27.9s
+[ 9/50] running 0.889  gen=136tok  out='[{"arguments": {"initial_investment": 5000, "rate_of_return"'  29.5s
+[10/50] running 0.900  gen=107tok  out='[{"arguments": {"weight": 75, "height": 180}, "name": "calcu'  16.6s
+[11/50] running 0.909  gen=119tok  out='[{"arguments": {"current_population": 500, "growth_rate": 0.'  18.6s
+[12/50] running 0.917  gen=31tok  out='[{"arguments": {"location": "Mariposa, CA", "unit": "celsius'  9.5s
+[13/50] running 0.923  gen=79tok  out='[{"arguments": {"room": "Living room", "period": "Monthly"},'  18.7s
+[14/50] running 0.929  gen=99tok  out='[{"arguments": {"location": "New York", "days": 5}, "name": '  18.6s
+[15/50] running 0.933  gen=69tok  out='[{"arguments": {"restaurant": "肯德基", "items": ["麦辣鸡腿堡", "可口可'  13.1s
+[16/50] running 0.938  gen=68tok  out='[{"arguments": {"museum_name": "Louvre Museum"}, "name": "mu'  15.5s
+[17/50] running 0.941  gen=27tok  out='[{"arguments": {"mainIngredient": "apple", "ingredientLimit"'  9.3s
+[18/50] running 0.944  gen=38tok  out='[{"arguments": {"species": "Homo Sapiens", "years": 50, "mod'  8.1s
+[19/50] running 0.947  gen=21tok  out='[{"arguments": {"command": "docker ps"}, "name": "cmd_contro'  6.6s
+[20/50] running 0.950  gen=98tok  out='[{"arguments": {"start_range": 0, "end_range": 10, "frequenc'  16.9s
+[21/50] running 0.952  gen=87tok  out='[{"arguments": {"location": "Berkeley", "proximity": 10, "am'  14.7s
+[22/50] running 0.955  gen=29tok  out='[{"arguments": {"nickname": "SQL01", "timeout": 60}, "name":'  50.8s
+[23/50] running 0.957  gen=123tok  out='[{"arguments": {"key": "D Minor", "tempo": 120}, "name": "mu'  22.7s
+[24/50] running 0.958  gen=47tok  out='[{"arguments": {"principle": 1000, "rate": 0.05, "time": 10,'  13.9s
+[25/50] running 0.960  gen=83tok  out='[{"arguments": {"x": 3, "y": 4}, "name": "math.hypot"}, {"ar'  14.4s
+[26/50] running 0.923  gen=69tok  out='[{"arguments": {"body": {"airConJobMode": "COOL", "targetTem'  22.4s
+[27/50] running 0.889  gen=48tok  out='[{"arguments": {"loc": "123 Đường Đại học, Berkeley, CA 9470'  11.3s
+[28/50] running 0.893  gen=20tok  out='[{"arguments": {"city": "Mumbai"}, "name": "get_movies"}]'  11.3s
+[29/50] running 0.897  gen=30tok  out='[{"arguments": {"origin": "New York City", "destination": "L'  12.1s
+[30/50] running 0.900  gen=26tok  out='[{"arguments": {"event": "signing of the Treaty of Lisbon"},'  13.0s
+[31/50] running 0.903  gen=32tok  out='[{"arguments": {"a": 2, "b": 5, "c": 3}, "name": "solve_quad'  7.2s
+[32/50] running 0.875  gen=58tok  out='[{"arguments": {"table": "user", "conditions": [{"field": "a'  12.0s
+[33/50] running 0.879  gen=111tok  out='[{"arguments": {"game": "Call of Duty", "platform": "Playsta'  23.6s
+[34/50] running 0.882  gen=49tok  out='[{"arguments": {"host": "example.org", "port": 5432, "databa'  32.7s
+[35/50] running 0.886  gen=79tok  out='[{"arguments": {"league": "NBA"}, "name": "sports_data.baske'  18.6s
+[36/50] running 0.861  gen=102tok  out='[{"arguments": {"Title": "Breakthrough in Artificial Intelli'  20.6s
+[37/50] running 0.865  gen=53tok  out='[{"arguments": {"company": "XYZ", "years": 3}, "name": "sale'  14.2s
+[38/50] running 0.868  gen=69tok  out='[{"arguments": {"start_loc": "New York", "end_loc": "Washing'  10.7s
+[39/50] running 0.872  gen=28tok  out='[{"arguments": {"url": "https://example.com/device-connector'  7.0s
+[40/50] running 0.875  gen=41tok  out='[{"arguments": {"initial_investment": 1000, "interest_rate":'  10.4s
+[41/50] running 0.878  gen=60tok  out='[{"arguments": {"nickname": "PG1", "host": "localhost", "por'  57.3s
+[42/50] running 0.881  gen=66tok  out='[{"arguments": {"items": ["Blue square", "Red square", "Gree'  14.0s
+[43/50] running 0.884  gen=38tok  out='[{"arguments": {"location": "Boston, MA", "features": ["Camp'  11.5s
+[44/50] running 0.886  gen=23tok  out='[{"arguments": {"distance_in_light_years": 4}, "name": "ligh'  19.1s
+[45/50] running 0.889  gen=28tok  out='[{"arguments": {"frequency": 440, "duration": 5}, "name": "g'  10.7s
+[46/50] running 0.891  gen=61tok  out='[{"arguments": {"number1": 45, "number2": 60}, "name": "numb'  9.9s
+[47/50] running 0.894  gen=39tok  out='[{"arguments": {"mass": 100, "phase_transition": "vaporizati'  10.1s
+[48/50] running 0.896  gen=107tok  out='[{"arguments": {"distance": 500, "time": 25, "to_unit": "km/'  16.5s
+[49/50] running 0.878  gen=37tok  out='[{"arguments": {"purchase_amount": 59.99, "state": "CA", "ci'  12.7s
+[50/50] running 0.880  gen=47tok  out='[{"arguments": {"charge1": 1e-9, "charge2": 2e-9, "distance"'  10.9s
+{
+ "f1": 0.88,
+ "metric": "ast_arg_match",
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "20:43:25",
+ "finished": "20:58:09",
+ "run_seconds": 883,
+ "prompt_tokens_max": 1723,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "xlam_bfcl",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-xlam-bfcl-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- xlam_bfcl gpu finish 20:58:09 rc=0
+===== xlam_bfcl done 20:58:10 =====
+
+===== gec_bea19  model=ft-gec-bea19-model-q8_0.gguf  llama.cpp=pinned  start 20:58:10 =====
+[20:58:10] fetching Qwen_Qwen3-4B-Instruct-2507/c8161591ac91/model-q8_0.gguf (4280403232 B)
+--- gec_bea19 cpu start 20:59:06
+pushing model (4280403232 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 63/118; over budget 0
+[ 1/50] running 0.000  gen=28tok  out='In my opinion , Babel is a fascinating film with a dramatic '  32.2s
+[ 2/50] running 0.625  gen=22tok  out='The rich people will buy a car , but the poor people always '  9.5s
+[ 3/50] running 0.625  gen=12tok  out='This fresh start came about because of three main factors .'  8.4s
+[ 4/50] running 0.625  gen=12tok  out='Nowadays , public transport has become a major topic .'  8.3s
+[ 5/50] running 0.345  gen=24tok  out='Before training , I ran 1 - 2 kilometres and my legs got a p'  9.1s
+[ 6/50] running 0.345  gen=30tok  out='When the treaty of Rome was signed in 1957 , the foundation '  9.6s
+[ 7/50] running 0.441  gen=21tok  out='The modern traffic jam is now a familiar situation to nearly'  9.0s
+[ 8/50] running 0.441  gen=15tok  out='I can see a future for some form of European rapid reaction '  8.1s
+[ 9/50] running 0.441  gen=12tok  out='Despite being enjoyable to watch , boxing is very dangerous '  7.5s
+[10/50] running 0.513  gen=17tok  out='As you enter the restaurant , you know the pizza is going to'  8.5s
+[11/50] running 0.435  gen=24tok  out='His main words were : " You must work and work very hard , i'  9.3s
+[12/50] running 0.385  gen=30tok  out='We have stopped at hotels for having food and just in case i'  10.0s
+[13/50] running 0.424  gen=21tok  out='People usually divide the quality into three parts : Good qu'  9.0s
+[14/50] running 0.441  gen=38tok  out="Simplicity is one of the Commission 's key aims , with the i"  11.7s
+[15/50] running 0.473  gen=9tok  out='You will be interested in this job ?'  7.4s
+[16/50] running 0.449  gen=35tok  out='Britain has been eager to maintain a secure balance of power'  11.0s
+[17/50] running 0.443  gen=20tok  out='It may well - but will the Britons have a chance to voice th'  8.9s
+[18/50] running 0.427  gen=19tok  out='First of all , we could learn lots of skills from parents ac'  8.6s
+[19/50] running 0.422  gen=31tok  out='Anna will be able to finally close an important chapter in h'  10.9s
+[20/50] running 0.417  gen=32tok  out='But I changed my mind when I heard on the radio that Felix S'  10.1s
+[21/50] running 0.360  gen=15tok  out='My best friend is looking for people responsible for looking'  8.3s
+[22/50] running 0.360  gen=31tok  out='Firms , because of being able to pool their resources , will'  10.2s
+[23/50] running 0.360  gen=29tok  out='In particular , the community seeks to facilitate greater mo'  10.7s
+[24/50] running 0.413  gen=20tok  out='The fact is that , when united , European unity would still '  8.8s
+[25/50] running 0.394  gen=8tok  out='What other precautions are usually taken ?'  7.4s
+[26/50] running 0.388  gen=23tok  out='I am writing to apply for the post of a summer camp councell'  9.4s
+[27/50] running 0.451  gen=16tok  out='But , if you want , I will look for a job for you .'  8.6s
+[28/50] running 0.451  gen=2tok  out='XYZ'  6.7s
+[29/50] running 0.448  gen=17tok  out='Throughout the world a wind of change is apparent , but espe'  8.9s
+[30/50] running 0.448  gen=3tok  out='Why ?'  6.6s
+[31/50] running 0.472  gen=31tok  out="In my experience , when I did n't have a car , I used to use"  10.7s
+[32/50] running 0.472  gen=7tok  out='My name is Jonny .'  7.3s
+[33/50] running 0.472  gen=12tok  out="I 'm looking forward to hearing from you soon ."  8.1s
+[34/50] running 0.472  gen=11tok  out='Will Britain be drawn into Europe against its will ?'  7.9s
+[35/50] running 0.472  gen=7tok  out="It 's near there ."  7.1s
+[36/50] running 0.455  gen=29tok  out='Old computers were used to occupy one entire room . Now , th'  9.8s
+[37/50] running 0.441  gen=20tok  out='The storm was caused by an earthquake which destroyed the ci'  9.1s
+[38/50] running 0.441  gen=6tok  out='Take care of yourself ,'  7.4s
+[39/50] running 0.441  gen=7tok  out='How was your day today ?'  7.4s
+[40/50] running 0.429  gen=15tok  out='The walls are covered with trophies and photographs of the w'  8.2s
+[41/50] running 0.429  gen=27tok  out='A greater potential of ideas from a greater number of expert'  9.7s
+[42/50] running 0.429  gen=10tok  out="I promise you wo n't be disappointed ."  7.8s
+[43/50] running 0.429  gen=13tok  out='These activities are the most popular and the most expensive'  7.9s
+[44/50] running 0.374  gen=57tok  out='While youngsters use their time trying to get the older peop'  13.9s
+[45/50] running 0.383  gen=40tok  out='Although this would seem to be good , it is not because of h'  11.4s
+[46/50] running 0.395  gen=26tok  out='Mar Azul Restaurant , in the north of Mexico City , was the '  10.0s
+[47/50] running 0.393  gen=9tok  out='So yes , the decision is made .'  7.9s
+[48/50] running 0.403  gen=21tok  out="Then , I realised the boy at the centre was n't a simple boy"  9.4s
+[49/50] running 0.403  gen=11tok  out='My personality is cheerful , energetic and hardworking .'  7.6s
+[50/50] running 0.427  gen=16tok  out='In my community , we are very interested in the environment '  8.7s
+{
+ "f1": 0.4268,
+ "metric": "errant_f05",
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "20:59:07",
+ "finished": "21:07:15",
+ "run_seconds": 473,
+ "prompt_tokens_max": 118,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": null
+ },
+ "task": "gec_bea19",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-gec-bea19-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- gec_bea19 cpu finish 21:07:21 rc=0
+--- gec_bea19 gpu start 21:07:21
+server up after 18 s
+special-token check ok; prompt tokens min/max 63/118; over budget 0
+[ 1/50] running 0.000  gen=28tok  out='In my opinion , Babel is a fascinating film with a dramatic '  11.6s
+[ 2/50] running 0.625  gen=22tok  out='The rich people will buy a car , but the poor people always '  9.8s
+[ 3/50] running 0.625  gen=12tok  out='This fresh start came about because of three main factors .'  8.9s
+[ 4/50] running 0.625  gen=12tok  out='Nowadays , public transport has become a major topic .'  9.0s
+[ 5/50] running 0.345  gen=24tok  out='Before training , I ran 1 - 2 kilometres and my legs got a p'  10.0s
+[ 6/50] running 0.345  gen=30tok  out='When the treaty of Rome was signed in 1957 , the foundation '  10.5s
+[ 7/50] running 0.441  gen=21tok  out='The modern traffic jam is now a familiar situation to nearly'  9.8s
+[ 8/50] running 0.441  gen=15tok  out='I can see a future for some form of European rapid reaction '  9.2s
+[ 9/50] running 0.441  gen=12tok  out='Despite being enjoyable to watch , boxing is very dangerous '  9.0s
+[10/50] running 0.513  gen=17tok  out='As you enter the restaurant , you know the pizza is going to'  9.4s
+[11/50] running 0.435  gen=24tok  out='His main words were : " You must work and work very hard , i'  10.0s
+[12/50] running 0.385  gen=30tok  out='We have stopped at hotels for having food and just in case i'  10.6s
+[13/50] running 0.424  gen=21tok  out='People usually divide the quality into three parts : Good qu'  9.8s
+[14/50] running 0.441  gen=38tok  out="Simplicity is one of the Commission 's key aims , with the i"  11.3s
+[15/50] running 0.473  gen=9tok  out='You will be interested in this job ?'  8.8s
+[16/50] running 0.449  gen=35tok  out='Britain has been eager to maintain a secure balance of power'  11.0s
+[17/50] running 0.443  gen=20tok  out='It may well - but will the Britons have a chance to voice th'  9.8s
+[18/50] running 0.427  gen=19tok  out='First of all , we could learn lots of skills from parents ac'  9.6s
+[19/50] running 0.422  gen=31tok  out='Anna will be able to finally close an important chapter in h'  10.7s
+[20/50] running 0.417  gen=32tok  out='But I changed my mind when I heard on the radio that Felix S'  10.8s
+[21/50] running 0.360  gen=16tok  out='My best friend is looking for a responsible person to look a'  9.4s
+[22/50] running 0.360  gen=31tok  out='Firms , because of being able to pool their resources , will'  10.7s
+[23/50] running 0.360  gen=29tok  out='In particular , the community seeks to facilitate greater mo'  10.5s
+[24/50] running 0.413  gen=20tok  out='The fact is that , when united , European unity would still '  9.7s
+[25/50] running 0.394  gen=8tok  out='What other precautions are usually taken ?'  8.8s
+[26/50] running 0.388  gen=23tok  out='I am writing to apply for the post of a summer camp councell'  10.0s
+[27/50] running 0.451  gen=16tok  out='But , if you want , I will look for a job for you .'  9.4s
+[28/50] running 0.451  gen=2tok  out='XYZ'  7.2s
+[29/50] running 0.470  gen=18tok  out='Throughout the world , a wind of change is apparent , but es'  9.6s
+[30/50] running 0.470  gen=3tok  out='Why ?'  7.3s
+[31/50] running 0.491  gen=31tok  out="In my experience , when I did n't have a car , I used to use"  10.7s
+[32/50] running 0.491  gen=7tok  out='My name is Jonny .'  8.8s
+[33/50] running 0.491  gen=12tok  out="I 'm looking forward to hearing from you soon ."  9.1s
+[34/50] running 0.491  gen=11tok  out='Will Britain be drawn into Europe against its will ?'  9.0s
+[35/50] running 0.491  gen=7tok  out="It 's near there ."  8.7s
+[36/50] running 0.473  gen=29tok  out='Old computers were used to occupy one entire room . Now , th'  10.6s
+[37/50] running 0.460  gen=20tok  out='The storm was caused by an earthquake which destroyed the ci'  9.8s
+[38/50] running 0.460  gen=6tok  out='Take care of yourself ,'  8.6s
+[39/50] running 0.460  gen=7tok  out='How was your day today ?'  8.7s
+[40/50] running 0.447  gen=15tok  out='The walls are covered with trophies and photographs of the w'  9.4s
+[41/50] running 0.447  gen=27tok  out='A greater potential of ideas from a greater number of expert'  10.4s
+[42/50] running 0.447  gen=10tok  out="I promise you wo n't be disappointed ."  9.0s
+[43/50] running 0.447  gen=13tok  out='These activities are the most popular and the most expensive'  9.3s
+[44/50] running 0.390  gen=57tok  out='While youngsters use their time trying to get the older peop'  13.0s
+[45/50] running 0.398  gen=40tok  out='Although this would seem to be good , it is not because of h'  11.6s
+[46/50] running 0.409  gen=26tok  out='Mar Azul Restaurant , in the north of Mexico City , was the '  10.4s
+[47/50] running 0.408  gen=9tok  out='So yes , the decision is made .'  9.0s
+[48/50] running 0.417  gen=21tok  out="Then , I realised the boy at the centre was n't a simple boy"  10.1s
+[49/50] running 0.417  gen=11tok  out='My personality is cheerful , energetic and hardworking .'  9.1s
+[50/50] running 0.440  gen=16tok  out='In my community , we are very interested in the environment '  9.5s
+{
+ "f1": 0.44,
+ "metric": "errant_f05",
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "21:07:21",
+ "finished": "21:15:47",
+ "run_seconds": 506,
+ "prompt_tokens_max": 118,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "gec_bea19",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-gec-bea19-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- gec_bea19 gpu finish 21:15:53 rc=0
+===== gec_bea19 done 21:15:55 =====
+
+===== dialogsum  model=ft-dialogsum-model-q8_0.gguf  llama.cpp=pinned  start 21:15:55 =====
+[21:15:55] fetching Qwen_Qwen3-4B-Instruct-2507/ed8b65d5f67b/model-q8_0.gguf (4280403232 B)
+--- dialogsum cpu start 21:16:46
+pushing model (4280403232 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 95/582; over budget 0
+[ 1/50] running n/a  gen=20tok  out='#Person1# wants to take a picture of #Person2# to show his c'  3.5s
+[ 2/50] running n/a  gen=22tok  out='#Person2# tells #Person1# the children enjoyed the holiday c'  5.8s
+[ 3/50] running n/a  gen=28tok  out='#Person2# wants to buy some Chinese arts and crafts. #Person'  5.6s
+[ 4/50] running n/a  gen=22tok  out='#Person1# is checking out of the hotel and asks #Person2# ab'  5.2s
+[ 5/50] running n/a  gen=48tok  out='#Person1# wants to have his own farm and #Person2# thinks it'  9.3s
+[ 6/50] running n/a  gen=49tok  out='Sarah tells #Person1# she was upset because Bob interrupted '  11.1s
+[ 7/50] running n/a  gen=19tok  out='#Person1# invites #Person2# to Australia to see the Great Ba'  3.7s
+[ 8/50] running n/a  gen=49tok  out='#Person2# tells #Person1# about the natural resources #Perso'  8.1s
+[ 9/50] running n/a  gen=23tok  out='#Person1# thinks computer games are violent and bad, but #Pe'  3.8s
+[10/50] running n/a  gen=24tok  out='Kathy and #Person2# are talking about the 17-year bird calls'  5.3s
+[11/50] running n/a  gen=22tok  out='Francis and Monica are discussing when to work on the financ'  4.7s
+[12/50] running n/a  gen=25tok  out='#Person2# comes to collect an Export L/C from Tokyo. #Person'  5.2s
+[13/50] running n/a  gen=41tok  out='#Person1# wants a pair of enameled leather shoes in size 30.'  5.3s
+[14/50] running n/a  gen=12tok  out='Gian Luca Donatelli introduces Gina to Robert.'  3.0s
+[15/50] running n/a  gen=35tok  out='#Person1# asks #Person2# the way to Peking University. #Pers'  6.1s
+[16/50] running n/a  gen=68tok  out='#Person2# tells #Person1# about the process of applying for '  12.0s
+[17/50] running n/a  gen=27tok  out="#Person1# invites #Person2# to John's house but #Person2# fe"  5.0s
+[18/50] running n/a  gen=45tok  out='#Person1# is lost and asks #Person2# for directions to the s'  8.1s
+[19/50] running n/a  gen=44tok  out="#Person1# interviews #Person2# and asks about #Person2#'s st"  8.3s
+[20/50] running n/a  gen=19tok  out='#Person1# and #Person2# are talking about their age and thei'  5.4s
+[21/50] running n/a  gen=34tok  out='Tom invites Jane to go swimming but Jane has a paper due. To'  7.3s
+[22/50] running n/a  gen=34tok  out='#Person1# wants to buy a snack from the machine but the mone'  6.3s
+[23/50] running n/a  gen=29tok  out='#Person1# and #Person2# are discussing where to have dinner.'  5.1s
+[24/50] running n/a  gen=62tok  out='#Person1# and #Person2# are sharing a room and they decide w'  14.4s
+[25/50] running n/a  gen=31tok  out='#Person1# and #Person2# talk about their drinking habits and'  7.6s
+[26/50] running n/a  gen=15tok  out='Frank and Mary talk about their favorite movies and their mo'  4.5s
+[27/50] running n/a  gen=37tok  out='#Person1# invites #Person2# to his office and asks #Person2#'  5.7s
+[28/50] running n/a  gen=39tok  out='Julie has been ill since last Sunday. Mr. Jones asks her abo'  8.6s
+[29/50] running n/a  gen=18tok  out='#Person1# and #Person2# talk about how to relieve their ange'  4.6s
+[30/50] running n/a  gen=23tok  out='Jim and #Person1# are going to the gym to play singsong and '  5.3s
+[31/50] running n/a  gen=37tok  out='#Person1# and #Person2# are going to an exhibition of Greek '  7.3s
+[32/50] running n/a  gen=28tok  out='#Person2# tells #Person1# #Person2# is an outgoing person an'  4.5s
+[33/50] running n/a  gen=31tok  out='#Person2# wants to buy a gold watch but #Person1# says the p'  5.5s
+[34/50] running n/a  gen=38tok  out='#Person2# is paid on a salary basis and gets 1,800 yuan per '  6.3s
+[35/50] running n/a  gen=12tok  out='Lucy and Lin Fang talk about their favorite subjects.'  3.4s
+[36/50] running n/a  gen=34tok  out="#Person1# asks Fred for 200 yuan because #Person1#'s phone i"  5.9s
+[37/50] running n/a  gen=31tok  out='#Person2# is going to travel around Europe and will go to th'  5.4s
+[38/50] running n/a  gen=30tok  out='#Person1# broke the reading lamp in his room and wants to pa'  4.8s
+[39/50] running n/a  gen=34tok  out='#Person2# is here for an annual physical and has been having'  6.6s
+[40/50] running n/a  gen=37tok  out='Simon invites Cleo to the demonstration to stop the spread o'  9.4s
+[41/50] running n/a  gen=37tok  out="Linda calls #Person1#'s phone but it's dead. #Person1# remem"  7.2s
+[42/50] running n/a  gen=33tok  out='#Person2# orders a turkey sandwich with cheese, beef with ve'  6.3s
+[43/50] running n/a  gen=23tok  out="#Person1# tells Carol about #Person1#'s New Year's resolutio"  4.4s
+[44/50] running n/a  gen=32tok  out='#Person1# gives Brian a birthday gift and they dance togethe'  5.9s
+[45/50] running n/a  gen=32tok  out='#Person1# is in a hurry and forgot his umbrella. #Person2# o'  5.6s
+[46/50] running n/a  gen=33tok  out='Lisa tells #Person1# her husband Mark is cheating on her. Li'  7.5s
+[47/50] running n/a  gen=33tok  out='#Person1# invites #Person2# to go to the theatre but #Person'  6.1s
+[48/50] running n/a  gen=48tok  out="#Person1# and #Person2# are going to Ruojia's party. #Person"  7.3s
+[49/50] running n/a  gen=33tok  out='#Person2# tells #Person1# how #Person2# got interested in co'  6.1s
+[50/50] running n/a  gen=24tok  out='#Person1# asks the vet about her stress and depression, her '  7.6s
+{
+ "score_error": "ModuleNotFoundError: No module named 'rouge_score'",
+ "ngl": 0,
+ "started": "21:16:46",
+ "finished": "21:22:22",
+ "run_seconds": 321,
+ "prompt_tokens_max": 582,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": null
+ },
+ "task": "dialogsum",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-dialogsum-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- dialogsum cpu finish 21:22:22 rc=0
+--- dialogsum gpu start 21:22:22
+server up after 18 s
+special-token check ok; prompt tokens min/max 95/582; over budget 0
+[ 1/50] running n/a  gen=20tok  out='#Person1# wants to take a picture of #Person2# to show his c'  4.2s
+[ 2/50] running n/a  gen=22tok  out='#Person2# tells #Person1# the children enjoyed the holiday c'  8.7s
+[ 3/50] running n/a  gen=28tok  out='#Person2# wants to buy some Chinese arts and crafts. #Person'  6.9s
+[ 4/50] running n/a  gen=34tok  out='#Person1# is checking out of the hotel and asks #Person2# ab'  7.6s
+[ 5/50] running n/a  gen=48tok  out='#Person1# wants to have his own farm and #Person2# thinks it'  8.9s
+[ 6/50] running n/a  gen=49tok  out='Sarah tells #Person1# she was upset because Bob interrupted '  12.6s
+[ 7/50] running n/a  gen=19tok  out='#Person1# invites #Person2# to Australia to see the Great Ba'  4.0s
+[ 8/50] running n/a  gen=49tok  out='#Person2# tells #Person1# about the natural resources #Perso'  9.0s
+[ 9/50] running n/a  gen=19tok  out='#Person1# thinks computer games are violent and bad. #Person'  4.9s
+[10/50] running n/a  gen=24tok  out='Kathy and #Person2# are talking about the 17-year bird calls'  9.0s
+[11/50] running n/a  gen=22tok  out='Francis and Monica are discussing when to work on the financ'  5.2s
+[12/50] running n/a  gen=19tok  out='#Person2# comes to collect an Export L/C from Tokyo and sign'  6.1s
+[13/50] running n/a  gen=41tok  out='#Person1# wants a pair of enameled leather shoes in size 30.'  5.7s
+[14/50] running n/a  gen=12tok  out='Gian Luca Donatelli introduces Gina to Robert.'  4.4s
+[15/50] running n/a  gen=35tok  out='#Person1# asks #Person2# the way to Peking University. #Pers'  5.3s
+[16/50] running n/a  gen=68tok  out='#Person2# tells #Person1# about the process of applying for '  12.8s
+[17/50] running n/a  gen=27tok  out="#Person1# invites #Person2# to John's house but #Person2# fe"  5.6s
+[18/50] running n/a  gen=45tok  out='#Person1# is lost and asks #Person2# for directions to the s'  10.7s
+[19/50] running n/a  gen=44tok  out="#Person1# interviews #Person2# and asks about #Person2#'s st"  10.9s
+[20/50] running n/a  gen=19tok  out='#Person1# and #Person2# are talking about their age and thei'  8.6s
+[21/50] running n/a  gen=49tok  out='Tom and Jane are going to swim at the Student Center. Jane h'  11.3s
+[22/50] running n/a  gen=34tok  out='#Person1# wants to buy a snack from the machine but the mone'  7.5s
+[23/50] running n/a  gen=29tok  out='#Person1# and #Person2# are discussing where to have dinner.'  7.0s
+[24/50] running n/a  gen=62tok  out='#Person1# and #Person2# are sharing a room and they decide w'  19.9s
+[25/50] running n/a  gen=31tok  out='#Person1# and #Person2# talk about their drinking habits and'  10.8s
+[26/50] running n/a  gen=15tok  out='Frank and Mary talk about their favorite movies and their mo'  8.2s
+[27/50] running n/a  gen=37tok  out='#Person1# invites #Person2# to his office and asks #Person2#'  5.5s
+[28/50] running n/a  gen=42tok  out='Julie tells Mr. Jones she has been ill since last Sunday and'  10.7s
+[29/50] running n/a  gen=18tok  out='#Person1# and #Person2# talk about how to relieve their ange'  5.0s
+[30/50] running n/a  gen=23tok  out='Jim and #Person1# are going to the gym to play singsong and '  6.8s
+[31/50] running n/a  gen=37tok  out='#Person1# and #Person2# are going to an exhibition of Greek '  10.0s
+[32/50] running n/a  gen=28tok  out='#Person2# tells #Person1# #Person2# is an outgoing person an'  4.6s
+[33/50] running n/a  gen=31tok  out='#Person2# wants to buy a gold watch but #Person1# says the p'  6.0s
+[34/50] running n/a  gen=28tok  out='#Person2# is paid on a salary basis and #Person1# offers #Pe'  6.8s
+[35/50] running n/a  gen=12tok  out='Lucy and Lin Fang talk about their favorite subjects.'  5.8s
+[36/50] running n/a  gen=34tok  out="#Person1# asks Fred for 200 yuan because #Person1#'s phone i"  7.4s
+[37/50] running n/a  gen=31tok  out='#Person2# is going to travel around Europe and will go to th'  7.3s
+[38/50] running n/a  gen=30tok  out='#Person1# broke the reading lamp in his room and wants to pa'  4.8s
+[39/50] running n/a  gen=34tok  out='#Person2# is here for an annual physical and has been having'  7.7s
+[40/50] running n/a  gen=37tok  out='Simon invites Cleo to the demonstration to stop the spread o'  13.0s
+[41/50] running n/a  gen=37tok  out="Linda calls #Person1#'s phone but it's dead. #Person1# remem"  8.0s
+[42/50] running n/a  gen=33tok  out='#Person2# orders a turkey sandwich with cheese, beef with ve'  7.3s
+[43/50] running n/a  gen=23tok  out="#Person1# tells Carol about #Person1#'s New Year's resolutio"  6.4s
+[44/50] running n/a  gen=28tok  out='#Person1# gives Brian a birthday gift and they dance togethe'  6.8s
+[45/50] running n/a  gen=32tok  out='#Person1# is in a hurry and forgot his umbrella. #Person2# o'  6.0s
+[46/50] running n/a  gen=33tok  out='Lisa tells #Person1# her husband Mark is cheating on her. Li'  10.8s
+[47/50] running n/a  gen=33tok  out='#Person1# invites #Person2# to go to the theatre but #Person'  6.1s
+[48/50] running n/a  gen=48tok  out="#Person1# and #Person2# are going to Ruojia's party. #Person"  8.9s
+[49/50] running n/a  gen=33tok  out='#Person2# tells #Person1# how #Person2# got interested in co'  7.3s
+[50/50] running n/a  gen=24tok  out='#Person1# asks the vet about her stress and depression, her '  13.1s
+{
+ "score_error": "ModuleNotFoundError: No module named 'rouge_score'",
+ "ngl": 99,
+ "started": "21:22:22",
+ "finished": "21:29:19",
+ "run_seconds": 417,
+ "prompt_tokens_max": 582,
+ "over_budget": 0,
+ "server": {
+  "offloaded": "offloaded 37/37 layers",
+  "graph_splits": "graph splits = 2",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ },
+ "task": "dialogsum",
+ "cell": "gpu",
+ "llama_cpp": "pinned",
+ "model": "ft-dialogsum-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- dialogsum gpu finish 21:29:19 rc=0
+===== dialogsum done 21:29:21 =====
+
+===== calendar_json  model=ft-calendar-json-model-q4_k_m.gguf  llama.cpp=head  start 21:29:21 =====
+[21:29:23] fetching Qwen_Qwen3.5-2B/1335a9ae7c9b/model-q4_k_m.gguf (1312164128 B)
+--- calendar_json cpu start 21:29:38
+pushing model (1312164128 bytes)...
+server not healthy after 600 s; warning: no usable GPU found, --gpu-layers option will be ignored
+warning: one possible reason is that llama.cpp was compiled without GPU support
+warning: consult docs/build.md for compilation instructions
+0.00.006.432 I srv  llama_server: initializing ...
+0.00.006.447 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.007.115 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.007.271 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8080
+0.00.007.280 I srv    operator(): operator(): cleaning up before exit...
+0.00.007.440 E srv  server_run_i: exiting due to HTTP server error
+--- calendar_json cpu finish 21:39:47 rc=1
+--- calendar_json gpu start 21:39:47
+server up after 18 s
+Traceback (most recent call last):
+  File "<home>/slm_ondevice_eval/ondevice_task.py", line 226, in <module>
+    {"prepare": lambda: prepare(T(a.task)), "run": lambda: run(a), "score": lambda: rescore(a)}[a.cmd]()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "<home>/slm_ondevice_eval/ondevice_task.py", line 226, in <lambda>
+    {"prepare": lambda: prepare(T(a.task)), "run": lambda: run(a), "score": lambda: rescore(a)}[a.cmd]()
+                                                           ~~~^^^
+  File "<home>/slm_ondevice_eval/ondevice_task.py", line 175, in run
+    assert first == SPECIAL_FIRST_TOKEN, f"first token {first} is not <|im_start|>"
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: first token 248045 is not <|im_start|>
+--- calendar_json gpu finish 21:40:06 rc=1
+===== calendar_json done 21:40:07 =====
+
+===== ner_bc5cdr  model=ft-ner-bc5cdr-model-q4_k_m.gguf  llama.cpp=head  start 21:40:07 =====
+[21:40:07] fetching Qwen_Qwen3.5-2B/d7f5e62b1c40/model-q4_k_m.gguf (1312164128 B)
+driver restart (head tasks) 21:40:37
+
+===== calendar_json  model=ft-calendar-json-model-q4_k_m.gguf  llama.cpp=head  start 21:40:37 =====
+[21:40:38] fetching Qwen_Qwen3.5-2B/1335a9ae7c9b/model-q4_k_m.gguf (1312164128 B)
+--- calendar_json cpu start 21:40:54
+pushing model (1312164128 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 423/451; over budget 0
+[ 1/50] running 1.000  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[ 2/50] running 1.000  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[ 3/50] running 1.000  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[ 4/50] running 1.000  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[ 5/50] running 1.000  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[ 6/50] running 1.000  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[ 7/50] running 1.000  gen=90tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+[ 8/50] running 1.000  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[ 9/50] running 0.889  gen=84tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[10/50] running 0.900  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[11/50] running 0.909  gen=80tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[12/50] running 0.917  gen=81tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.3s
+[13/50] running 0.923  gen=88tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+[14/50] running 0.929  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.3s
+[15/50] running 0.933  gen=80tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.3s
+[16/50] running 0.875  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[17/50] running 0.882  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[18/50] running 0.889  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[19/50] running 0.895  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[20/50] running 0.900  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[21/50] running 0.857  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[22/50] running 0.864  gen=81tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.3s
+[23/50] running 0.870  gen=91tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.7s
+[24/50] running 0.875  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[25/50] running 0.880  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[26/50] running 0.885  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[27/50] running 0.889  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[28/50] running 0.893  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[29/50] running 0.862  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[30/50] running 0.867  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.3s
+[31/50] running 0.871  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[32/50] running 0.875  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.1s
+[33/50] running 0.879  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[34/50] running 0.882  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.2s
+[35/50] running 0.886  gen=89tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+[36/50] running 0.889  gen=90tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+[37/50] running 0.892  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[38/50] running 0.895  gen=89tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.8s
+[39/50] running 0.897  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.3s
+[40/50] running 0.900  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[41/50] running 0.902  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[42/50] running 0.881  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[43/50] running 0.860  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.4s
+[44/50] running 0.841  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.5s
+[45/50] running 0.844  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.5s
+[46/50] running 0.848  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.5s
+[47/50] running 0.851  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.5s
+[48/50] running 0.854  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+[49/50] running 0.857  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+[50/50] running 0.860  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.6s
+{
+ "f1": 0.86,
+ "metric": "ast_arg_match",
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "21:40:54",
+ "finished": "21:44:41",
+ "run_seconds": 220,
+ "prompt_tokens_max": 451,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "calendar_json",
+ "cell": "cpu",
+ "llama_cpp": "head",
+ "model": "ft-calendar-json-model-q4_k_m.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- calendar_json cpu finish 21:44:41 rc=0
+--- calendar_json gpu start 21:44:41
+server up after 9 s
+special-token check ok; prompt tokens min/max 423/451; over budget 0
+[ 1/50] running 1.000  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.2s
+[ 2/50] running 1.000  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.1s
+[ 3/50] running 1.000  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.1s
+[ 4/50] running 1.000  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.1s
+[ 5/50] running 1.000  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.1s
+[ 6/50] running 1.000  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.1s
+[ 7/50] running 1.000  gen=90tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.6s
+[ 8/50] running 1.000  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.2s
+[ 9/50] running 0.889  gen=84tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[10/50] running 0.900  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.2s
+[11/50] running 0.909  gen=80tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[12/50] running 0.917  gen=81tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[13/50] running 0.923  gen=88tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.7s
+[14/50] running 0.929  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.3s
+[15/50] running 0.933  gen=80tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[16/50] running 0.875  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.3s
+[17/50] running 0.882  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.3s
+[18/50] running 0.889  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[19/50] running 0.895  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[20/50] running 0.900  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.3s
+[21/50] running 0.857  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[22/50] running 0.864  gen=81tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.6s
+[23/50] running 0.870  gen=91tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.9s
+[24/50] running 0.875  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[25/50] running 0.880  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[26/50] running 0.885  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[27/50] running 0.889  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[28/50] running 0.893  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[29/50] running 0.862  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[30/50] running 0.867  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[31/50] running 0.871  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[32/50] running 0.875  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[33/50] running 0.879  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[34/50] running 0.882  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.6s
+[35/50] running 0.886  gen=89tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.0s
+[36/50] running 0.889  gen=90tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.0s
+[37/50] running 0.892  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.6s
+[38/50] running 0.895  gen=89tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  4.0s
+[39/50] running 0.897  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[40/50] running 0.900  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.6s
+[41/50] running 0.902  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[42/50] running 0.881  gen=74tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.4s
+[43/50] running 0.860  gen=75tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[44/50] running 0.841  gen=77tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[45/50] running 0.844  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[46/50] running 0.848  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[47/50] running 0.851  gen=76tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.5s
+[48/50] running 0.854  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.6s
+[49/50] running 0.857  gen=79tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.7s
+[50/50] running 0.860  gen=78tok  out='[{"name": "calendar.events.insert", "arguments": {"summary":'  3.7s
+{
+ "f1": 0.86,
+ "metric": "ast_arg_match",
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "21:44:41",
+ "finished": "21:47:47",
+ "run_seconds": 184,
+ "prompt_tokens_max": 451,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "calendar_json",
+ "cell": "gpu",
+ "llama_cpp": "head",
+ "model": "ft-calendar-json-model-q4_k_m.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- calendar_json gpu finish 21:47:47 rc=0
+===== calendar_json done 21:47:48 =====
+
+===== ner_bc5cdr  model=ft-ner-bc5cdr-model-q4_k_m.gguf  llama.cpp=head  start 21:47:48 =====
+--- ner_bc5cdr cpu start 21:47:49
+pushing model (1312164128 bytes)...
+server up after 3 s
+special-token check ok; prompt tokens min/max 52/202; over budget 0
+[ 1/50] running 0.182  gen=122tok  out='[{"text": "Metfromin", "type": "Chemical"}, {"text": "isopro'  4.4s
+[ 2/50] running 0.471  gen=46tok  out='[{"text": "methamphetamine", "type": "Chemical"}, {"text": "'  1.8s
+[ 3/50] running 0.560  gen=82tok  out='[{"text": "dexamethasone", "type": "Chemical"}, {"text": "oc'  3.0s
+[ 4/50] running 0.600  gen=36tok  out='[{"text": "Suramin", "type": "Chemical"}, {"text": "GR 82334'  1.6s
+[ 5/50] running 0.629  gen=32tok  out='[{"text": "OIH", "type": "Disease"}, {"text": "acetic acid",'  1.4s
+[ 6/50] running 0.650  gen=32tok  out='[{"text": "anemia", "type": "Disease"}, {"text": "menorrhagi'  1.3s
+[ 7/50] running 0.667  gen=19tok  out='[{"text": "cardiotoxicity", "type": "Disease"}]'  1.1s
+[ 8/50] running 0.651  gen=2tok  out='[]'  0.5s
+[ 9/50] running 0.694  gen=49tok  out='[{"text": "vancomycin", "type": "Chemical"}, {"text": "genta'  2.0s
+[10/50] running 0.714  gen=53tok  out='[{"text": "sinus bradycardia", "type": "Disease"}, {"text": '  2.1s
+[11/50] running 0.714  gen=2tok  out='[]'  0.6s
+[12/50] running 0.702  gen=2tok  out='[]'  0.5s
+[13/50] running 0.702  gen=2tok  out='[]'  0.4s
+[14/50] running 0.710  gen=31tok  out='[{"text": "ecstasy", "type": "Chemical"}, {"text": "ecstasy"'  1.3s
+[15/50] running 0.719  gen=20tok  out='[{"text": "dyskinesia", "type": "Disease"}]'  1.0s
+[16/50] running 0.719  gen=2tok  out='[]'  0.5s
+[17/50] running 0.727  gen=19tok  out='[{"text": "cardiotoxicity", "type": "Disease"}]'  1.0s
+[18/50] running 0.732  gen=32tok  out='[{"text": "acute renal failure", "type": "Disease"}, {"text"'  1.5s
+[19/50] running 0.747  gen=33tok  out='[{"text": "Cognitive impairment", "type": "Disease"}, {"text'  1.4s
+[20/50] running 0.741  gen=59tok  out='[{"text": "DOX", "type": "Chemical"}, {"text": "DOX", "type"'  2.7s
+[21/50] running 0.741  gen=2tok  out='[]'  0.5s
+[22/50] running 0.741  gen=2tok  out='[]'  0.4s
+[23/50] running 0.741  gen=2tok  out='[]'  0.4s
+[24/50] running 0.732  gen=17tok  out='[{"text": "CIN", "type": "Disease"}]'  0.9s
+[25/50] running 0.747  gen=73tok  out='[{"text": "DOX", "type": "Chemical"}, {"text": "DOX", "type"'  3.3s
+[26/50] running 0.747  gen=2tok  out='[]'  0.4s
+[27/50] running 0.753  gen=20tok  out='[{"text": "dyskinesia", "type": "Disease"}]'  1.0s
+[28/50] running 0.772  gen=63tok  out='[{"text": "desvenlafaxine", "type": "Chemical"}, {"text": "n'  2.3s
+[29/50] running 0.772  gen=2tok  out='[]'  0.5s
+[30/50] running 0.785  gen=51tok  out='[{"text": "neuroleptic malignant syndrome", "type": "Disease'  2.0s
+[31/50] running 0.785  gen=2tok  out='[]'  0.5s
+[32/50] running 0.789  gen=19tok  out='[{"text": "bradycardia", "type": "Disease"}]'  1.0s
+[33/50] running 0.789  gen=2tok  out='[]'  0.5s
+[34/50] running 0.796  gen=35tok  out='[{"text": "Myoclonic movements", "type": "Disease"}, {"text"'  1.5s
+[35/50] running 0.800  gen=17tok  out='[{"text": "nitrite", "type": "Chemical"}]'  1.0s
+[36/50] running 0.810  gen=51tok  out='[{"text": "bupivacaine", "type": "Chemical"}, {"text": "card'  1.9s
+[37/50] running 0.810  gen=2tok  out='[]'  0.4s
+[38/50] running 0.806  gen=70tok  out='[{"text": "epinephrine", "type": "Chemical"}, {"text": "loca'  2.6s
+[39/50] running 0.797  gen=50tok  out='[{"text": "thrombectomy", "type": "Disease"}, {"text": "alte'  2.0s
+[40/50] running 0.788  gen=38tok  out='[{"text": "Optochiasmatic and peripheral neuropathy", "type"'  1.5s
+[41/50] running 0.791  gen=17tok  out='[{"text": "ecstasy", "type": "Chemical"}]'  1.2s
+[42/50] running 0.797  gen=33tok  out='[{"text": "Acute kidney injury", "type": "Disease"}, {"text"'  1.5s
+[43/50] running 0.797  gen=2tok  out='[]'  0.4s
+[44/50] running 0.789  gen=34tok  out='[{"text": "Capsaicin", "type": "Chemical"}, {"text": "hypera'  1.4s
+[45/50] running 0.784  gen=2tok  out='[]'  0.6s
+[46/50] running 0.784  gen=2tok  out='[]'  0.5s
+[47/50] running 0.789  gen=34tok  out='[{"text": "levodopa", "type": "Chemical"}, {"text": "Parkins'  1.4s
+[48/50] running 0.787  gen=34tok  out='[{"text": "Aconitine", "type": "Chemical"}, {"text": "aconit'  1.5s
+[49/50] running 0.775  gen=33tok  out='[{"text": "convulsive seizures", "type": "Disease"}, {"text"'  1.7s
+[50/50] running 0.778  gen=18tok  out='[{"text": "linezolid", "type": "Chemical"}]'  1.0s
+{
+ "f1": 0.7777777777777778,
+ "metric": "span_f1",
+ "format_valid": 1.0,
+ "ngl": 0,
+ "started": "21:47:49",
+ "finished": "21:49:06",
+ "run_seconds": 71,
+ "prompt_tokens_max": 202,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "ner_bc5cdr",
+ "cell": "cpu",
+ "llama_cpp": "head",
+ "model": "ft-ner-bc5cdr-model-q4_k_m.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- ner_bc5cdr cpu finish 21:49:06 rc=0
+--- ner_bc5cdr gpu start 21:49:06
+server up after 12 s
+special-token check ok; prompt tokens min/max 52/202; over budget 0
+[ 1/50] running 0.200  gen=109tok  out='[{"text": "Metfromin", "type": "Chemical"}, {"text": "isopro'  3.7s
+[ 2/50] running 0.500  gen=46tok  out='[{"text": "methamphetamine", "type": "Chemical"}, {"text": "'  1.6s
+[ 3/50] running 0.560  gen=93tok  out='[{"text": "dexamethasone", "type": "Chemical"}, {"text": "oc'  3.2s
+[ 4/50] running 0.600  gen=36tok  out='[{"text": "Suramin", "type": "Chemical"}, {"text": "GR 82334'  1.4s
+[ 5/50] running 0.629  gen=32tok  out='[{"text": "OIH", "type": "Disease"}, {"text": "acetic acid",'  1.2s
+[ 6/50] running 0.650  gen=32tok  out='[{"text": "anemia", "type": "Disease"}, {"text": "menorrhagi'  1.2s
+[ 7/50] running 0.667  gen=19tok  out='[{"text": "cardiotoxicity", "type": "Disease"}]'  0.9s
+[ 8/50] running 0.682  gen=19tok  out='[{"text": "CCK-8", "type": "Chemical"}]'  0.9s
+[ 9/50] running 0.720  gen=49tok  out='[{"text": "vancomycin", "type": "Chemical"}, {"text": "genta'  1.8s
+[10/50] running 0.737  gen=53tok  out='[{"text": "sinus bradycardia", "type": "Disease"}, {"text": '  1.9s
+[11/50] running 0.737  gen=2tok  out='[]'  0.3s
+[12/50] running 0.724  gen=2tok  out='[]'  0.3s
+[13/50] running 0.724  gen=2tok  out='[]'  0.3s
+[14/50] running 0.738  gen=68tok  out='[{"text": "ecstasy", "type": "Chemical"}, {"text": "dysfunct'  2.3s
+[15/50] running 0.746  gen=20tok  out='[{"text": "dyskinesia", "type": "Disease"}]'  0.9s
+[16/50] running 0.746  gen=2tok  out='[]'  0.3s
+[17/50] running 0.754  gen=19tok  out='[{"text": "cardiotoxicity", "type": "Disease"}]'  0.8s
+[18/50] running 0.757  gen=32tok  out='[{"text": "acute renal failure", "type": "Disease"}, {"text"'  1.2s
+[19/50] running 0.769  gen=33tok  out='[{"text": "Cognitive impairment", "type": "Disease"}, {"text'  1.2s
+[20/50] running 0.771  gen=45tok  out='[{"text": "DOX", "type": "Chemical"}, {"text": "DOX", "type"'  1.8s
+[21/50] running 0.771  gen=2tok  out='[]'  0.3s
+[22/50] running 0.771  gen=2tok  out='[]'  0.3s
+[23/50] running 0.771  gen=2tok  out='[]'  0.3s
+[24/50] running 0.762  gen=17tok  out='[{"text": "CIN", "type": "Disease"}]'  0.7s
+[25/50] running 0.774  gen=73tok  out='[{"text": "DOX", "type": "Chemical"}, {"text": "DOX", "type"'  2.8s
+[26/50] running 0.774  gen=2tok  out='[]'  0.3s
+[27/50] running 0.779  gen=20tok  out='[{"text": "dyskinesia", "type": "Disease"}]'  0.8s
+[28/50] running 0.796  gen=63tok  out='[{"text": "desvenlafaxine", "type": "Chemical"}, {"text": "n'  2.3s
+[29/50] running 0.796  gen=2tok  out='[]'  0.3s
+[30/50] running 0.807  gen=51tok  out='[{"text": "neuroleptic malignant syndrome", "type": "Disease'  1.9s
+[31/50] running 0.807  gen=2tok  out='[]'  0.3s
+[32/50] running 0.811  gen=19tok  out='[{"text": "bradycardia", "type": "Disease"}]'  0.8s
+[33/50] running 0.811  gen=2tok  out='[]'  0.3s
+[34/50] running 0.817  gen=35tok  out='[{"text": "Myoclonic movements", "type": "Disease"}, {"text"'  1.3s
+[35/50] running 0.821  gen=17tok  out='[{"text": "nitrite", "type": "Chemical"}]'  0.8s
+[36/50] running 0.829  gen=51tok  out='[{"text": "bupivacaine", "type": "Chemical"}, {"text": "card'  1.8s
+[37/50] running 0.829  gen=2tok  out='[]'  0.3s
+[38/50] running 0.824  gen=70tok  out='[{"text": "epinephrine", "type": "Chemical"}, {"text": "loca'  2.5s
+[39/50] running 0.815  gen=49tok  out='[{"text": "thrombectomy", "type": "Disease"}, {"text": "alte'  1.9s
+[40/50] running 0.806  gen=38tok  out='[{"text": "Optochiasmatic and peripheral neuropathy", "type"'  1.5s
+[41/50] running 0.809  gen=17tok  out='[{"text": "ecstasy", "type": "Chemical"}]'  0.9s
+[42/50] running 0.814  gen=33tok  out='[{"text": "Acute kidney injury", "type": "Disease"}, {"text"'  1.3s
+[43/50] running 0.814  gen=2tok  out='[]'  0.3s
+[44/50] running 0.805  gen=34tok  out='[{"text": "Capsaicin", "type": "Chemical"}, {"text": "hypera'  1.3s
+[45/50] running 0.800  gen=2tok  out='[]'  0.4s
+[46/50] running 0.800  gen=2tok  out='[]'  0.3s
+[47/50] running 0.805  gen=34tok  out='[{"text": "levodopa", "type": "Chemical"}, {"text": "Parkins'  1.3s
+[48/50] running 0.803  gen=34tok  out='[{"text": "Aconitine", "type": "Chemical"}, {"text": "aconit'  1.4s
+[49/50] running 0.790  gen=33tok  out='[{"text": "convulsive seizures", "type": "Disease"}, {"text"'  1.4s
+[50/50] running 0.793  gen=18tok  out='[{"text": "linezolid", "type": "Chemical"}]'  0.8s
+{
+ "f1": 0.7926829268292683,
+ "metric": "span_f1",
+ "format_valid": 1.0,
+ "ngl": 99,
+ "started": "21:49:07",
+ "finished": "21:50:20",
+ "run_seconds": 72,
+ "prompt_tokens_max": 202,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "ner_bc5cdr",
+ "cell": "gpu",
+ "llama_cpp": "head",
+ "model": "ft-ner-bc5cdr-model-q4_k_m.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null
+}
+--- ner_bc5cdr gpu finish 21:50:20 rc=0
+===== ner_bc5cdr done 21:50:21 =====

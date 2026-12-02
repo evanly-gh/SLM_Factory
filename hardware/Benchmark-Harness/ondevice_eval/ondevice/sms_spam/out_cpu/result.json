@@ -1,0 +1,30 @@
+{
+ "n": 50,
+ "spam_f1": 0.913,
+ "ham_f1": 0.9259,
+ "accuracy": 0.92,
+ "extraction_failed": 0,
+ "confusion": {
+  "gold_spam__pred_spam": 21,
+  "gold_spam__pred_ham": 4,
+  "gold_spam__pred___EXTRACTION_FAILED__": 0,
+  "gold_ham__pred_spam": 0,
+  "gold_ham__pred_ham": 25,
+  "gold_ham__pred___EXTRACTION_FAILED__": 0
+ },
+ "cell": "cpu",
+ "ngl": 0,
+ "llama_cpp": "eadc418 (paper pin)",
+ "model": "ft-sms-spam-qwen3-1.7b-q4_k_m.gguf",
+ "sample": "25 spam + 25 ham, seed 20261029",
+ "started": "01:03:03",
+ "finished": "01:03:53",
+ "run_seconds": 47,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": null
+ }
+}

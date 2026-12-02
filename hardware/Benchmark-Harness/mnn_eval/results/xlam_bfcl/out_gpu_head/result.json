@@ -1,0 +1,26 @@
+{
+ "f1": 0.832,
+ "metric": "ast_arg_match",
+ "per_class": {
+  "ast_arg_match": 0.832,
+  "format_valid": 0.988
+ },
+ "format_valid": 0.988,
+ "started": "13:04:41",
+ "finished": "14:45:10",
+ "run_seconds": 6029,
+ "backend": "opencl",
+ "max_new": 256,
+ "mnn_quant": "model-mnn-q4",
+ "winner": "Qwen/Qwen3.5-4B@Q4_K_M",
+ "manifest_gguf_score": 0.852,
+ "task": "xlam_bfcl",
+ "cell": "gpu",
+ "engine": "MNN 3.6.1 (a8ec497, head)",
+ "mnn_ref": "head",
+ "n": 1000,
+ "n_prompts": 1000,
+ "gen_tokens_max": 256,
+ "hit_max_new": 4,
+ "headline_metric": null
+}

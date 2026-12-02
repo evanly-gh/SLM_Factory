@@ -1,0 +1,33 @@
+{
+ "f1": 0.4932559127906049,
+ "metric": "rouge_l",
+ "per_class": {
+  "rouge_1": 0.5811877851913796,
+  "rouge_2": 0.3232656717683656,
+  "rouge_l": 0.4932559127906049,
+  "human_ceiling_rouge_1": 0.5335,
+  "human_ceiling_rouge_2": 0.2672,
+  "human_ceiling_rouge_l": 0.5084000000000001,
+  "references_per_row": 3.0,
+  "format_valid": 1.0
+ },
+ "format_valid": 1.0,
+ "rescored": "21:22:26",
+ "task": "dialogsum",
+ "cell": "cpu",
+ "llama_cpp": "pinned",
+ "model": "ft-dialogsum-model-q8_0.gguf",
+ "n": 50,
+ "sample": "50 random, seed 20261029",
+ "headline_metric": null,
+ "ngl": 0,
+ "started": "21:16:46",
+ "finished": "21:22:22",
+ "run_seconds": 321,
+ "server": {
+  "offloaded": null,
+  "graph_splits": "graph splits = 1",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 2048"
+ }
+}

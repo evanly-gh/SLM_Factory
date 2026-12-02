@@ -1,0 +1,30 @@
+{
+ "n": 50,
+ "spam_f1": 0.9362,
+ "ham_f1": 0.9434,
+ "accuracy": 0.94,
+ "extraction_failed": 0,
+ "confusion": {
+  "gold_spam__pred_spam": 22,
+  "gold_spam__pred_ham": 3,
+  "gold_spam__pred___EXTRACTION_FAILED__": 0,
+  "gold_ham__pred_spam": 0,
+  "gold_ham__pred_ham": 25,
+  "gold_ham__pred___EXTRACTION_FAILED__": 0
+ },
+ "cell": "gpu",
+ "ngl": 99,
+ "llama_cpp": "eadc418 (paper pin)",
+ "model": "ft-sms-spam-qwen3-1.7b-q4_k_m.gguf",
+ "sample": "25 spam + 25 ham, seed 20261029",
+ "started": "01:04:08",
+ "finished": "01:10:48",
+ "run_seconds": 388,
+ "server": {
+  "offloaded": "offloaded 29/29 layers",
+  "graph_splits": "graph splits = 226",
+  "build": "build: 1 (eadc418)",
+  "n_ctx": "n_ctx         = 1024",
+  "opencl_device": "ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'"
+ }
+}

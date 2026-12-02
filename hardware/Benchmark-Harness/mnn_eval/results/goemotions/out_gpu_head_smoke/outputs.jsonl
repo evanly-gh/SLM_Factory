@@ -1,0 +1,20 @@
+{"index":0,"output":"admiration\n","prompt_tokens":136,"gen_tokens":3,"prefill_ms":5140.351,"decode_ms":429.667,"seconds":5.573744685}
+{"index":1,"output":"disappointment\n","prompt_tokens":133,"gen_tokens":3,"prefill_ms":1336.901,"decode_ms":140.957,"seconds":1.482345416}
+{"index":2,"output":"neutral\n","prompt_tokens":136,"gen_tokens":2,"prefill_ms":699.23,"decode_ms":70.512,"seconds":0.77530599}
+{"index":3,"output":"amusement\n","prompt_tokens":138,"gen_tokens":3,"prefill_ms":5370.792,"decode_ms":141.288,"seconds":5.517381821}
+{"index":4,"output":"optimism\n","prompt_tokens":153,"gen_tokens":3,"prefill_ms":5581.364,"decode_ms":142.593,"seconds":5.729399685}
+{"index":5,"output":"neutral\n","prompt_tokens":145,"gen_tokens":2,"prefill_ms":5342.054,"decode_ms":70.566,"seconds":5.417752394}
+{"index":6,"output":"curiosity\n","prompt_tokens":140,"gen_tokens":3,"prefill_ms":944.831,"decode_ms":140.638,"seconds":1.091836198}
+{"index":7,"output":"neutral\n","prompt_tokens":146,"gen_tokens":2,"prefill_ms":940.951,"decode_ms":72.036,"seconds":1.017630103}
+{"index":8,"output":"admiration\n","prompt_tokens":130,"gen_tokens":3,"prefill_ms":4619.331,"decode_ms":140.036,"seconds":4.762904374}
+{"index":9,"output":"gratitude\n","prompt_tokens":131,"gen_tokens":3,"prefill_ms":1086.069,"decode_ms":140.561,"seconds":1.231032135}
+{"index":10,"output":"remorse\n","prompt_tokens":157,"gen_tokens":3,"prefill_ms":5864.629,"decode_ms":141.404,"seconds":6.011679633}
+{"index":11,"output":"gratitude\n","prompt_tokens":134,"gen_tokens":3,"prefill_ms":1123.671,"decode_ms":140.531,"seconds":1.268594427}
+{"index":12,"output":"curiosity\n","prompt_tokens":147,"gen_tokens":3,"prefill_ms":971.707,"decode_ms":146.665,"seconds":1.123648906}
+{"index":13,"output":"gratitude, love\n","prompt_tokens":150,"gen_tokens":5,"prefill_ms":5719.306,"decode_ms":282.76,"seconds":6.007190466}
+{"index":14,"output":"gratitude\n","prompt_tokens":159,"gen_tokens":3,"prefill_ms":1178.429,"decode_ms":140.518,"seconds":1.324280417}
+{"index":15,"output":"gratitude\n","prompt_tokens":138,"gen_tokens":3,"prefill_ms":780.986,"decode_ms":141.468,"seconds":0.927500521}
+{"index":16,"output":"caring\n","prompt_tokens":156,"gen_tokens":3,"prefill_ms":967.372,"decode_ms":141.07,"seconds":1.113849426}
+{"index":17,"output":"neutral\n","prompt_tokens":139,"gen_tokens":2,"prefill_ms":942.325,"decode_ms":70.496,"seconds":1.017249895}
+{"index":18,"output":"gratitude\n","prompt_tokens":155,"gen_tokens":3,"prefill_ms":984.676,"decode_ms":140.071,"seconds":1.129795676}
+{"index":19,"output":"fear\n","prompt_tokens":145,"gen_tokens":3,"prefill_ms":800.879,"decode_ms":140.722,"seconds":0.946190468}

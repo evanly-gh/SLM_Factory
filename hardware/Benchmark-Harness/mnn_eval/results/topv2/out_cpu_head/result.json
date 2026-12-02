@@ -1,0 +1,31 @@
+{
+ "f1": 0.593,
+ "metric": "exact_match",
+ "per_class": {
+  "exact_match": 0.593,
+  "em_reminder": 0.486,
+  "em_weather": 0.7,
+  "n_reminder": 500,
+  "n_weather": 500,
+  "em_pooled": 0.593,
+  "format_valid": 0.999
+ },
+ "format_valid": 0.999,
+ "started": "05:30:00",
+ "finished": "09:45:55",
+ "run_seconds": 15355,
+ "backend": "cpu",
+ "max_new": 512,
+ "mnn_quant": "model-mnn-q8",
+ "winner": "Qwen/Qwen3-4B-Instruct-2507@Q8_0",
+ "manifest_gguf_score": 0.599,
+ "task": "topv2",
+ "cell": "cpu",
+ "engine": "MNN 3.6.1 (a8ec497, head)",
+ "mnn_ref": "head",
+ "n": 1000,
+ "n_prompts": 1000,
+ "gen_tokens_max": 137,
+ "hit_max_new": 0,
+ "headline_metric": null
+}

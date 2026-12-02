@@ -1,0 +1,25 @@
+{"index":0,"output":"admiration\n","prompt_tokens":136,"gen_tokens":3,"prefill_ms":6935.772,"decode_ms":4031.606,"seconds":10.980558746}
+{"index":1,"output":"disappointment\n","prompt_tokens":133,"gen_tokens":3,"prefill_ms":1934.596,"decode_ms":136.28,"seconds":2.074790416}
+{"index":2,"output":"neutral\n","prompt_tokens":136,"gen_tokens":2,"prefill_ms":1809.126,"decode_ms":66.407,"seconds":1.88024552}
+{"index":3,"output":"amusement\n","prompt_tokens":138,"gen_tokens":3,"prefill_ms":1666.18,"decode_ms":138.16,"seconds":1.808833072}
+{"index":4,"output":"optimism\n","prompt_tokens":153,"gen_tokens":3,"prefill_ms":1744.024,"decode_ms":138.68,"seconds":1.88619125}
+{"index":5,"output":"neutral\n","prompt_tokens":145,"gen_tokens":2,"prefill_ms":1708.755,"decode_ms":66.353,"seconds":1.779785416}
+{"index":6,"output":"curiosity\n","prompt_tokens":140,"gen_tokens":3,"prefill_ms":1665.825,"decode_ms":141.02,"seconds":1.80987526}
+{"index":7,"output":"neutral\n","prompt_tokens":146,"gen_tokens":2,"prefill_ms":1718.192,"decode_ms":67.4,"seconds":1.790433541}
+{"index":8,"output":"admiration\n","prompt_tokens":130,"gen_tokens":3,"prefill_ms":1655.535,"decode_ms":134.629,"seconds":1.79207401}
+{"index":9,"output":"gratitude\n","prompt_tokens":131,"gen_tokens":3,"prefill_ms":1674.127,"decode_ms":135.064,"seconds":1.813113854}
+{"index":10,"output":"surprise\n","prompt_tokens":157,"gen_tokens":3,"prefill_ms":1906.567,"decode_ms":139.207,"seconds":2.051265051}
+{"index":11,"output":"gratitude\n","prompt_tokens":134,"gen_tokens":3,"prefill_ms":1874.129,"decode_ms":134.021,"seconds":2.012325416}
+{"index":12,"output":"neutral\n","prompt_tokens":147,"gen_tokens":2,"prefill_ms":1678.424,"decode_ms":66.257,"seconds":1.749384635}
+{"index":13,"output":"gratitude, love\n","prompt_tokens":150,"gen_tokens":5,"prefill_ms":1898.931,"decode_ms":265.136,"seconds":2.168993801}
+{"index":14,"output":"gratitude\n","prompt_tokens":159,"gen_tokens":3,"prefill_ms":1938.937,"decode_ms":135.513,"seconds":2.079979375}
+{"index":15,"output":"gratitude\n","prompt_tokens":138,"gen_tokens":3,"prefill_ms":1662.159,"decode_ms":133.761,"seconds":1.798709739}
+{"index":16,"output":"caring\n","prompt_tokens":156,"gen_tokens":3,"prefill_ms":1737.69,"decode_ms":137.739,"seconds":1.880494895}
+{"index":17,"output":"neutral\n","prompt_tokens":139,"gen_tokens":2,"prefill_ms":1675.066,"decode_ms":66.698,"seconds":1.745527864}
+{"index":18,"output":"gratitude\n","prompt_tokens":155,"gen_tokens":3,"prefill_ms":1725.733,"decode_ms":135.322,"seconds":1.866210625}
+{"index":19,"output":"fear\n","prompt_tokens":145,"gen_tokens":3,"prefill_ms":1697.037,"decode_ms":138.971,"seconds":1.840880625}
+{"index":20,"output":"surprise\n","prompt_tokens":141,"gen_tokens":3,"prefill_ms":5615.462,"decode_ms":4030.766,"seconds":9.64870484}
+{"index":21,"output":"admiration\n","prompt_tokens":134,"gen_tokens":3,"prefill_ms":1867.905,"decode_ms":134.73,"seconds":2.01368453}
+{"index":22,"output":"annoyance\n","prompt_tokens":148,"gen_tokens":4,"prefill_ms":1713.707,"decode_ms":197.815,"seconds":1.917401978}
+{"index":23,"output":"neutral\n","prompt_tokens":136,"gen_tokens":2,"prefill_ms":1810.178,"decode_ms":66.63,"seconds":1.881332343}
+{"index":24,"output":"caring\n","prompt_tokens":133,"gen_tokens":3,"prefill_ms":1854.255,"decode_ms":136.107,"seconds":1.992475624}

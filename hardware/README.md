@@ -15,6 +15,8 @@ This folder contains the on-device side of SLM Factory: running small language m
 | `Benchmark-Harness/` | `run_autobench.py` (benchmarks a GGUF in SmolChat), `bench_common.py` (shared readiness gate, page-cache eviction, Perfetto energy), `run_model_sweep.sh` (unattended sweep over models × engines × backends × precisions, results in `sweep_results/`, which is git-ignored), `tools/page_cache_tool.c` |
 | `Benchmark-Harness/paper_table5/` | The per-phone measurement pipeline behind the paper's phone results: pool benchmarking on llama.cpp and MNN (CPU/GPU), energy probes, the requirement filter that writes the filtered-pool contracts the factory consumes (`filter_pool.py` → `../config/filtered_pools/`), and the report generators. See its own `README.md` |
 | `docs/` | Output folder for the reports `paper_table5/` generates (`RESULTS.md`, `SCENARIOS.md`, `REQUIREMENTS.md`, `BASELINE_COMPARISON*.md`, ...). Not distributed: git-ignored and created on first run. The generators read the measurement outputs under `paper_table5/results/` plus some files produced locally while measuring that are not distributed (see `paper_table5/README.md`, "Reports") |
+| `Benchmark-Harness/ondevice_eval/` | On-device **accuracy** of the ten fine-tuned models: `llama-server` on the phone (llama.cpp, CPU and GPU, whole eval sets), with the runner, scorers, eval sets, saved outputs and logs. Its `eval/`, `data/` and `agent/` are copies of the factory's code; see its `README.md` and `PROVENANCE.md` |
+| `Benchmark-Harness/mnn_eval/` | The same accuracy evaluation for the MNN builds (MNN `Llm` API, CPU and OpenCL GPU); see its `README.md` |
 | `mnn-benchmark-harness/` | `run_mnn_autobench.py` (benchmarks an MNN model in MNN Chat), `compare_engines.py` (result tables and filters) |
 | `Power-Monitor/` | Optional Monsoon HVPM power-meter reading, used by both harnesses when a meter is attached |
 | `scripts/` | `setup_mnn.sh` / `setup_mnn.ps1`: fetch and build the MNN export toolchain |
@@ -138,6 +140,7 @@ python mnn-benchmark-harness/compare_engines.py --results-dir Benchmark-Harness/
 | `SLM_MNN_QUANT_BLOCK`, `SLM_MNN_HQQ`, `SLM_MNN_LM_QUANT_BIT` | Override the MNN export recipe (default: 4-bit uses block 32 + HQQ; lm_head at 8-bit) |
 | `SLM_QUANT_TIMEOUT_S` | Fixed wall-clock limit for each conversion step (overrides the size-based limit) |
 | `SLM_QUANT_TIMEOUT_S_PER_GB`, `SLM_MNN_EXPORT_TIMEOUT_FLOOR_S` | Size-based conversion limit: seconds per GB of weights (default 240), and the MNN export's minimum (default 1800) |
+| `ONDEVICE_SERIAL`, `ONDEVICE_SSH_TARGET`, `ONDEVICE_HYAK_ROOT` | `ondevice_eval` / `mnn_eval` only: the phone's adb serial (or `--serial`), the `user@host` login for the cluster that holds the fine-tuned models, and the factory checkout path there |
 
 ## Known gaps
 

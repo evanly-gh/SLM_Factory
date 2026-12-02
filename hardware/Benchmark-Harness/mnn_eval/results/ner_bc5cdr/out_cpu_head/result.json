@@ -1,0 +1,26 @@
+{
+ "f1": 0.8298339078658727,
+ "metric": "span_f1",
+ "per_class": {
+  "entity_f1": 0.8298339078658727,
+  "format_valid": 0.993
+ },
+ "format_valid": 0.993,
+ "started": "17:32:47",
+ "finished": "17:45:40",
+ "run_seconds": 773,
+ "backend": "cpu",
+ "max_new": 512,
+ "mnn_quant": "model-mnn-q4",
+ "winner": "Qwen/Qwen3.5-0.8B@Q4_K_M",
+ "manifest_gguf_score": 0.8301182327317984,
+ "task": "ner_bc5cdr",
+ "cell": "cpu",
+ "engine": "MNN 3.6.1 (a8ec497, head)",
+ "mnn_ref": "head",
+ "n": 1000,
+ "n_prompts": 1000,
+ "gen_tokens_max": 512,
+ "hit_max_new": 1,
+ "headline_metric": null
+}

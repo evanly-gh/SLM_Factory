@@ -1,0 +1,597 @@
+{
+ "config": {
+  "id": "llama3.2-1b__Q4__mnn__cpu",
+  "model": "llama3.2-1b",
+  "quant": "Q4",
+  "bits": 4,
+  "framework": "mnn",
+  "backend": "cpu",
+  "ref": "pinned"
+ },
+ "model_file": {
+  "name": "llama3.2-1b",
+  "hf_id": "unsloth/Llama-3.2-1B-Instruct",
+  "framework": "mnn",
+  "quant": "Q4",
+  "bits": 4,
+  "ref": "pinned",
+  "path": "mnn/llama3.2-1b-mnn-paper-default-q4",
+  "files": {
+   "config.json": 210,
+   "export_args.json": 1370,
+   "llm.mnn": 282592,
+   "llm.mnn.json": 566337,
+   "llm.mnn.weight": 772884922,
+   "llm_config.json": 4349,
+   "tokenizer.txt": 1411294
+  },
+  "recipe": "paper-default",
+  "converter": "llmexport.py @ MNN mnn-510ac8f15d10, MNNConvert <repo>/hardware/Benchmark-Harness/paper_table5/third_party/tools/mnnconvert_nolog"
+ },
+ "started": "2026-10-22T01:00:18.510089",
+ "invocations": {
+  "kv": {
+   "exit": 0,
+   "timed_out": false,
+   "seconds": 30.6,
+   "marks": 4,
+   "cpu_busy": 0.453,
+   "gate": {
+    "passed": true,
+    "waited_s": 0.3,
+    "issues": null,
+    "battery_temp_c": 22.7,
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "thermal_status": 0
+   },
+   "state_before": {
+    "epoch_ms": 1792656064504,
+    "battery_temp_c": 22.7,
+    "battery_level": 76,
+    "battery_status": 3,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 3628800,
+     "policy6": 4608000
+    },
+    "cpu_capped": true,
+    "screen": "Asleep",
+    "thermal_status": 0
+   },
+   "state_after": {
+    "epoch_ms": 1792656095586,
+    "battery_temp_c": 22.8,
+    "battery_level": 76,
+    "battery_status": 3,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 3628800,
+     "policy6": 4608000
+    },
+    "cpu_capped": true,
+    "screen": "Asleep",
+    "thermal_status": 0
+   },
+   "idle_window": [
+    2974531.1,
+    2974541.19
+   ],
+   "min_caps_khz": [
+    1996800,
+    2438400
+   ],
+   "suspend_ratio": 1.01
+  },
+  "energy_prefill": {
+   "exit": 0,
+   "timed_out": false,
+   "seconds": 40.9,
+   "marks": 19,
+   "cpu_busy": 0.406,
+   "gate": {
+    "passed": true,
+    "waited_s": 0.4,
+    "issues": null,
+    "battery_temp_c": 22.8,
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "thermal_status": 0
+   },
+   "state_before": {
+    "epoch_ms": 1792656124061,
+    "battery_temp_c": 22.8,
+    "battery_level": 76,
+    "battery_status": 3,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 3628800,
+     "policy6": 4608000
+    },
+    "cpu_capped": true,
+    "screen": "Asleep",
+    "thermal_status": 0
+   },
+   "state_after": {
+    "epoch_ms": 1792656165577,
+    "battery_temp_c": 22.7,
+    "battery_level": 75,
+    "battery_status": 3,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 3628800,
+     "policy6": 4608000
+    },
+    "cpu_capped": true,
+    "screen": "Asleep",
+    "thermal_status": 0
+   },
+   "idle_window": [
+    2974590.61,
+    2974600.77
+   ],
+   "min_caps_khz": [
+    1996800,
+    2438400
+   ]
+  },
+  "energy_decode": {
+   "exit": 0,
+   "timed_out": false,
+   "seconds": 41.0,
+   "marks": 5,
+   "cpu_busy": 0.402,
+   "gate": {
+    "passed": true,
+    "waited_s": 0.4,
+    "issues": null,
+    "battery_temp_c": 22.7,
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "thermal_status": 0
+   },
+   "state_before": {
+    "epoch_ms": 1792656194106,
+    "battery_temp_c": 22.7,
+    "battery_level": 75,
+    "battery_status": 3,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 3628800,
+     "policy6": 4608000
+    },
+    "cpu_capped": true,
+    "screen": "Asleep",
+    "thermal_status": 0
+   },
+   "state_after": {
+    "epoch_ms": 1792656235605,
+    "battery_temp_c": 22.7,
+    "battery_level": 75,
+    "battery_status": 3,
+    "externally_powered": false,
+    "power_sources": [],
+    "cpu_caps_khz": {
+     "policy0": 1996800,
+     "policy6": 2438400
+    },
+    "cpu_hw_max_khz": {
+     "policy0": 3628800,
+     "policy6": 4608000
+    },
+    "cpu_capped": true,
+    "screen": "Asleep",
+    "thermal_status": 0
+   },
+   "idle_window": [
+    2974660.68,
+    2974670.82
+   ],
+   "min_caps_khz": [
+    1996800,
+    2438400
+   ]
+  }
+ },
+ "windows": [
+  {
+   "phase": "prefill",
+   "source": "main",
+   "rep": 1,
+   "a": 2974550.59519248,
+   "b": 2974551.60651248,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "main",
+   "rep": 1,
+   "a": 2974551.60651248,
+   "b": 2974556.652630967,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "main",
+   "rep": 2,
+   "a": 2974556.652649926,
+   "b": 2974558.364172926,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "main",
+   "rep": 2,
+   "a": 2974558.364172926,
+   "b": 2974563.313482944,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "main",
+   "rep": 3,
+   "a": 2974563.313503777,
+   "b": 2974565.006611777,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "main",
+   "rep": 3,
+   "a": 2974565.006611777,
+   "b": 2974569.860847108,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 1,
+   "a": 2974606.029136522,
+   "b": 2974607.7185115223,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 2,
+   "a": 2974607.739918344,
+   "b": 2974608.7532763444,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 3,
+   "a": 2974608.7750435,
+   "b": 2974610.4640765,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 4,
+   "a": 2974610.484875322,
+   "b": 2974611.498862322,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 5,
+   "a": 2974611.520211572,
+   "b": 2974612.5410165717,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 6,
+   "a": 2974612.562266102,
+   "b": 2974614.2764271023,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 7,
+   "a": 2974614.299201518,
+   "b": 2974616.011217518,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 8,
+   "a": 2974616.033365789,
+   "b": 2974617.742532789,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 9,
+   "a": 2974617.763735475,
+   "b": 2974619.471867475,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 10,
+   "a": 2974619.493280214,
+   "b": 2974621.199514214,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 11,
+   "a": 2974621.220765891,
+   "b": 2974622.932872891,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 12,
+   "a": 2974622.954341515,
+   "b": 2974624.656808515,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 13,
+   "a": 2974624.679609171,
+   "b": 2974626.366853171,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 14,
+   "a": 2974626.388732139,
+   "b": 2974628.094284139,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 15,
+   "a": 2974628.115165419,
+   "b": 2974629.828717419,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 16,
+   "a": 2974629.850274117,
+   "b": 2974630.861787117,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 17,
+   "a": 2974630.883266095,
+   "b": 2974632.6040270953,
+   "tokens": 256
+  },
+  {
+   "phase": "prefill",
+   "source": "energy",
+   "rep": 18,
+   "a": 2974632.625954688,
+   "b": 2974634.345471688,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "energy",
+   "rep": 1,
+   "a": 2974681.7211913583,
+   "b": 2974686.523618887,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "energy",
+   "rep": 2,
+   "a": 2974687.836584168,
+   "b": 2974692.623285707,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "energy",
+   "rep": 3,
+   "a": 2974694.311559936,
+   "b": 2974699.097336903,
+   "tokens": 256
+  },
+  {
+   "phase": "decode",
+   "source": "energy",
+   "rep": 4,
+   "a": 2974700.109064288,
+   "b": 2974704.901408098,
+   "tokens": 256
+  }
+ ],
+ "prefill": {
+  "tps": 184.64,
+  "tps_std": 59.33,
+  "reps": [
+   253.13,
+   149.57,
+   151.2
+  ],
+  "tokens": [
+   256
+  ],
+  "uj_per_token": 12926.5,
+  "uj_per_token_gross": 14081.4,
+  "energy_valid": true,
+  "energy_reason": null
+ },
+ "decode": {
+  "tps": 51.73,
+  "tps_std": 1.0,
+  "reps": [
+   50.73,
+   51.72,
+   52.74
+  ],
+  "tokens": [
+   256
+  ],
+  "uj_per_token": 61582.1,
+  "uj_per_token_gross": 65223.4,
+  "energy_valid": true,
+  "energy_reason": null
+ },
+ "status": "ok",
+ "finished": "2026-10-22T01:04:10.602567",
+ "energy": {
+  "bm:current_now": {
+   "prefill": {
+    "uj_per_token": 14126.2,
+    "net_uj_per_token": 12975.8,
+    "avg_power_mw": 2346.4,
+    "idle_power_mw": 191.1,
+    "seconds": 32.36,
+    "tokens": 5376,
+    "windows": 4,
+    "valid": true,
+    "reason": null,
+    "note": "battery service (BatteryManager) current, unit mA"
+   },
+   "decode": {
+    "uj_per_token": 65852.0,
+    "net_uj_per_token": 62224.7,
+    "avg_power_mw": 3469.1,
+    "idle_power_mw": 191.1,
+    "seconds": 34.02,
+    "tokens": 1792,
+    "windows": 7,
+    "valid": true,
+    "reason": null,
+    "note": "battery service (BatteryManager) current, unit mA"
+   }
+  },
+  "bm:charge_counter": {
+   "prefill": {
+    "uj_per_token": 38069.1,
+    "net_uj_per_token": 38069.1,
+    "avg_power_mw": 6323.5,
+    "idle_power_mw": -0.0,
+    "seconds": 32.36,
+    "tokens": 5376,
+    "windows": 4,
+    "valid": false,
+    "reason": "reading changed only 4 time(s) during the phase",
+    "note": "battery service charge counter (uAh)"
+   },
+   "decode": {
+    "uj_per_token": 130156.8,
+    "net_uj_per_token": 130156.8,
+    "avg_power_mw": 6856.6,
+    "idle_power_mw": -0.0,
+    "seconds": 34.02,
+    "tokens": 1792,
+    "windows": 7,
+    "valid": false,
+    "reason": "reading changed only 3 time(s) during the phase",
+    "note": "battery service charge counter (uAh)"
+   }
+  },
+  "perfetto:current": {
+   "prefill": {
+    "uj_per_token": 14081.4,
+    "net_uj_per_token": 12926.5,
+    "avg_power_mw": 2339.0,
+    "idle_power_mw": 191.8,
+    "seconds": 32.36,
+    "tokens": 5376,
+    "windows": 4,
+    "valid": true,
+    "reason": null,
+    "note": "battery HAL current, unit mA"
+   },
+   "decode": {
+    "uj_per_token": 65223.4,
+    "net_uj_per_token": 61582.1,
+    "avg_power_mw": 3435.9,
+    "idle_power_mw": 191.8,
+    "seconds": 34.02,
+    "tokens": 1792,
+    "windows": 7,
+    "valid": true,
+    "reason": null,
+    "note": "battery HAL current, unit mA"
+   }
+  },
+  "perfetto:charge": {
+   "prefill": {
+    "uj_per_token": 38222.3,
+    "net_uj_per_token": 38222.3,
+    "avg_power_mw": 6348.9,
+    "idle_power_mw": -0.0,
+    "seconds": 32.36,
+    "tokens": 5376,
+    "windows": 4,
+    "valid": false,
+    "reason": "reading changed only 4 time(s) during the phase",
+    "note": "battery HAL charge counter"
+   },
+   "decode": {
+    "uj_per_token": 130311.9,
+    "net_uj_per_token": 130311.9,
+    "avg_power_mw": 6864.8,
+    "idle_power_mw": -0.0,
+    "seconds": 34.02,
+    "tokens": 1792,
+    "windows": 7,
+    "valid": false,
+    "reason": "reading changed only 3 time(s) during the phase",
+    "note": "battery HAL charge counter"
+   }
+  }
+ },
+ "energy_idle": "per invocation",
+ "energy_session": "2026-10-22T00:51:05.337132",
+ "energy_headline_method": "perfetto:current",
+ "energy_kind": "whole device (net of idle)"
+}

@@ -1,0 +1,29 @@
+{
+ "f1": 0.874766355140187,
+ "metric": "ast_arg_match",
+ "per_class": {
+  "ast_arg_match": 0.874766355140187,
+  "format_valid": 0.9981308411214953
+ },
+ "format_valid": 0.9981308411214953,
+ "ngl": 0,
+ "started": "11:58:47",
+ "finished": "12:42:05",
+ "run_seconds": 2596,
+ "prompt_tokens_max": 456,
+ "over_budget": 0,
+ "server": {
+  "offloaded": null,
+  "graph_splits": null,
+  "build": null,
+  "n_ctx": null,
+  "opencl_device": null
+ },
+ "task": "calendar_json",
+ "cell": "cpu",
+ "llama_cpp": "head",
+ "model": "ft-calendar-json-model-q4_k_m.gguf",
+ "n": 535,
+ "sample": "full eval set",
+ "headline_metric": null
+}

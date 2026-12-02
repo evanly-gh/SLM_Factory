@@ -1,0 +1,10 @@
+PB_MARK mnn mode=pp rep=0 begin=2978286954323190 end=2978289580712460 prefill_us=2507130 decode_us=114307 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=1 begin=2978289580778710 end=2978292207069647 prefill_us=2549924 decode_us=69868 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=2 begin=2978292207113501 end=2978294934904541 prefill_us=2649298 decode_us=69157 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=3 begin=2978294934939489 end=2978297541259697 prefill_us=2530675 decode_us=69330 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=4 begin=2978297541303447 end=2978300327520894 prefill_us=2709924 decode_us=69809 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=5 begin=2978300327554071 end=2978303000191570 prefill_us=2576454 decode_us=87237 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=6 begin=2978303000252142 end=2978305725847506 prefill_us=2623187 decode_us=89220 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=7 begin=2978305725904016 end=2978308361437401 prefill_us=2533001 decode_us=87459 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=8 begin=2978308361484640 end=2978311077321462 prefill_us=2616051 decode_us=87442 prompt=256 gen=1
+PB_MARK mnn mode=pp rep=9 begin=2978311077369691 end=2978313848095940 prefill_us=2672596 decode_us=86710 prompt=256 gen=1

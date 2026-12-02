@@ -1,0 +1,129 @@
+ggml_opencl: selected platform: 'QUALCOMM Snapdragon(TM)'
+
+ggml_opencl: device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'
+ggml_opencl: OpenCL driver: OpenCL 3.0 QUALCOMM build: 0842.21 Compiler E031.50.19.14
+ggml_opencl: vector subgroup broadcast support: true
+ggml_opencl: device FP16 support: true
+ggml_opencl: mem base addr align: 128
+ggml_opencl: max mem alloc size: 1889 MB
+ggml_opencl: device max workgroup size: 1024
+ggml_opencl: SVM coarse grain buffer support: true
+ggml_opencl: SVM fine grain buffer support: true
+ggml_opencl: SVM fine grain system support: false
+ggml_opencl: SVM atomics support: true
+ggml_opencl: flattening quantized weights representation as struct of arrays (GGML_OPENCL_SOA_Q)
+ggml_opencl: using kernels optimized for Adreno (GGML_OPENCL_USE_ADRENO_KERNELS)
+ggml_opencl: loading OpenCL kernels.............................................................................
+ggml_opencl: default device: 'QUALCOMM Adreno(TM) 840 (OpenCL 3.0 Adreno(TM) 840)'
+PB_MARK llama rep=0 begin=2974380921321712 end=2974381153962128 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=1 begin=2974381154095878 end=2974381388661816 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=2 begin=2974381388762545 end=2974381621102493 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=3 begin=2974381621188118 end=2974381852674732 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=4 begin=2974381852776972 end=2974382085406919 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=5 begin=2974382085509888 end=2974382317430044 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=6 begin=2974382317530253 end=2974382558460513 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=7 begin=2974382558647857 end=2974382790955357 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=8 begin=2974382791072440 end=2974383026917857 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=9 begin=2974383027022336 end=2974383264427700 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=10 begin=2974383264612284 end=2974383496634211 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=11 begin=2974383496739106 end=2974383728979992 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=12 begin=2974383729101033 end=2974383961580825 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=13 begin=2974383961698846 end=2974384194092908 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=14 begin=2974384194229419 end=2974384426423012 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=15 begin=2974384426535773 end=2974384658665564 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=16 begin=2974384658767231 end=2974384891762439 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=17 begin=2974384891865148 end=2974385129703689 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=18 begin=2974385129797127 end=2974385361742699 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=19 begin=2974385361834210 end=2974385598115147 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=20 begin=2974385598303012 end=2974385830592803 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=21 begin=2974385830708376 end=2974386066885928 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=22 begin=2974386067071241 end=2974386299910564 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=23 begin=2974386300053845 end=2974386532255564 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=24 begin=2974386532371970 end=2974386764896553 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=25 begin=2974386765013011 end=2974386998962490 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=26 begin=2974386999064053 end=2974387234675459 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=27 begin=2974387234864001 end=2974387466989469 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=28 begin=2974387467093949 end=2974387698810094 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=29 begin=2974387698926344 end=2974387933361448 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=30 begin=2974387933467594 end=2974388166577021 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=31 begin=2974388166693011 end=2974388400561448 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=32 begin=2974388400664521 end=2974388632414990 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=33 begin=2974388632536657 end=2974388866586604 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=34 begin=2974388866670771 end=2974389101238479 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=35 begin=2974389101417125 end=2974389333659469 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=36 begin=2974389334114885 end=2974389569091187 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=37 begin=2974389569195302 end=2974389801699469 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=38 begin=2974389801816552 end=2974390034166916 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=39 begin=2974390034285198 end=2974390267284468 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=40 begin=2974390267402645 end=2974390501449468 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=41 begin=2974390501553843 end=2974390733574052 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=42 begin=2974390733692489 end=2974390965823895 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=43 begin=2974390965940822 end=2974391200535770 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=44 begin=2974391200636603 end=2974391432946239 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=45 begin=2974391433059520 end=2974391665710822 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=46 begin=2974391665864885 end=2974391898799259 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=47 begin=2974391898915978 end=2974392131621134 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=48 begin=2974392131753530 end=2974392364406811 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=49 begin=2974392364512957 end=2974392597279468 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=50 begin=2974392597382124 end=2974392832276030 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=51 begin=2974392832366707 end=2974393064713686 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=52 begin=2974393064817905 end=2974393297859051 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=53 begin=2974393297962071 end=2974393530643530 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=54 begin=2974393530867123 end=2974393767036134 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=55 begin=2974393767284259 end=2974394007283998 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=56 begin=2974394007568425 end=2974394253135613 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=57 begin=2974394253427644 end=2974394493566654 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=58 begin=2974394493766915 end=2974394739383269 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=59 begin=2974394739682488 end=2974394985584467 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=60 begin=2974394986569987 end=2974395232944675 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=61 begin=2974395233238112 end=2974395474825404 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=62 begin=2974395475040404 end=2974395719557175 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=63 begin=2974395719795560 end=2974395959978737 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=64 begin=2974395960263997 end=2974396196940977 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=65 begin=2974396197154466 end=2974396441916706 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=66 begin=2974396442189831 end=2974396687379778 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=67 begin=2974396687609726 end=2974396927016133 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=68 begin=2974396927224935 end=2974397170256445 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=69 begin=2974397170522643 end=2974397411046237 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=70 begin=2974397411346132 end=2974397652973789 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=71 begin=2974397653229778 end=2974397898702538 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=72 begin=2974397899006757 end=2974398137005299 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=73 begin=2974398137229986 end=2974398378013892 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=74 begin=2974398378222642 end=2974398625064621 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=75 begin=2974398625307799 end=2974398873426340 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=76 begin=2974398873692903 end=2974399112405507 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=77 begin=2974399112703788 end=2974399353214830 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=78 begin=2974399353467746 end=2974399594323423 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=79 begin=2974399594606861 end=2974399832280090 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=80 begin=2974399832569465 end=2974400073719517 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=81 begin=2974400073950194 end=2974400318977590 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=82 begin=2974400319206704 end=2974400555405089 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=83 begin=2974400555633006 end=2974400796433266 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=84 begin=2974400796662954 end=2974401039382589 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=85 begin=2974401039663839 end=2974401278281860 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=86 begin=2974401278516964 end=2974401521175870 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=87 begin=2974401521462589 end=2974401764279204 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=88 begin=2974401764515714 end=2974402008672641 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=89 begin=2974402008912797 end=2974402245237276 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=90 begin=2974402245476339 end=2974402490560349 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=91 begin=2974402490798318 end=2974402733462693 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=92 begin=2974402733684672 end=2974402977810036 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=93 begin=2974402978030557 end=2974403222791078 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=94 begin=2974403223075401 end=2974403459594932 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=95 begin=2974403459839151 end=2974403704922067 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=96 begin=2974403705207640 end=2974403950960505 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=97 begin=2974403951253213 end=2974404191490349 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=98 begin=2974404191785140 end=2974404433619359 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=99 begin=2974404433850401 end=2974404673780505 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=100 begin=2974404674016390 end=2974404915910244 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=101 begin=2974404924048161 end=2974405164762536 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=102 begin=2974405164999150 end=2974405413526598 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=103 begin=2974405413829098 end=2974405662525660 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=104 begin=2974405662819619 end=2974405911711546 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=105 begin=2974405912190140 end=2974406154065139 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=106 begin=2974406154353004 end=2974406397492327 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=107 begin=2974406397768473 end=2974406644315452 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=108 begin=2974406644544723 end=2974406881963108 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=109 begin=2974406882204306 end=2974407117934774 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=110 begin=2974407118158212 end=2974407364817483 n_prompt=256 n_gen=0 n_depth=0
+PB_MARK llama rep=111 begin=2974407365041076 end=2974407606531910 n_prompt=256 n_gen=0 n_depth=0
